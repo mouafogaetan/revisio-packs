@@ -1,0 +1,90 @@
+{
+  "id": "info.3eme",
+  "matiere": "Informatique",
+  "classes": [
+    "3eme"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "info.decouverte-d-un-environnement-d-ia",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.architecture-de-l-ordinateur",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.maintenance-de-premier-niveau",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.organisation-des-donnees",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.logiciel-de-traitement-de-texte",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.utilisation-d-un-tableur",
+      "ordre": 6,
+      "trimestre": 2
+    },
+    {
+      "ref": "info.initiation-a-la-pao",
+      "ordre": 7,
+      "trimestre": 2
+    },
+    {
+      "ref": "info.logiciel-de-publication",
+      "ordre": 8,
+      "trimestre": 2
+    },
+    {
+      "ref": "info.maitrise-des-medias-et-de-l-information",
+      "ordre": 9,
+      "trimestre": 2
+    },
+    {
+      "ref": "info.loi-et-ethique-numerique",
+      "ordre": 10,
+      "trimestre": 3
+    },
+    {
+      "ref": "info.ethique-et-empathie-numeriques",
+      "ordre": 11,
+      "trimestre": 3
+    },
+    {
+      "ref": "info.sante-et-bien-etre-numerique",
+      "ordre": 12,
+      "trimestre": 3
+    },
+    {
+      "ref": "info.langage-de-definition-des-algorithmes",
+      "ordre": 13,
+      "trimestre": 3
+    },
+    {
+      "ref": "info.structures-de-controle",
+      "ordre": 14,
+      "trimestre": 3
+    },
+    {
+      "ref": "info.concepts-du-developpement-logiciel",
+      "ordre": 15,
+      "trimestre": 3
+    },
+    {
+      "ref": "info.approches-de-developpement-logiciel",
+      "ordre": 16,
+      "trimestre": 3
+    }
+  ]
+}

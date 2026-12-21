@@ -1,0 +1,120 @@
+{
+  "id": "physique.1re-d",
+  "matiere": "Physique",
+  "classes": [
+    "1re-d"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "physique.mesure-grandeurs-incertitudes",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.modelisation-phenomene",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.travail-force",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.puissance-force",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.energie-cinetique",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.energie-potentielle",
+      "ordre": 6,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.energie-mecanique",
+      "ordre": 7,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.mode-transfert-chaleur",
+      "ordre": 8,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.principe-echanges-chaleur",
+      "ordre": 9,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.lentilles-minces",
+      "ordre": 10,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.oeil-reduit",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.microscope-loupe",
+      "ordre": 12,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.instruments-optiques-caracteristiques",
+      "ordre": 13,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.spectre-lumineux",
+      "ordre": 14,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.interaction-lumiere-matiere",
+      "ordre": 15,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.generateur-electrique",
+      "ordre": 16,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.recepteur-electrique",
+      "ordre": 17,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.point-fonctionnement",
+      "ordre": 18,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.flux-magnetique",
+      "ordre": 19,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.induction-electromagnetique",
+      "ordre": 20,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.generateurs-electromagnetiques",
+      "ordre": 21,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.energie-puissance-electrique",
+      "ordre": 22,
+      "trimestre": 3
+    }
+  ]
+}

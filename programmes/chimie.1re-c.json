@@ -1,0 +1,51 @@
+{
+  "id": "chimie.1re-c",
+  "matiere": "Chimie",
+  "classes": [
+    "1re-c",
+    "1re-d"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "chimie.les-alcanes",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "chimie.les-alcenes-et-les-alcynes",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "chimie.les-composes-oxygenes",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "chimie.les-composes-aromatiques",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "chimie.generalites-sur-loxydoreduction-en-solution-aqueuse",
+      "ordre": 5,
+      "trimestre": 2
+    },
+    {
+      "ref": "chimie.notion-de-couple-oxydant-reducteur-et-classification-electrochimique",
+      "ordre": 6,
+      "trimestre": 2
+    },
+    {
+      "ref": "chimie.piles",
+      "ordre": 7,
+      "trimestre": 2
+    },
+    {
+      "ref": "chimie.generalisation-de-la-notion-doxydoreduction",
+      "ordre": 8,
+      "trimestre": 2
+    }
+  ]
+}

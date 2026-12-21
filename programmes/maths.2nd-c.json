@@ -1,0 +1,75 @@
+{
+  "id": "maths.2nd-c",
+  "matiere": "Mathématiques",
+  "classes": [
+    "2nd-c"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "maths.calculs-dans-r",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.vecteurs-du-plan",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.equations-et-inequations",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.angles-inscrits-et-polygones-reguliers",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.fonctions-numeriques",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.angles-orientes-et-trigonometrie",
+      "ordre": 6,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.notion-de-groupes",
+      "ordre": 7,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.produit-scalaire",
+      "ordre": 8,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.statistiques",
+      "ordre": 9,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.droites-et-cercles",
+      "ordre": 10,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.geometrie-dans-l-espace",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.transformations-du-plan",
+      "ordre": 12,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.statistiques-2nd",
+      "ordre": 9,
+      "trimestre": 2
+    }
+  ]
+}

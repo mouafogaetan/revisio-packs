@@ -1,0 +1,55 @@
+{
+  "id": "info.2nd-c",
+  "matiere": "Informatique",
+  "classes": [
+    "2nd-c"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "info.comprehension-et-usage-de-l-ia",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.mise-en-oeuvre-de-l-ordinateur",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.configuration-d-un-ordinateur",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.optimisation-de-l-ordinateur",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.production-d-un-document-numerique",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.execution-des-algorithmes",
+      "ordre": 6,
+      "trimestre": 2
+    },
+    {
+      "ref": "info.programmation-en-html",
+      "ordre": 7,
+      "trimestre": 2
+    },
+    {
+      "ref": "info.contenus-multimedia",
+      "ordre": 8,
+      "trimestre": 2
+    },
+    {
+      "ref": "info.reseaux-sociaux-et-humanite-numerique",
+      "ordre": 9,
+      "trimestre": 3
+    }
+  ]
+}

@@ -1,9 +1,80 @@
 {
   "id": "maths.1re-d",
-  "matiere": "maths",
-  "classes": ["1re-d"],
+  "matiere": "Mathématiques",
+  "classes": [
+    "1re-d"
+  ],
   "version": 1,
   "chapitres": [
-    { "ref": "maths.suites", "ordre": 2, "trimestre": 2, "titre": "Suites numériques (D)" }
+    {
+      "ref": "maths.equations-inequations-polynomiales-irrationnelles",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.systemes-equations-lineaires",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.trigonometrie",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.denombrement",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.barycentres",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.generalites-fonctions-numeriques",
+      "ordre": 6,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.continuite-limites",
+      "ordre": 7,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.derivation",
+      "ordre": 8,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.transformations-affines-plan",
+      "ordre": 9,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.representation-graphique-fonction",
+      "ordre": 10,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.suites-numeriques",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.statistiques",
+      "ordre": 12,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.orthogonalite-espace",
+      "ordre": 13,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.theorie-graphes",
+      "ordre": 14,
+      "trimestre": 3
+    }
   ]
 }

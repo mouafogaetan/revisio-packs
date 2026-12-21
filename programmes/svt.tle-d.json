@@ -1,0 +1,105 @@
+{
+  "id": "svt.tle-d",
+  "matiere": "SVTEEHB",
+  "classes": [
+    "tle-d"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "svt.echanges-cellulaires",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.metabolisme-energetique-chez-l-homme",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.reproduction-sexuee",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.brassage-genetique-et-unicite-des-individus",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.prevision-en-genetique-humaine",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.activites-reflexes",
+      "ordre": 6,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.fonctionnement-des-neurones",
+      "ordre": 7,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.activites-cerebrales-et-motricite-volontaire",
+      "ordre": 8,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.mecanismes-de-l-immunite",
+      "ordre": 9,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.dysfonctionnement-du-systeme-immunitaire",
+      "ordre": 10,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.sante-reproductive",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.sante-nutritionnelle",
+      "ordre": 12,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.secourisme",
+      "ordre": 13,
+      "trimestre": 3
+    },
+    {
+      "ref": "svt.mouvements-de-la-lithosphere",
+      "ordre": 14,
+      "trimestre": 3
+    },
+    {
+      "ref": "svt.evolution-de-l-homme",
+      "ordre": 15,
+      "trimestre": 3
+    },
+    {
+      "ref": "svt.transformation-et-conservation-des-fruits",
+      "ordre": 16,
+      "trimestre": 3
+    },
+    {
+      "ref": "svt.entomophagie",
+      "ordre": 17,
+      "trimestre": 3
+    },
+    {
+      "ref": "svt.production-de-biocarburants",
+      "ordre": 18,
+      "trimestre": 3
+    },
+    {
+      "ref": "svt.valorisation-des-dechets",
+      "ordre": 19,
+      "trimestre": 3
+    }
+  ]
+}

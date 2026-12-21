@@ -1,0 +1,71 @@
+{
+  "id": "info.1re-c",
+  "matiere": "Informatique",
+  "classes": [
+    "1re-c",
+    "1re-d"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "info.intelligence-artificielle-appliquee-et-enjeux-professionnels",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.utilisation-des-structures-iteratives",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.utilisation-des-fonctions-et-des-procedures",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.programmation-en-langage-c",
+      "ordre": 4,
+      "trimestre": 2
+    },
+    {
+      "ref": "info.programmation-en-html",
+      "ordre": 5,
+      "trimestre": 2
+    },
+    {
+      "ref": "info.programmation-en-javascript",
+      "ordre": 6,
+      "trimestre": 2
+    },
+    {
+      "ref": "info.installation-dun-systeme-dexploitation",
+      "ordre": 7,
+      "trimestre": 2
+    },
+    {
+      "ref": "info.utilisation-de-linvite-de-commandes",
+      "ordre": 8,
+      "trimestre": 3
+    },
+    {
+      "ref": "info.application-des-concepts-fondamentaux-de-la-securite-informatique",
+      "ordre": 9,
+      "trimestre": 3
+    },
+    {
+      "ref": "info.utilisation-des-fichiers-multimedias",
+      "ordre": 10,
+      "trimestre": 3
+    },
+    {
+      "ref": "info.description-des-concepts-de-base-des-systemes-dinformation",
+      "ordre": 11,
+      "trimestre": 3
+    },
+    {
+      "ref": "info.description-des-concepts-des-bases-de-donnees",
+      "ordre": 12,
+      "trimestre": 3
+    }
+  ]
+}

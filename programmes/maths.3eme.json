@@ -1,0 +1,100 @@
+{
+  "id": "maths.3eme",
+  "matiere": "Mathématiques",
+  "classes": [
+    "3eme"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "maths.arithmetique",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.thales-dans-le-triangle",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.nombres-reels",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.trigonometrie-dans-le-triangle-rectangle",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.calcul-litteral",
+      "ordre": 5,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.section-pyramide-cone",
+      "ordre": 6,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.multiplication-vecteur-reel",
+      "ordre": 7,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.coordonnees-d-un-vecteur",
+      "ordre": 8,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.equations-inequations-dans-r",
+      "ordre": 9,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.equations-de-droites",
+      "ordre": 10,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.equations-dans-rxr",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.angles-inscrits",
+      "ordre": 12,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.polygones-reguliers",
+      "ordre": 13,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.statistiques",
+      "ordre": 14,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.homothetie",
+      "ordre": 15,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.applications-lineaires-et-affines",
+      "ordre": 16,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.arithmetique-3e",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.statistiques-3e",
+      "ordre": 14,
+      "trimestre": 3
+    }
+  ]
+}

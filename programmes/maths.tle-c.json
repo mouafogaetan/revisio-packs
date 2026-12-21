@@ -1,0 +1,100 @@
+{
+  "id": "maths.tle-c",
+  "matiere": "Mathématiques",
+  "classes": [
+    "tle-c"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "maths.arithmetique-dans-z",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.nombres-complexes-approche-algebrique",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.fonctions-numeriques-variable-reelle",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.espaces-vectoriels-applications-lineaires-tle",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.statistiques-a-deux-variables",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.produit-vectoriel",
+      "ordre": 6,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.suites-numeriques-tle",
+      "ordre": 7,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.notion-de-graphes",
+      "ordre": 8,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.nombres-complexes-approche-geometrique",
+      "ordre": 9,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.similitudes-directes-planes",
+      "ordre": 10,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.primitives-d-une-fonction",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.fonctions-logarithmes",
+      "ordre": 12,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.probabilites",
+      "ordre": 13,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.fonctions-exponentielles",
+      "ordre": 14,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.coniques",
+      "ordre": 15,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.calcul-integral",
+      "ordre": 16,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.isometries-de-l-espace",
+      "ordre": 17,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.equations-differentielles",
+      "ordre": 18,
+      "trimestre": 3
+    }
+  ]
+}

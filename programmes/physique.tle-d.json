@@ -1,0 +1,105 @@
+{
+  "id": "physique.tle-d",
+  "matiere": "Physique",
+  "classes": [
+    "tle-d"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "physique.mesures-et-incertitudes",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.equations-aux-dimensions",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.interaction-gravitationnelle",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.interaction-electrique",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.interaction-magnetique",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.lois-de-newton",
+      "ordre": 6,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.mouvements-d-un-solide-dans-le-champ-de-pesanteur",
+      "ordre": 7,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.mouvements-de-particules-chargees",
+      "ordre": 8,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.pendules",
+      "ordre": 9,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.condensateur",
+      "ordre": 10,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.circuit-rlc",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.ondes-mecaniques",
+      "ordre": 12,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.superposition-des-ondes-mecaniques",
+      "ordre": 13,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.aspect-ondulatoire-de-la-lumiere",
+      "ordre": 14,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.effet-photoelectrique",
+      "ordre": 15,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.noyau-atomique",
+      "ordre": 16,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.radioactivite",
+      "ordre": 17,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.reactions-nucleaires-provoquees",
+      "ordre": 18,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.protection-contre-le-rayonnement",
+      "ordre": 19,
+      "trimestre": 3
+    }
+  ]
+}

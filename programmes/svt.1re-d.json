@@ -1,0 +1,75 @@
+{
+  "id": "svt.1re-d",
+  "matiere": "SVTEEHB",
+  "classes": [
+    "1re-d"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "svt.identite-biologique-des-organismes",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.renouvellement-moleculaire-et-code-genetique",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.genie-genetique-et-amelioration-des-caracteristiques-des-organismes",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.la-catalyse-enzymatique",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.l-energetique-biologique",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.conversion-de-l-energie-lumineuse-en-energie-chimique",
+      "ordre": 6,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.flux-d-energie-et-cycles-du-carbone-et-de-l-azote-dans-les-ecosystemes",
+      "ordre": 7,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.le-soi-et-le-non-soi",
+      "ordre": 8,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.deficience-du-systeme-immunitaire-le-vih-sida",
+      "ordre": 9,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.problemes-lies-a-la-sante-reproductive-des-adolescents",
+      "ordre": 10,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.education-nutritionnelle",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre",
+      "ordre": 12,
+      "trimestre": 3
+    },
+    {
+      "ref": "svt.structure-et-energie-interne-de-la-terre",
+      "ordre": 13,
+      "trimestre": 3
+    }
+  ]
+}

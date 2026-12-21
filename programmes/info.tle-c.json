@@ -1,0 +1,56 @@
+{
+  "id": "info.tle-c",
+  "matiere": "Informatique",
+  "classes": [
+    "tle-c",
+    "tle-d"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "info.intelligence-artificielle-projet-et-insertion",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.architecture-d-un-systeme-informatique",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.protection-d-un-environnement-de-travail",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.conception-d-un-systeme-d-information",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.algorithmes-et-structures-de-donnees",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "info.production-d-un-classeur",
+      "ordre": 6,
+      "trimestre": 2
+    },
+    {
+      "ref": "info.configuration-d-un-reseau-informatique",
+      "ordre": 7,
+      "trimestre": 2
+    },
+    {
+      "ref": "info.programmation-en-langage-c",
+      "ordre": 8,
+      "trimestre": 3
+    },
+    {
+      "ref": "info.implementation-d-une-base-de-donnees",
+      "ordre": 9,
+      "trimestre": 3
+    }
+  ]
+}

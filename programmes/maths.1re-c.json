@@ -1,9 +1,100 @@
 {
   "id": "maths.1re-c",
-  "matiere": "maths",
-  "classes": ["1re-c"],
+  "matiere": "Mathématiques",
+  "classes": [
+    "1re-c"
+  ],
   "version": 1,
   "chapitres": [
-    { "ref": "maths.suites", "ordre": 1, "trimestre": 1 }
+    {
+      "ref": "maths.equations-inequations-polynomiales-irrationnelles",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.systemes-equations-lineaires",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.geometrie-analytique-plan",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.trigonometrie-angles-orientes",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.denombrement",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.barycentre",
+      "ordre": 6,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.generalites-fonctions-numeriques",
+      "ordre": 7,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.derivation",
+      "ordre": 8,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.transformations-affines-plan",
+      "ordre": 9,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.representation-graphique-fonction",
+      "ordre": 10,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.espaces-vectoriels-applications-lineaires",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.suites-numeriques",
+      "ordre": 12,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.statistiques",
+      "ordre": 13,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.orthogonalite-espace",
+      "ordre": 14,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.introduction-theorie-graphes",
+      "ordre": 15,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.geometrie-analytique-espace",
+      "ordre": 16,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.spheres",
+      "ordre": 17,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.arcs-capables",
+      "ordre": 18,
+      "trimestre": 3
+    }
   ]
 }

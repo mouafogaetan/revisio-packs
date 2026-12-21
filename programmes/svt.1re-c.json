@@ -1,0 +1,75 @@
+{
+  "id": "svt.1re-c",
+  "matiere": "SVTEEHB",
+  "classes": [
+    "1re-c"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "svt.quelques-voies-de-regeneration-de-l-energie-par-les-organismes",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.depense-energetique-des-organismes",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.les-accidents-cardiovasculaires",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.immunologie",
+      "ordre": 4,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.sante-reproductive-problemes-lies-a-la-sante-reproductive-des-jeunes",
+      "ordre": 5,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.education-nutritionnelle",
+      "ordre": 6,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre",
+      "ordre": 7,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.alteration-des-roches",
+      "ordre": 8,
+      "trimestre": 3
+    },
+    {
+      "ref": "svt.structure-et-energie-interne-de-la-terre",
+      "ordre": 9,
+      "trimestre": 3
+    },
+    {
+      "ref": "svt.les-mouvements-des-plaques-lithospheriques",
+      "ordre": 10,
+      "trimestre": 3
+    },
+    {
+      "ref": "svt.flux-d-energie-et-cycle-du-carbone-dans-les-ecosystemes",
+      "ordre": 11,
+      "trimestre": 3
+    },
+    {
+      "ref": "svt.education-environnementale",
+      "ordre": 12,
+      "trimestre": 3
+    },
+    {
+      "ref": "svt.la-biotechnologie",
+      "ordre": 13,
+      "trimestre": 3
+    }
+  ]
+}

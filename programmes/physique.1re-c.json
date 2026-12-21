@@ -1,0 +1,125 @@
+{
+  "id": "physique.1re-c",
+  "matiere": "Physique",
+  "classes": [
+    "1re-c"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "physique.mesure-grandeurs-incertitudes",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.modelisation-phenomene",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.travail-force",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.puissance-force",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.energie-cinetique",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.energie-potentielle",
+      "ordre": 6,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.energie-mecanique",
+      "ordre": 7,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.mode-transfert-chaleur",
+      "ordre": 8,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.principe-echanges-chaleur",
+      "ordre": 9,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.lentilles-minces",
+      "ordre": 10,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.oeil-reduit",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.microscope-loupe",
+      "ordre": 12,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.lunette-telescope",
+      "ordre": 13,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.instruments-optiques-caracteristiques",
+      "ordre": 14,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.spectre-lumineux",
+      "ordre": 15,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.interaction-lumiere-matiere",
+      "ordre": 16,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.generateur-electrique",
+      "ordre": 17,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.recepteur-electrique",
+      "ordre": 18,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.point-fonctionnement",
+      "ordre": 19,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.flux-magnetique",
+      "ordre": 20,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.induction-electromagnetique",
+      "ordre": 21,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.generateurs-electromagnetiques",
+      "ordre": 22,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.energie-puissance-electrique",
+      "ordre": 23,
+      "trimestre": 3
+    }
+  ]
+}

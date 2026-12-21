@@ -1,0 +1,36 @@
+{
+  "id": "anglais.1re-c",
+  "matiere": "Anglais",
+  "classes": [
+    "1re-c",
+    "1re-d"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "anglais.family-and-social-life",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "anglais.economic-life-and-occupations",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "anglais.environment-wellbeing-and-health",
+      "ordre": 3,
+      "trimestre": 2
+    },
+    {
+      "ref": "anglais.citizenship-and-human-rights",
+      "ordre": 4,
+      "trimestre": 2
+    },
+    {
+      "ref": "anglais.media-and-communication",
+      "ordre": 5,
+      "trimestre": 3
+    }
+  ]
+}

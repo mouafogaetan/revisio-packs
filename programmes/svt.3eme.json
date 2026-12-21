@@ -1,0 +1,80 @@
+{
+  "id": "svt.3eme",
+  "matiere": "SVTEEHB",
+  "classes": [
+    "3eme"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "svt.ressemblances-et-differences",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.information-genetique",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.expression-de-l-information-genetique",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.microorganismes-dans-notre-environnement",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.prevention-de-la-contamination",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.reponse-immunitaire",
+      "ordre": 6,
+      "trimestre": 1
+    },
+    {
+      "ref": "svt.vih-sida",
+      "ordre": 7,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.aide-au-systeme-immunitaire",
+      "ordre": 8,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.circulation-sanguine",
+      "ordre": 9,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.oeil-et-vision",
+      "ordre": 10,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.endemies-et-epidemies",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "svt.seismes",
+      "ordre": 12,
+      "trimestre": 3
+    },
+    {
+      "ref": "svt.mouvements-de-terrain",
+      "ordre": 13,
+      "trimestre": 3
+    },
+    {
+      "ref": "svt.ecosystemes-foret-et-savane",
+      "ordre": 14,
+      "trimestre": 3
+    }
+  ]
+}

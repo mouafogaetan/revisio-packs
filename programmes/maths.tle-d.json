@@ -1,0 +1,75 @@
+{
+  "id": "maths.tle-d",
+  "matiere": "Mathématiques",
+  "classes": [
+    "tle-d"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "maths.nombres-complexes-approche-algebrique",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.fonctions-numeriques-variable-reelle",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.statistiques-a-deux-variables",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.suites-numeriques-tle",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.notion-de-graphes",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.nombres-complexes-approche-geometrique",
+      "ordre": 6,
+      "trimestre": 1
+    },
+    {
+      "ref": "maths.primitives-d-une-fonction",
+      "ordre": 7,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.fonctions-logarithmes",
+      "ordre": 8,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.probabilites",
+      "ordre": 9,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.similitudes-directes-planes",
+      "ordre": 10,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.fonctions-exponentielles",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "maths.calcul-integral",
+      "ordre": 12,
+      "trimestre": 3
+    },
+    {
+      "ref": "maths.equations-differentielles",
+      "ordre": 13,
+      "trimestre": 3
+    }
+  ]
+}

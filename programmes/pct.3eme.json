@@ -1,0 +1,110 @@
+{
+  "id": "pct.3eme",
+  "matiere": "PCT",
+  "classes": [
+    "3eme"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "pct.constituants-de-la-matiere",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "pct.classification-des-elements",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "pct.la-mole",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "pct.la-reaction-chimique",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "pct.electrolyse-et-synthese-de-l-eau",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "pct.solutions-aqueuses",
+      "ordre": 6,
+      "trimestre": 1
+    },
+    {
+      "ref": "pct.coupe-simple",
+      "ordre": 7,
+      "trimestre": 1
+    },
+    {
+      "ref": "pct.generalites-sur-la-transmission-du-mouvement-de-rotation",
+      "ordre": 8,
+      "trimestre": 1
+    },
+    {
+      "ref": "pct.systeme-poulies-courroie",
+      "ordre": 9,
+      "trimestre": 1
+    },
+    {
+      "ref": "pct.les-engrenages",
+      "ordre": 10,
+      "trimestre": 2
+    },
+    {
+      "ref": "pct.quelques-machines-simples",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "pct.courant-alternatif",
+      "ordre": 12,
+      "trimestre": 2
+    },
+    {
+      "ref": "pct.tensions-alternatives-sinusoidales",
+      "ordre": 13,
+      "trimestre": 2
+    },
+    {
+      "ref": "pct.energie-puissance-et-adaptateur-secteur",
+      "ordre": 14,
+      "trimestre": 2
+    },
+    {
+      "ref": "pct.les-petroles",
+      "ordre": 15,
+      "trimestre": 2
+    },
+    {
+      "ref": "pct.les-matieres-plastiques",
+      "ordre": 16,
+      "trimestre": 2
+    },
+    {
+      "ref": "pct.moteurs-a-combustion-interne",
+      "ordre": 17,
+      "trimestre": 3
+    },
+    {
+      "ref": "pct.moteur-electrique",
+      "ordre": 18,
+      "trimestre": 3
+    },
+    {
+      "ref": "pct.circuits-electriques-domestiques",
+      "ordre": 19,
+      "trimestre": 3
+    },
+    {
+      "ref": "pct.installation-simple-allumage-va-et-vient-et-securite",
+      "ordre": 20,
+      "trimestre": 3
+    }
+  ]
+}

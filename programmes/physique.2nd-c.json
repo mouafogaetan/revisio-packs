@@ -1,0 +1,130 @@
+{
+  "id": "physique.2nd-c",
+  "matiere": "Physique",
+  "classes": [
+    "2nd-c"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "physique.mesure-d-une-grandeur",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.expression-du-resultat-de-la-mesure",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.dressage-du-tableau-de-mesure",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.determination-d-une-grandeur-a-partir-d-un-graphique",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.relativite-du-mouvement",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.parametres-cinematiques",
+      "ordre": 6,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.types-de-mouvements",
+      "ordre": 7,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.equilibre-sous-deux-forces",
+      "ordre": 8,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.equilibre-sous-trois-forces",
+      "ordre": 9,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.equilibre-autour-d-un-axe-fixe",
+      "ordre": 10,
+      "trimestre": 1
+    },
+    {
+      "ref": "physique.principe-de-l-inertie",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.quantite-de-mouvement",
+      "ordre": 12,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.propagation-de-la-lumiere",
+      "ordre": 13,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.visibilite-d-un-objet",
+      "ordre": 14,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.reflexion-de-la-lumiere",
+      "ordre": 15,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.refraction-de-la-lumiere",
+      "ordre": 16,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.application-de-la-refraction",
+      "ordre": 17,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.les-resistors",
+      "ordre": 18,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.utilisation-des-resistors",
+      "ordre": 19,
+      "trimestre": 2
+    },
+    {
+      "ref": "physique.les-diodes",
+      "ordre": 20,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.les-transistors",
+      "ordre": 21,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.montages-electroniques-simples",
+      "ordre": 22,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.les-portes-logiques",
+      "ordre": 23,
+      "trimestre": 3
+    },
+    {
+      "ref": "physique.construction-des-circuits-logiques",
+      "ordre": 24,
+      "trimestre": 3
+    }
+  ]
+}
