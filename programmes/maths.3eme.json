@@ -7,11 +7,6 @@
   "version": 1,
   "chapitres": [
     {
-      "ref": "maths.arithmetique",
-      "ordre": 1,
-      "trimestre": 1
-    },
-    {
       "ref": "maths.thales-dans-le-triangle",
       "ordre": 2,
       "trimestre": 1
@@ -69,11 +64,6 @@
     {
       "ref": "maths.polygones-reguliers",
       "ordre": 13,
-      "trimestre": 3
-    },
-    {
-      "ref": "maths.statistiques",
-      "ordre": 14,
       "trimestre": 3
     },
     {

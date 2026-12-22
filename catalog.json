@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "minApp": "1.0.0",
   "classes": [
     {
@@ -101,19 +101,19 @@
     {
       "id": "anglais.2nd-c",
       "version": 1,
-      "sha256": "2efdeb04fb64b32a5a1b52b49d41a13144787bec8f409c8942bb26f1f200bd43",
+      "sha256": "ecb220a00ccf2ca4335f270ec6baf2bb2d403edbe020b008b8dd4f1c703be333",
       "url": "programmes/anglais.2nd-c.json"
     },
     {
       "id": "anglais.3eme",
       "version": 1,
-      "sha256": "15b715f38fd92414b9621364e5aa61884f7d0d9d635a970421f5d502dda4ccb1",
+      "sha256": "ab96010c9315c8962e4d9ef16f5d42344551425385c0bb4fddb9b929b25a41d8",
       "url": "programmes/anglais.3eme.json"
     },
     {
       "id": "anglais.tle-c",
       "version": 1,
-      "sha256": "fbcecdba8a54c8f1069ec8634d998017b43f672ed8ff06bfeba059b02f802c7b",
+      "sha256": "dc63d634135a19b8469457cbe2a976f06e01ba3ab576af05a0691f852648a90e",
       "url": "programmes/anglais.tle-c.json"
     },
     {
@@ -173,13 +173,13 @@
     {
       "id": "maths.2nd-c",
       "version": 1,
-      "sha256": "d50539cc4954c0fceb13705430ce70bc7dd1d0d74718866f868c5443758dd8ab",
+      "sha256": "9a076e8d1bb73dc1f8c84d056600a146e6c5e0d0b6367d20f7d323d45d865438",
       "url": "programmes/maths.2nd-c.json"
     },
     {
       "id": "maths.3eme",
       "version": 1,
-      "sha256": "02de46a822d470f83fc57b4a431142f36c5de8a15f5f4f57df84624e13213f2f",
+      "sha256": "ca1b7452328cc5c22b9a5255b2f538e18c6dce818d38eb23b784770dfdb3128d",
       "url": "programmes/maths.3eme.json"
     },
     {
@@ -262,8 +262,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 98745,
-      "sha256": "d5811901761308f577ce2f75f897739d286ad20a5c6202aa9be50f3b7b19ac71",
-      "url": "packs/anglais.citizenship-and-human-rights-1797884078835.zip"
+      "sha256": "6f31e46651f397746e943aee7b4100873dbd1b246a7d7121840c9825994e1356",
+      "url": "packs/anglais.citizenship-and-human-rights-1797962526572.zip"
     },
     {
       "id": "anglais.citizenship-and-human-rights-2nd",
@@ -271,17 +271,17 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 63057,
-      "sha256": "ab087f6309d0caa0daca53a854fdbccfa8feed0d0989228a59728a243d4c353a",
-      "url": "packs/anglais.citizenship-and-human-rights-2nd-1797884079015.zip"
+      "sha256": "bfb739e6c3a48be8e6e305fa67afa4076f0493de3cf1337e1e94c6a2c28457e5",
+      "url": "packs/anglais.citizenship-and-human-rights-2nd-1797962526616.zip"
     },
     {
       "id": "anglais.citizenship-and-human-rights-3e",
       "type": "chapitre",
       "matiere": "anglais",
       "version": "1.0.0",
-      "size": 78115,
-      "sha256": "669c2f8b1eeb9718c994583067b8a8e20f40a4de699fd036ab076b894c759bd5",
-      "url": "packs/anglais.citizenship-and-human-rights-3e-1797884079110.zip"
+      "size": 74351,
+      "sha256": "c83dfdf2a54cfa3a8fe3734187954f7756c8aa19880b18f5750fc4db0265f371",
+      "url": "packs/anglais.citizenship-and-human-rights-3e-1797962526664.zip"
     },
     {
       "id": "anglais.citizenship-and-human-rights-tle",
@@ -289,8 +289,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 88856,
-      "sha256": "25fe42300162a60b65f4e76c8dd2f0173faf4e0d2143bdab8f5774d494484fd0",
-      "url": "packs/anglais.citizenship-and-human-rights-tle-1797884079172.zip"
+      "sha256": "e68b2377a1bff01726f99439490ed7c28fa5b12e799a641f8d1806f14b7f5a0c",
+      "url": "packs/anglais.citizenship-and-human-rights-tle-1797962526718.zip"
     },
     {
       "id": "anglais.economic-life-and-occupations",
@@ -298,8 +298,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 84586,
-      "sha256": "b63075c52a0084e1e4b875fdbff25b9a3c329a20bfd91864306935eec8ebaa8e",
-      "url": "packs/anglais.economic-life-and-occupations-1797884079230.zip"
+      "sha256": "967d933f0b08dcfff9518f3f0785f6b24bd3e24d04f9f4f64616f1807a703815",
+      "url": "packs/anglais.economic-life-and-occupations-1797962526764.zip"
     },
     {
       "id": "anglais.economic-life-and-occupations-2nd",
@@ -307,8 +307,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 71059,
-      "sha256": "cc10f17d16b0bd8c9931b639e61fe644f76707784d6a6974b37ac9c10e67df8e",
-      "url": "packs/anglais.economic-life-and-occupations-2nd-1797884079287.zip"
+      "sha256": "3756df5601c87645132f29ef05a7a8808a25d3c2ade8ef7a30d8c0ead6c7b57d",
+      "url": "packs/anglais.economic-life-and-occupations-2nd-1797962526802.zip"
     },
     {
       "id": "anglais.economic-life-and-occupations-3e",
@@ -316,8 +316,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 78875,
-      "sha256": "8e996ef6374ff568541f44c3b08e1fdf9924a69210d37c9f649e85f1f7b2d957",
-      "url": "packs/anglais.economic-life-and-occupations-3e-1797884079332.zip"
+      "sha256": "0f076d706c12cd84f46f9e7ddad5a365e264930ae94e5343a6afa02f11a304c3",
+      "url": "packs/anglais.economic-life-and-occupations-3e-1797962526851.zip"
     },
     {
       "id": "anglais.economic-life-and-occupations-tle",
@@ -325,8 +325,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 94209,
-      "sha256": "049e1de583b214014198ee7d7d71cd2e881875188206fcea56b5966c1cd6aeb8",
-      "url": "packs/anglais.economic-life-and-occupations-tle-1797884079400.zip"
+      "sha256": "1255f6295762c323cf9d3f806c02097f76741d6e46fb7d43c21a0efa6526a405",
+      "url": "packs/anglais.economic-life-and-occupations-tle-1797962526904.zip"
     },
     {
       "id": "anglais.environment-well-being-and-health-2nd",
@@ -334,8 +334,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 69467,
-      "sha256": "c9dda8376a6e31c22c75a97e3506f1efaae947e7df77581370bd36f5d282f362",
-      "url": "packs/anglais.environment-well-being-and-health-2nd-1797884079444.zip"
+      "sha256": "d5225c52649e8866dffba5e86920ae9fe50de623a95de44a8aedfae3ca20e16a",
+      "url": "packs/anglais.environment-well-being-and-health-2nd-1797962526944.zip"
     },
     {
       "id": "anglais.environment-well-being-and-health-3e",
@@ -343,8 +343,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 82499,
-      "sha256": "6f3639a667bede4b647ca70c11c368f778f41e6e34f1c1a93e70aa3e6c8bdf86",
-      "url": "packs/anglais.environment-well-being-and-health-3e-1797884079488.zip"
+      "sha256": "2c0717e7101601abac93efe36c937e85c4559b57a1619db4bda7a2e9a5233d98",
+      "url": "packs/anglais.environment-well-being-and-health-3e-1797962526994.zip"
     },
     {
       "id": "anglais.environment-well-being-and-health-tle",
@@ -352,8 +352,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 108185,
-      "sha256": "83c1c34108d6879469adc1a153f4bfa09f7189ee6fdfacf00fcb55ff429d8dc7",
-      "url": "packs/anglais.environment-well-being-and-health-tle-1797884079536.zip"
+      "sha256": "e01a9f0300c3534cd84f694a8dc329fdab1f1c0b0d8145d2ba06cf05aa0d34e2",
+      "url": "packs/anglais.environment-well-being-and-health-tle-1797962527046.zip"
     },
     {
       "id": "anglais.environment-wellbeing-and-health",
@@ -361,8 +361,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 100668,
-      "sha256": "6acbf41f0c51ab83c73adaa6584a74227e001b80b4e16f55d6a9073c000b5e86",
-      "url": "packs/anglais.environment-wellbeing-and-health-1797884079591.zip"
+      "sha256": "c51dc118f3cb38a6d8b5328a6471256ec6f0dfab590e3ef2f58b08016d4d1ef3",
+      "url": "packs/anglais.environment-wellbeing-and-health-1797962527100.zip"
     },
     {
       "id": "anglais.family-and-social-life",
@@ -370,8 +370,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 93714,
-      "sha256": "3e7d93bb569d963c63a1943defe76eaaef0325434dad93cc551523299e699956",
-      "url": "packs/anglais.family-and-social-life-1797884079643.zip"
+      "sha256": "2c253554cc564010c81ce776081139e55fa2acf74e9f0e074f9d44b87f83ad06",
+      "url": "packs/anglais.family-and-social-life-1797962527159.zip"
     },
     {
       "id": "anglais.family-and-social-life-2nd",
@@ -379,8 +379,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 69066,
-      "sha256": "73f98a57b27a49c2eec6148f18935031e1a7180bb522d4b359fe13fc35ac9b09",
-      "url": "packs/anglais.family-and-social-life-2nd-1797884079682.zip"
+      "sha256": "5f4b1ebe76d9eb6aa293f0316c17bcc5ce638d7e7a310f3e96bd6ba1a47aa108",
+      "url": "packs/anglais.family-and-social-life-2nd-1797962527197.zip"
     },
     {
       "id": "anglais.family-and-social-life-3e",
@@ -388,8 +388,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 88336,
-      "sha256": "50292e351a41fb95dfe4445411e8316cd791122449130030859a95f1ad23e106",
-      "url": "packs/anglais.family-and-social-life-3e-1797884079758.zip"
+      "sha256": "8cd79775b76983267f56a0b3120b442c4552e08a2e8990ed9f0c31e2c9e7348f",
+      "url": "packs/anglais.family-and-social-life-3e-1797962527250.zip"
     },
     {
       "id": "anglais.family-and-social-life-tle",
@@ -397,8 +397,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 76745,
-      "sha256": "f9568be56e012af0e4287f2fc0f70f1c591b20360a2a8c483b150074b6d4d57d",
-      "url": "packs/anglais.family-and-social-life-tle-1797884079828.zip"
+      "sha256": "ea94bbbfa49c01a7b6faf7898f30bc17a52836bef57e053bbf88be51b8f49b26",
+      "url": "packs/anglais.family-and-social-life-tle-1797962527288.zip"
     },
     {
       "id": "anglais.media-and-communication",
@@ -406,8 +406,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 87181,
-      "sha256": "322ac34345747b80c8a9a9ddc231c7787d7e43bd5b623d570d83ed6e3157ad3e",
-      "url": "packs/anglais.media-and-communication-1797884079874.zip"
+      "sha256": "08df65aad259ff27de05cc45b9480d250bb47aec716d8c9fcd37aa23e96be3f2",
+      "url": "packs/anglais.media-and-communication-1797962527339.zip"
     },
     {
       "id": "anglais.media-and-communication-2nd",
@@ -415,8 +415,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 69017,
-      "sha256": "ed29e5d1dafdb2da1f2ecfa6e1780e7d2c515c21b704d61b0635371d79958da5",
-      "url": "packs/anglais.media-and-communication-2nd-1797884079908.zip"
+      "sha256": "86f118b78a469c97156d414c9376300fe69215dd753a2ff137d588403c7bc92f",
+      "url": "packs/anglais.media-and-communication-2nd-1797962527375.zip"
     },
     {
       "id": "anglais.media-and-communication-3e",
@@ -424,8 +424,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 84725,
-      "sha256": "20e75a2af674ab65a092b18e067a808790b2e38774d8fd8b7b580b3ac34ffa95",
-      "url": "packs/anglais.media-and-communication-3e-1797884079956.zip"
+      "sha256": "0f1a3bc19ab972825657d413c2c8a0cc16efc58bc7c6d8affcbfc621a3b537be",
+      "url": "packs/anglais.media-and-communication-3e-1797962527420.zip"
     },
     {
       "id": "anglais.media-and-communication-tle",
@@ -433,8 +433,8 @@
       "matiere": "anglais",
       "version": "1.0.0",
       "size": 90593,
-      "sha256": "74ec986bbd0af08b9df470bab87764a6d89f7fc31d24badadac1cad50ca0dc17",
-      "url": "packs/anglais.media-and-communication-tle-1797884079999.zip"
+      "sha256": "0630a3dd5397899c740128c3f5ea739c1bb3e6d583005e5d678cdd0b5f58feb3",
+      "url": "packs/anglais.media-and-communication-tle-1797962527467.zip"
     },
     {
       "id": "chimie.acides-alpha-amines",
@@ -442,8 +442,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 43102,
-      "sha256": "77ab7a09f0aedc0e56e99e9b8705f30adcb589feec27f79a86f38ce7ceb0d9d7",
-      "url": "packs/chimie.acides-alpha-amines-1797884080022.zip"
+      "sha256": "ba1a00e2ffef35047946e2eda9ac984374d902f8eaa1fe7e4c4c226e6a07c236",
+      "url": "packs/chimie.acides-alpha-amines-1797962527491.zip"
     },
     {
       "id": "chimie.acides-carboxyliques",
@@ -451,8 +451,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 54526,
-      "sha256": "45f4eafd022b9d1a51258484b70c079f65f40e6d6adec2ce968671f75961ccd9",
-      "url": "packs/chimie.acides-carboxyliques-1797884080050.zip"
+      "sha256": "29d9740a43bfa0f845df8d6565bde0e449b79de2c8862ef6e52521ea8d347961",
+      "url": "packs/chimie.acides-carboxyliques-1797962527521.zip"
     },
     {
       "id": "chimie.amines",
@@ -460,8 +460,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 29061,
-      "sha256": "5f3ff44e98c64a0aa48cbcf57da4fedaf8a5d6f87054d1321cfb474fabbeed08",
-      "url": "packs/chimie.amines-1797884080066.zip"
+      "sha256": "9e231342b91a6e37be490564ea544ca64b7f980eb82e053cb2ecdf31f210cf37",
+      "url": "packs/chimie.amines-1797962527537.zip"
     },
     {
       "id": "chimie.caracterisation-des-ions",
@@ -469,8 +469,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 19234,
-      "sha256": "02b22b9ce9a4b828cedd27578b2f3d88d666afe05b68e83c1f76a1d8e4ca0492",
-      "url": "packs/chimie.caracterisation-des-ions-1797884080094.zip"
+      "sha256": "9cde91c82852659d2f6acda8709522b979a872239de2fb13e11a70a66b5a1a27",
+      "url": "packs/chimie.caracterisation-des-ions-1797962527550.zip"
     },
     {
       "id": "chimie.cinetique-chimique",
@@ -478,8 +478,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 56618,
-      "sha256": "525f7d37643360685e233111b6caf4edb5c95582ed5112f7b1cea7959cf610a5",
-      "url": "packs/chimie.cinetique-chimique-1797884080122.zip"
+      "sha256": "174aa29f6ecb574d7af0cc2815beec7745a0d1e03c6768420c48ab30d21ed833",
+      "url": "packs/chimie.cinetique-chimique-1797962527577.zip"
     },
     {
       "id": "chimie.classification-periodique",
@@ -487,8 +487,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 23244,
-      "sha256": "959891b8671b036e39b0132818a6f7819f2447ad7a7e8da094dd4a1de00f0ec2",
-      "url": "packs/chimie.classification-periodique-1797884080139.zip"
+      "sha256": "61150976130c791ee610c22b8f6d5abba68f0e67239667b351d6f1f8000075fe",
+      "url": "packs/chimie.classification-periodique-1797962527592.zip"
     },
     {
       "id": "chimie.composes-ioniques",
@@ -496,8 +496,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 13250,
-      "sha256": "1a6bc79e852297b7618ec2443211954710e2b34a37896a47f550e030330558b6",
-      "url": "packs/chimie.composes-ioniques-1797884080149.zip"
+      "sha256": "aeef33e0fe8889639017a5af9a8842b2146f5d2ccd98cb6ce8ba4c904e90239e",
+      "url": "packs/chimie.composes-ioniques-1797962527604.zip"
     },
     {
       "id": "chimie.dosages-acido-basiques",
@@ -505,8 +505,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 41954,
-      "sha256": "e91e295ee6323e479400b4cf90345a3157ee7ea9e9f4799ada56daf6f5ee9757",
-      "url": "packs/chimie.dosages-acido-basiques-1797884080170.zip"
+      "sha256": "6b0160d07d41e6557455b4ffc8ac7fcdd7099b308a3158f227b2ea047fb51b9a",
+      "url": "packs/chimie.dosages-acido-basiques-1797962527625.zip"
     },
     {
       "id": "chimie.force-d-un-acide-et-d-une-base",
@@ -514,8 +514,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 36732,
-      "sha256": "0b48af7d0f3ca2730c67ad3bcdb78abce2f700b4621d2848a83824e2f2cfc7a5",
-      "url": "packs/chimie.force-d-un-acide-et-d-une-base-1797884080191.zip"
+      "sha256": "10383311e7c05a40e35131633fd693e5a37c2ede23cb98ee98f43b3e433662c4",
+      "url": "packs/chimie.force-d-un-acide-et-d-une-base-1797962527647.zip"
     },
     {
       "id": "chimie.generalisation-de-la-notion-doxydoreduction",
@@ -523,8 +523,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 28736,
-      "sha256": "dabd82705189df7ea17e943f2c2c3cfd6b7f96abad4a8ff4956179f3b5c24fb6",
-      "url": "packs/chimie.generalisation-de-la-notion-doxydoreduction-1797884080207.zip"
+      "sha256": "2326e982f8aca966132a4345768e592e74c5e1af0e2f5179fcd525b23f7029a9",
+      "url": "packs/chimie.generalisation-de-la-notion-doxydoreduction-1797962527664.zip"
     },
     {
       "id": "chimie.generalites-acides-et-bases",
@@ -532,8 +532,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 12228,
-      "sha256": "1e1b300b5a50e1e68260b910b39115608449184d541bbadb8f22022477bffe01",
-      "url": "packs/chimie.generalites-acides-et-bases-1797884080217.zip"
+      "sha256": "01fbdde3e4607a88729c9946c0fdd9c7f35391447e1905ec735c74137cca8e7b",
+      "url": "packs/chimie.generalites-acides-et-bases-1797962527674.zip"
     },
     {
       "id": "chimie.generalites-sur-loxydoreduction-en-solution-aqueuse",
@@ -541,8 +541,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 16378,
-      "sha256": "0b26b595059b23cad438f9a1e13621788041c6ab968f456f714801e765645618",
-      "url": "packs/chimie.generalites-sur-loxydoreduction-en-solution-aqueuse-1797884080232.zip"
+      "sha256": "51d1eb0be6a7e946dba2500d26e4da1a07fe9539130842e815945701cff6bd81",
+      "url": "packs/chimie.generalites-sur-loxydoreduction-en-solution-aqueuse-1797962527684.zip"
     },
     {
       "id": "chimie.introduction-a-la-chimie-organique",
@@ -550,8 +550,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 42876,
-      "sha256": "9f93518e681b7b7c792aea1844abfc2145ba1e284b7844d09d62c5bd6a481907",
-      "url": "packs/chimie.introduction-a-la-chimie-organique-1797884080279.zip"
+      "sha256": "f04a62cd0d7dd7473347543a6bfc6220a4a03e5ed14755d81ce2bb722cecb965",
+      "url": "packs/chimie.introduction-a-la-chimie-organique-1797962527709.zip"
     },
     {
       "id": "chimie.le-noyau-atomique",
@@ -559,8 +559,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 29475,
-      "sha256": "54ca78ca7e3e6df7d9ebff58e8ba27096ce521562be964c3b73fec1ec615389c",
-      "url": "packs/chimie.le-noyau-atomique-1797884080297.zip"
+      "sha256": "ab40c40486b12794b9a858c2ffd48aa7d3dc33d9ada6eb175f9c85acba856e46",
+      "url": "packs/chimie.le-noyau-atomique-1797962527727.zip"
     },
     {
       "id": "chimie.les-alcanes",
@@ -568,8 +568,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 28238,
-      "sha256": "df5b76fbcc7667f8425a7722ce56f84e0d2dd91dcc32548f3457cf2b20793f5a",
-      "url": "packs/chimie.les-alcanes-1797884080312.zip"
+      "sha256": "eb5b232317c6d54bdebbe6ad74406f4d9da3c68e94f3f245c5edf6ef25ce788b",
+      "url": "packs/chimie.les-alcanes-1797962527743.zip"
     },
     {
       "id": "chimie.les-alcenes-et-les-alcynes",
@@ -577,8 +577,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 45723,
-      "sha256": "00c43233afc86e16a650950c1bd61d1013490cdc9fc9478f3d28f0e695f67b39",
-      "url": "packs/chimie.les-alcenes-et-les-alcynes-1797884080338.zip"
+      "sha256": "ca24947db691bfbd306b683cf5e5e4d189785d8b96d42ca64901b28ef7dbcd5e",
+      "url": "packs/chimie.les-alcenes-et-les-alcynes-1797962527771.zip"
     },
     {
       "id": "chimie.les-composes-aromatiques",
@@ -586,8 +586,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 29357,
-      "sha256": "37f595b0981ee5211dfb1d8f6fd8bb07d62819c08bd9b3801ce500a494d3b6e9",
-      "url": "packs/chimie.les-composes-aromatiques-1797884080355.zip"
+      "sha256": "bb8aade577e7875687e41ebcebdd0cd23587d511e7a6ebbd7aaa81b2e49216b8",
+      "url": "packs/chimie.les-composes-aromatiques-1797962527787.zip"
     },
     {
       "id": "chimie.les-composes-oxygenes",
@@ -595,8 +595,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 41321,
-      "sha256": "61eb7367c633601d8a756eac2388143f382830070d7580e2e869944d0a67e8ba",
-      "url": "packs/chimie.les-composes-oxygenes-1797884080376.zip"
+      "sha256": "6e11d3d192f4473b7aca55e2ba25a634fd2fa106592aaf05e79bedf025a06d33",
+      "url": "packs/chimie.les-composes-oxygenes-1797962527808.zip"
     },
     {
       "id": "chimie.molecules-et-volume-molaire",
@@ -604,8 +604,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 28290,
-      "sha256": "89378b4d69dc65c62088c845c0bd9612823ce47541a0100611638168d4ebcbb7",
-      "url": "packs/chimie.molecules-et-volume-molaire-1797884080396.zip"
+      "sha256": "478f595e2a251e64a559612573333eb17f0f81788fee44512109fde4737b6b5b",
+      "url": "packs/chimie.molecules-et-volume-molaire-1797962527824.zip"
     },
     {
       "id": "chimie.notion-de-couple-oxydant-reducteur-et-classification-electrochimique",
@@ -613,8 +613,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 18566,
-      "sha256": "8a2bacbc5c335d7d63723eab66127d00eda90fa3b22aa0a90214f154968cc5e7",
-      "url": "packs/chimie.notion-de-couple-oxydant-reducteur-et-classification-electrochimique-1797884080411.zip"
+      "sha256": "a8d559a9097b54b04d92de4d0f43c89b94199824cef3b89f83bc6a793c0565dc",
+      "url": "packs/chimie.notion-de-couple-oxydant-reducteur-et-classification-electrochimique-1797962527836.zip"
     },
     {
       "id": "chimie.notion-de-ph",
@@ -622,8 +622,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 25505,
-      "sha256": "234ab4bae3196e194501eb48f977cd72e20a67d21ad3f79c9332b95591f6535a",
-      "url": "packs/chimie.notion-de-ph-1797884080431.zip"
+      "sha256": "82d18e26a2efa6a6004efb7fde594384d2141e2fd564d70f317c1bcbb3a82995",
+      "url": "packs/chimie.notion-de-ph-1797962527854.zip"
     },
     {
       "id": "chimie.piles",
@@ -631,8 +631,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 32748,
-      "sha256": "4a1a4853b7cbaa4336097ec2d36798d1e02f223a8d3c044d42f70e7e9dbbe5ba",
-      "url": "packs/chimie.piles-1797884080453.zip"
+      "sha256": "e31c9f8e525fb46ed27edde7186f08edb6fbc8a923fcfdf022a3c80bec127ab7",
+      "url": "packs/chimie.piles-1797962527874.zip"
     },
     {
       "id": "chimie.proprietes-chimiques-des-alcools",
@@ -640,8 +640,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 42878,
-      "sha256": "31aece42199c596c89f2724e810da758ddf687a4f2a0c427ae96ce12797f0790",
-      "url": "packs/chimie.proprietes-chimiques-des-alcools-1797884080479.zip"
+      "sha256": "539c9d53f3f22a77b8d34219d69f1d58448fa89aeaf9f61371defe05ca181a3d",
+      "url": "packs/chimie.proprietes-chimiques-des-alcools-1797962527898.zip"
     },
     {
       "id": "chimie.solutions-acides-basiques-et-neutres",
@@ -649,8 +649,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 27549,
-      "sha256": "9263483c9fe2135c999f567fe68fb2d772306b7572cdaf52ed2516bca538f9b7",
-      "url": "packs/chimie.solutions-acides-basiques-et-neutres-1797884080500.zip"
+      "sha256": "68cf1a6e1a377ceec9d13a7cd9909000fac4984985af57f8d95e42aa0480b9a8",
+      "url": "packs/chimie.solutions-acides-basiques-et-neutres-1797962527921.zip"
     },
     {
       "id": "chimie.solutions-aqueuses",
@@ -658,8 +658,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 30279,
-      "sha256": "a3fcf3334d3abbae94df2731869098b5c71a171b8f1a9f037fbe6bfb698c0855",
-      "url": "packs/chimie.solutions-aqueuses-1797884080519.zip"
+      "sha256": "00bf22b238c3b3a6fe91e3ab12ab9674a9b28922de6acc2bcc95881b6f66829a",
+      "url": "packs/chimie.solutions-aqueuses-1797962527939.zip"
     },
     {
       "id": "chimie.stereochimie",
@@ -667,8 +667,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 33146,
-      "sha256": "293ea2e1a8f083e793f4862e591d9032efe75266dd5e235055fa4407904dac8d",
-      "url": "packs/chimie.stereochimie-1797884080538.zip"
+      "sha256": "7657a5fa2e0876a3351003b5b5b543d4cb33cd1c63d85349d5e01c1beb1e05f0",
+      "url": "packs/chimie.stereochimie-1797962527958.zip"
     },
     {
       "id": "chimie.structure-electronique-des-atomes",
@@ -676,8 +676,8 @@
       "matiere": "chimie",
       "version": "1.0.0",
       "size": 23721,
-      "sha256": "4e334094802c9563df0556a509bdf1a6f24383a69898b02bdb09ae4d4da7d56c",
-      "url": "packs/chimie.structure-electronique-des-atomes-1797884080555.zip"
+      "sha256": "c3fcc7433b5e01cd21ba2e734b7e7c3be4adff4b32e443f0484e1d506f1bb4ef",
+      "url": "packs/chimie.structure-electronique-des-atomes-1797962527978.zip"
     },
     {
       "id": "info.algorithmes-et-structures-de-donnees",
@@ -685,8 +685,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 33343,
-      "sha256": "4265eedee73e98e56d037e609b206d616de761d9f459c6374ae8fc1aa93d82fd",
-      "url": "packs/info.algorithmes-et-structures-de-donnees-1797884080575.zip"
+      "sha256": "eb04ea35ff1207fc98339fde5572033a3048a3dafc2c3a2eaf2b95081891e513",
+      "url": "packs/info.algorithmes-et-structures-de-donnees-1797962527996.zip"
     },
     {
       "id": "info.application-des-concepts-fondamentaux-de-la-securite-informatique",
@@ -694,8 +694,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 31609,
-      "sha256": "d812ac4c499338030fed87da099a64a33bea282cebd47970e4fb9d6b22fe33b3",
-      "url": "packs/info.application-des-concepts-fondamentaux-de-la-securite-informatique-1797884080595.zip"
+      "sha256": "22f72f045b5565d31257b923167970924ab1b2bcd62e34b619338c29010c745b",
+      "url": "packs/info.application-des-concepts-fondamentaux-de-la-securite-informatique-1797962528014.zip"
     },
     {
       "id": "info.approches-de-developpement-logiciel",
@@ -703,8 +703,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 12243,
-      "sha256": "49cf28944cca1eb29f8035b85af2f976af278ba1f5eb23bb13f0671107728ae5",
-      "url": "packs/info.approches-de-developpement-logiciel-1797884080606.zip"
+      "sha256": "fe742e6773c8d8dbfd64c34a79ba53b882242a77e8482dc3894bf1fa0a9f36af",
+      "url": "packs/info.approches-de-developpement-logiciel-1797962528023.zip"
     },
     {
       "id": "info.architecture-d-un-systeme-informatique",
@@ -712,8 +712,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 83779,
-      "sha256": "33d4744a6cb220b63bf1a70f81e0a85bd072014942d778c2a759c0b18883e922",
-      "url": "packs/info.architecture-d-un-systeme-informatique-1797884080630.zip"
+      "sha256": "8f53b2009d55c93a2a559b585424be123f36c400b309ace6a164ab743a31be19",
+      "url": "packs/info.architecture-d-un-systeme-informatique-1797962528047.zip"
     },
     {
       "id": "info.architecture-de-l-ordinateur",
@@ -721,8 +721,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 306058,
-      "sha256": "01780a1ee98ec18073feae9bb1b05d79f815cdcbf8827c4e59ba2432150b78f7",
-      "url": "packs/info.architecture-de-l-ordinateur-1797884080695.zip"
+      "sha256": "2ad458cb7ac6dc998ef2e2b5214873725a52082ccbf37022e4eee44b791ca0cc",
+      "url": "packs/info.architecture-de-l-ordinateur-1797962528101.zip"
     },
     {
       "id": "info.comprehension-et-usage-de-l-ia",
@@ -730,8 +730,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 25209,
-      "sha256": "ed0f58d0f8fc80f3140490b2a5f624e69ad01fb24cdb1b841827cbe723971ae6",
-      "url": "packs/info.comprehension-et-usage-de-l-ia-1797884080719.zip"
+      "sha256": "2b37e5d14d18d2de207170168dc974cdeff3e26affa631238925e6efaa139203",
+      "url": "packs/info.comprehension-et-usage-de-l-ia-1797962528117.zip"
     },
     {
       "id": "info.conception-d-un-systeme-d-information",
@@ -739,8 +739,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 54990,
-      "sha256": "08f6615db7d6feafab4047f32791c9b69fa822e0f5c25af0eedbf2f269d809fe",
-      "url": "packs/info.conception-d-un-systeme-d-information-1797884080746.zip"
+      "sha256": "37eb2be7e2dc4c811c7182e5d516ce764f6bdf28853769c22d610eefbd645fdc",
+      "url": "packs/info.conception-d-un-systeme-d-information-1797962528143.zip"
     },
     {
       "id": "info.concepts-du-developpement-logiciel",
@@ -748,8 +748,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 15367,
-      "sha256": "e79ca74e1232c489fcf234c35e870e8f2c8a492811b06dbb7c30f74c22b8bc89",
-      "url": "packs/info.concepts-du-developpement-logiciel-1797884080757.zip"
+      "sha256": "f180f1888af2474aaca95dbe228a5dabdc1dd12b9033dc4eab34cc52def3983f",
+      "url": "packs/info.concepts-du-developpement-logiciel-1797962528153.zip"
     },
     {
       "id": "info.configuration-d-un-ordinateur",
@@ -757,8 +757,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 22164,
-      "sha256": "cecdd2fe51d35c5b67924e9969f38e3f41e17b4b437a4e362841daf7035d01a1",
-      "url": "packs/info.configuration-d-un-ordinateur-1797884080770.zip"
+      "sha256": "52205200fc32f39586fe569568a2b7ceaa286808073824cc244a85b3cf85f220",
+      "url": "packs/info.configuration-d-un-ordinateur-1797962528166.zip"
     },
     {
       "id": "info.configuration-d-un-reseau-informatique",
@@ -766,8 +766,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 68936,
-      "sha256": "b7db0743e45071e79b547b3c1483be9a220b52bc9a2e1c77ee1220aaac670653",
-      "url": "packs/info.configuration-d-un-reseau-informatique-1797884080806.zip"
+      "sha256": "c075347e6dee25321726bdeb545dd39f935825419f55f80164a76e104e88620b",
+      "url": "packs/info.configuration-d-un-reseau-informatique-1797962528216.zip"
     },
     {
       "id": "info.contenus-multimedia",
@@ -775,8 +775,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 18551,
-      "sha256": "b6ec90ceca83fcae6046a692c293158779e0823dca123badb4465598bec24ed4",
-      "url": "packs/info.contenus-multimedia-1797884080818.zip"
+      "sha256": "4b245132b5a21003ba3147d96e864d24145cb83cf9b0652707c69eb2c55a4d22",
+      "url": "packs/info.contenus-multimedia-1797962528230.zip"
     },
     {
       "id": "info.decouverte-d-un-environnement-d-ia",
@@ -784,8 +784,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 21978,
-      "sha256": "d533089c6085ba56ac017e85022e946d0f0f2d352065d34da9b27b7de3bd4775",
-      "url": "packs/info.decouverte-d-un-environnement-d-ia-1797884080832.zip"
+      "sha256": "ba1556d95222d191bea345c697b0b2ea84f59d737a7fd5e861d67ea27ecdacce",
+      "url": "packs/info.decouverte-d-un-environnement-d-ia-1797962528244.zip"
     },
     {
       "id": "info.description-des-concepts-de-base-des-systemes-dinformation",
@@ -793,8 +793,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 28324,
-      "sha256": "d9bdfd42c788fa0a0a6898dd6df916fb1c4bccfad58efe894dcca94706028c5f",
-      "url": "packs/info.description-des-concepts-de-base-des-systemes-dinformation-1797884080849.zip"
+      "sha256": "231d3a867133cbb3641812de99a247e111296dde07e76b013fffc809dfacc1b0",
+      "url": "packs/info.description-des-concepts-de-base-des-systemes-dinformation-1797962528263.zip"
     },
     {
       "id": "info.description-des-concepts-des-bases-de-donnees",
@@ -802,8 +802,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 26320,
-      "sha256": "f5a31923feb284705e843f0c83f26aef15f67454f9c99e98be1e2791e3d76a18",
-      "url": "packs/info.description-des-concepts-des-bases-de-donnees-1797884080866.zip"
+      "sha256": "fc47849f57388cf1850583abd3102b25cf05f2d52c7feaff423f3462651a41e7",
+      "url": "packs/info.description-des-concepts-des-bases-de-donnees-1797962528282.zip"
     },
     {
       "id": "info.ethique-et-empathie-numeriques",
@@ -811,8 +811,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 15499,
-      "sha256": "c2f5f8dbbbb2c93e76607af272ff0548def313dc9b686934132f90a68cb20e4a",
-      "url": "packs/info.ethique-et-empathie-numeriques-1797884080876.zip"
+      "sha256": "edbba9de43589e77a3ae9f5c5cbf12b29afe5dd5f5c7bafe36caacdf140778c0",
+      "url": "packs/info.ethique-et-empathie-numeriques-1797962528291.zip"
     },
     {
       "id": "info.execution-des-algorithmes",
@@ -820,8 +820,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 40528,
-      "sha256": "7768f5696e4028f6cbaeb24975136bb069b29e830766ee8d695b87bdf411ae57",
-      "url": "packs/info.execution-des-algorithmes-1797884080899.zip"
+      "sha256": "07783a03d0581482e31a4d0de49b9f92e9b15c9dfeae67017614a17598dc8e6b",
+      "url": "packs/info.execution-des-algorithmes-1797962528314.zip"
     },
     {
       "id": "info.implementation-d-une-base-de-donnees",
@@ -829,8 +829,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 35371,
-      "sha256": "c70b212efaa88eb87f37372451f8a3f3173640bf71f6e394208ff4bea9893165",
-      "url": "packs/info.implementation-d-une-base-de-donnees-1797884080920.zip"
+      "sha256": "5344cccfcfaa9d4bf45c0448c8eb96817eeed8ae3f6f0d220dc431ea6f20a55d",
+      "url": "packs/info.implementation-d-une-base-de-donnees-1797962528335.zip"
     },
     {
       "id": "info.initiation-a-la-pao",
@@ -838,8 +838,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 8765,
-      "sha256": "60ede0a204879bdfef62f94ddafc3804b0711343bcc826b12bdebacbd2719e40",
-      "url": "packs/info.initiation-a-la-pao-1797884080928.zip"
+      "sha256": "776b066309bd0c8bdfc20ae871466ab20501e0b1bed36af897432101288ad8e2",
+      "url": "packs/info.initiation-a-la-pao-1797962528343.zip"
     },
     {
       "id": "info.installation-dun-systeme-dexploitation",
@@ -847,8 +847,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 30954,
-      "sha256": "50959d5c4f5423c19aeedd86d4a389504da637d5e246ad3d2bb82b469a504913",
-      "url": "packs/info.installation-dun-systeme-dexploitation-1797884080948.zip"
+      "sha256": "9d67dc3499d3877e863781bc73c829b1f9ee5e80152ebd40e682ef57f8837bad",
+      "url": "packs/info.installation-dun-systeme-dexploitation-1797962528362.zip"
     },
     {
       "id": "info.intelligence-artificielle-appliquee-et-enjeux-professionnels",
@@ -856,8 +856,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 27239,
-      "sha256": "0a4b74d2f2df757c1496ae8e33eccdd810c6d8bb065c5fc8f4ae99ddbd3cfbf5",
-      "url": "packs/info.intelligence-artificielle-appliquee-et-enjeux-professionnels-1797884080966.zip"
+      "sha256": "6cc4c0d6f935bdec479a9b47b49342cd29e0f40db36946dd9d74a220361055b9",
+      "url": "packs/info.intelligence-artificielle-appliquee-et-enjeux-professionnels-1797962528378.zip"
     },
     {
       "id": "info.intelligence-artificielle-projet-et-insertion",
@@ -865,8 +865,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 27257,
-      "sha256": "746e412604baa194e8779fcc21d997436b44cf0f3afab8f0444e348e0789435c",
-      "url": "packs/info.intelligence-artificielle-projet-et-insertion-1797884080981.zip"
+      "sha256": "740bf0556712409a48399ebdd9efe604766955885dfd0952d7aea62df2c03557",
+      "url": "packs/info.intelligence-artificielle-projet-et-insertion-1797962528394.zip"
     },
     {
       "id": "info.langage-de-definition-des-algorithmes",
@@ -874,8 +874,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 12739,
-      "sha256": "a386a1a2626415731efa2cecfa61056d4938388298339bac5d69e896626e9a2e",
-      "url": "packs/info.langage-de-definition-des-algorithmes-1797884080991.zip"
+      "sha256": "694c524123952153e8e916e74a50ea02792ac272456b5a8bf7945effba46ef86",
+      "url": "packs/info.langage-de-definition-des-algorithmes-1797962528403.zip"
     },
     {
       "id": "info.logiciel-de-publication",
@@ -883,8 +883,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 15492,
-      "sha256": "ab83152956da1fb0c147a65e5ae1fe0091fdaf30525d75bf0c859d6d7da051b3",
-      "url": "packs/info.logiciel-de-publication-1797884081000.zip"
+      "sha256": "05943ab6ffaed0d41d55aabfccb39c5f32caab1ad43a157bf5f413d7f2e2a59b",
+      "url": "packs/info.logiciel-de-publication-1797962528413.zip"
     },
     {
       "id": "info.logiciel-de-traitement-de-texte",
@@ -892,8 +892,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 22370,
-      "sha256": "27fcfd6c81f50d8f7c47e13cd76d4841d482121b93c71dcfdc15c0d53905bb4b",
-      "url": "packs/info.logiciel-de-traitement-de-texte-1797884081015.zip"
+      "sha256": "b1a03eb5dd457ceb26121648fe8f07b080f52ea4e558f32f7feb89d763538962",
+      "url": "packs/info.logiciel-de-traitement-de-texte-1797962528427.zip"
     },
     {
       "id": "info.loi-et-ethique-numerique",
@@ -901,8 +901,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 9826,
-      "sha256": "94be7d43992498760bc3aa256f13467fb5583c8a735a0909aca34364b921d99f",
-      "url": "packs/info.loi-et-ethique-numerique-1797884081022.zip"
+      "sha256": "7bbb143edca3a3fdbd93572cab390d208615a4654b578b9dd57b97eeea020c8b",
+      "url": "packs/info.loi-et-ethique-numerique-1797962528435.zip"
     },
     {
       "id": "info.maintenance-de-premier-niveau",
@@ -910,8 +910,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 21712,
-      "sha256": "dfdc202200b9967dcb9b0f909885583a0eeb74675ef46d41b40fb427ea7af33d",
-      "url": "packs/info.maintenance-de-premier-niveau-1797884081037.zip"
+      "sha256": "20f691a35ffd5c1434e44ba6a04dcc9799a815d3af5da46407380e85f8aa2e4d",
+      "url": "packs/info.maintenance-de-premier-niveau-1797962528448.zip"
     },
     {
       "id": "info.maitrise-des-medias-et-de-l-information",
@@ -919,8 +919,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 17331,
-      "sha256": "6be7bae5a93e22b9c18483a097a305268c0f5e0a4c667f22c0aec3d41ea7bd03",
-      "url": "packs/info.maitrise-des-medias-et-de-l-information-1797884081050.zip"
+      "sha256": "ffa4b4022085a48e6bcaf8e1e5ff30d1e7ed0a8f0fd9eb5e40f8e3d8db444375",
+      "url": "packs/info.maitrise-des-medias-et-de-l-information-1797962528459.zip"
     },
     {
       "id": "info.mise-en-oeuvre-de-l-ordinateur",
@@ -928,8 +928,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 22235,
-      "sha256": "a0a3da3049d0cbe1d0d237e62c2b45b428df4fd958ba205808970dced5348e78",
-      "url": "packs/info.mise-en-oeuvre-de-l-ordinateur-1797884081064.zip"
+      "sha256": "b7f860be1a2bc441ab6cd61943855a5a505139a8a9ea1f7fd76feb78164377db",
+      "url": "packs/info.mise-en-oeuvre-de-l-ordinateur-1797962528473.zip"
     },
     {
       "id": "info.optimisation-de-l-ordinateur",
@@ -937,8 +937,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 23529,
-      "sha256": "e1f92998913cc443c6dea0c8775c8558ee559d11ff1e10c6e837720a10c0871f",
-      "url": "packs/info.optimisation-de-l-ordinateur-1797884081079.zip"
+      "sha256": "4da064f29f04facc82369ffbc10afc74a5928f5ea8bdb2c6326b4aa0807e5dc7",
+      "url": "packs/info.optimisation-de-l-ordinateur-1797962528494.zip"
     },
     {
       "id": "info.organisation-des-donnees",
@@ -946,8 +946,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 29547,
-      "sha256": "f320929f5dde0b02032737003fd3899db861234af683249793e574f1796b9a6d",
-      "url": "packs/info.organisation-des-donnees-1797884081096.zip"
+      "sha256": "e550e29bfad88da37d9ab40e2c5e9be6f8169fb8d262b7f7061dd328d8f24af6",
+      "url": "packs/info.organisation-des-donnees-1797962528512.zip"
     },
     {
       "id": "info.production-d-un-classeur",
@@ -955,8 +955,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 30306,
-      "sha256": "bc68500f557bf94e77de6f21c887eec0f0d7d96611f1517ae3de635189d3af0b",
-      "url": "packs/info.production-d-un-classeur-1797884081113.zip"
+      "sha256": "723cb7873411d5be65fef45dd999a28710165964415339997629ead59710ca98",
+      "url": "packs/info.production-d-un-classeur-1797962528530.zip"
     },
     {
       "id": "info.production-d-un-document-numerique",
@@ -964,8 +964,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 24326,
-      "sha256": "de6011b9e94ab89f202748b597c78c628a89408a28e88b7cd1395a225116fe82",
-      "url": "packs/info.production-d-un-document-numerique-1797884081129.zip"
+      "sha256": "21b0b2bcf1109c438d3626b3bbb27f56bcfe9757d7abac233e1e7df20c56417e",
+      "url": "packs/info.production-d-un-document-numerique-1797962528544.zip"
     },
     {
       "id": "info.programmation-en-html",
@@ -973,8 +973,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 54666,
-      "sha256": "c6f94bb927c172b6db77a820532574322e76eb690a321ba4cfb6971a780f450a",
-      "url": "packs/info.programmation-en-html-1797884081155.zip"
+      "sha256": "e75c4b1b343000e497c13e49071e283e242ded85b9241cc52e4a05c5ec308a6f",
+      "url": "packs/info.programmation-en-html-1797962528571.zip"
     },
     {
       "id": "info.programmation-en-javascript",
@@ -982,8 +982,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 46684,
-      "sha256": "7280ebe5c9cd779eadf10df9fd19f152ca11934075f7e9241c0ba127c5a06b6c",
-      "url": "packs/info.programmation-en-javascript-1797884081182.zip"
+      "sha256": "acaa64147881c069854b15376d19be84f500e16d73c92957327998150005e194",
+      "url": "packs/info.programmation-en-javascript-1797962528603.zip"
     },
     {
       "id": "info.programmation-en-langage-c",
@@ -991,8 +991,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 42822,
-      "sha256": "f4e0624cc9a03dbdf95f1eee70fc84f8c9e737ba46749fbe089e9fb420e6a6d1",
-      "url": "packs/info.programmation-en-langage-c-1797884081205.zip"
+      "sha256": "142bf2938758cf3d85b3c2c90d849876a265d08751fa8b5594c2cbf4d5262121",
+      "url": "packs/info.programmation-en-langage-c-1797962528625.zip"
     },
     {
       "id": "info.protection-d-un-environnement-de-travail",
@@ -1000,8 +1000,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 25821,
-      "sha256": "45ee0c44e84a3592dfc8a007045b2dbf1dca724abcf9de9f53c5e413d748c63b",
-      "url": "packs/info.protection-d-un-environnement-de-travail-1797884081220.zip"
+      "sha256": "f1692d2805383a147b08329e573312d8198ee12dfe6e555fec07f9b213df42e7",
+      "url": "packs/info.protection-d-un-environnement-de-travail-1797962528643.zip"
     },
     {
       "id": "info.reseaux-sociaux-et-humanite-numerique",
@@ -1009,8 +1009,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 26846,
-      "sha256": "78818864e4bfe836307081efcfc1a19fe3a84aa67411d4965393187c7572f414",
-      "url": "packs/info.reseaux-sociaux-et-humanite-numerique-1797884081237.zip"
+      "sha256": "a9f08f3c2bfde6c779e11cf5d1565388c5aa51a550d536088f5ea7ba94b4b74d",
+      "url": "packs/info.reseaux-sociaux-et-humanite-numerique-1797962528660.zip"
     },
     {
       "id": "info.sante-et-bien-etre-numerique",
@@ -1018,8 +1018,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 11630,
-      "sha256": "4c13f2a8c70ba4d3868b4ae68186efe69a41076e862b093766c609bb8d1865a0",
-      "url": "packs/info.sante-et-bien-etre-numerique-1797884081245.zip"
+      "sha256": "20be1035f6f7bfd7c659c3c88ef4f4798f847ea3c4a06831731693723072356a",
+      "url": "packs/info.sante-et-bien-etre-numerique-1797962528668.zip"
     },
     {
       "id": "info.structures-de-controle",
@@ -1027,8 +1027,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 30813,
-      "sha256": "5abef421f1f2ce72dc365b1d70ce6f3397455983c021ee531af9dbc000f9893d",
-      "url": "packs/info.structures-de-controle-1797884081265.zip"
+      "sha256": "225835acab284990f51662fd256d4d1ed3dd84f5af39ee42d0c0a448a7534460",
+      "url": "packs/info.structures-de-controle-1797962528690.zip"
     },
     {
       "id": "info.utilisation-d-un-tableur",
@@ -1036,8 +1036,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 17493,
-      "sha256": "89b51661ccc286922b1a98ecf70970acb02558bac5ce9100fb2053d5dc59e609",
-      "url": "packs/info.utilisation-d-un-tableur-1797884081277.zip"
+      "sha256": "5264877d4ab6b1d657fd7e26b817d21402fd48b2bd7a961e79e447e849faf1da",
+      "url": "packs/info.utilisation-d-un-tableur-1797962528703.zip"
     },
     {
       "id": "info.utilisation-de-linvite-de-commandes",
@@ -1045,8 +1045,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 17906,
-      "sha256": "d90eec89fefcc593c0c3922b23c1b3a011d4d44df556726f3ef7d9e1bf9745b7",
-      "url": "packs/info.utilisation-de-linvite-de-commandes-1797884081289.zip"
+      "sha256": "6903f3d3840c8485b1686422c86995d723ed10f5084b83c0f813d6a730642f29",
+      "url": "packs/info.utilisation-de-linvite-de-commandes-1797962528715.zip"
     },
     {
       "id": "info.utilisation-des-fichiers-multimedias",
@@ -1054,8 +1054,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 20672,
-      "sha256": "7488c2cff6b51442589831286aa0acec054316b48df3598737a329a2bb575a5c",
-      "url": "packs/info.utilisation-des-fichiers-multimedias-1797884081310.zip"
+      "sha256": "10471f646a59c617bce35defd851bcff429c2f35320530717f8121ceba70e332",
+      "url": "packs/info.utilisation-des-fichiers-multimedias-1797962528732.zip"
     },
     {
       "id": "info.utilisation-des-fonctions-et-des-procedures",
@@ -1063,8 +1063,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 28258,
-      "sha256": "baf01741831abc3b227dd6b5d7e4ecc7e5e3a5fd4bdf1b8585e7dcf1d4ce2ddb",
-      "url": "packs/info.utilisation-des-fonctions-et-des-procedures-1797884081326.zip"
+      "sha256": "5d5cfdd4593a79cafaa18fe881ffc738c16013f2c66ae4e575b8db609c508a07",
+      "url": "packs/info.utilisation-des-fonctions-et-des-procedures-1797962528750.zip"
     },
     {
       "id": "info.utilisation-des-structures-iteratives",
@@ -1072,8 +1072,8 @@
       "matiere": "info",
       "version": "1.0.0",
       "size": 42504,
-      "sha256": "3fc16bc63e2484d46a7745ff474385df665320f5798a407bad418474439c2446",
-      "url": "packs/info.utilisation-des-structures-iteratives-1797884081351.zip"
+      "sha256": "df00ad20905bb5bd4cb1ca9195266bb80b882d31de78ce85d050a89f652dde2c",
+      "url": "packs/info.utilisation-des-structures-iteratives-1797962528776.zip"
     },
     {
       "id": "maths.angles-inscrits",
@@ -1081,8 +1081,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 34597,
-      "sha256": "2a2d6f36dccf32d9d22cd0391b3cd831e3c02d593185d2641b00bec3738b908c",
-      "url": "packs/maths.angles-inscrits-1797884081370.zip"
+      "sha256": "7273c33add520b855b50defe357755f6120abedabddc07f80c1a9f2caf002e99",
+      "url": "packs/maths.angles-inscrits-1797962528799.zip"
     },
     {
       "id": "maths.angles-inscrits-et-polygones-reguliers",
@@ -1090,8 +1090,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 44718,
-      "sha256": "1ce647e7c4daf344346f8431b1b7c900c6448da030ed0823367a9e05c9b70f13",
-      "url": "packs/maths.angles-inscrits-et-polygones-reguliers-1797884081395.zip"
+      "sha256": "db7ecc6909ebebff9f3d5cf72d6808d8d45228273b164e1b15a91e816219867e",
+      "url": "packs/maths.angles-inscrits-et-polygones-reguliers-1797962528825.zip"
     },
     {
       "id": "maths.angles-orientes-et-trigonometrie",
@@ -1099,8 +1099,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 40169,
-      "sha256": "272f4ad1f0448d5ca77241eafae937ad144bac3fc1ec5bc828531f81d0dceebe",
-      "url": "packs/maths.angles-orientes-et-trigonometrie-1797884081423.zip"
+      "sha256": "110374d988a332001c7d7c8e9d82a308c67baa8e99271749f8a891d1289485dc",
+      "url": "packs/maths.angles-orientes-et-trigonometrie-1797962528847.zip"
     },
     {
       "id": "maths.applications-lineaires-et-affines",
@@ -1108,8 +1108,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 18094,
-      "sha256": "afd93229e07a1dedb968b6f2ac12a93ea00474ac472b23fbeaaeb8979abb5850",
-      "url": "packs/maths.applications-lineaires-et-affines-1797884081439.zip"
+      "sha256": "f1fc05df28aaafd9ba5131beef70c0a1c19a45e927d39800a5486b0501e21923",
+      "url": "packs/maths.applications-lineaires-et-affines-1797962528859.zip"
     },
     {
       "id": "maths.arcs-capables",
@@ -1117,8 +1117,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 18315,
-      "sha256": "0d04146a31db57d1d36c0679a7247ad921e5aec8ab6187fe957883367e1dc465",
-      "url": "packs/maths.arcs-capables-1797884081451.zip"
+      "sha256": "57cb73c2c35366aee45d2bdc9156df4de4253c5efdf660d358b601d6db7088df",
+      "url": "packs/maths.arcs-capables-1797962528872.zip"
     },
     {
       "id": "maths.arithmetique",
@@ -1126,8 +1126,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 15577,
-      "sha256": "2618fea9b516df16e3cf26fad2512aed2b09aa06b999c3289a3b50a599ef2e40",
-      "url": "packs/maths.arithmetique-1797884081463.zip"
+      "sha256": "aacc1bcdf4d38437f27b4abd9b31cdbf607ecd8859c507b5bf0aa188ee99167e",
+      "url": "packs/maths.arithmetique-1797962528884.zip"
     },
     {
       "id": "maths.arithmetique-3e",
@@ -1135,8 +1135,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 26625,
-      "sha256": "91eaf16ebc696e91a05e149445090d1f42e9160a2a91ced5fef4d16c252c1d7f",
-      "url": "packs/maths.arithmetique-3e-1797884081479.zip"
+      "sha256": "c8bcd3bd575b0d5e24ed1b7cf550a151b8f51d0506c2f4d0d6ec7bf55c7d7b3d",
+      "url": "packs/maths.arithmetique-3e-1797962528900.zip"
     },
     {
       "id": "maths.arithmetique-dans-z",
@@ -1144,8 +1144,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 39423,
-      "sha256": "5a1a1fedd3dbe09ebb1bdf26555752b6733ab4212cfbfce03fec901e081e7907",
-      "url": "packs/maths.arithmetique-dans-z-1797884081503.zip"
+      "sha256": "cf824379413b3c4cc219d3eae3df0bfb36ac98c7877af895b9a5803a63655390",
+      "url": "packs/maths.arithmetique-dans-z-1797962528926.zip"
     },
     {
       "id": "maths.barycentre",
@@ -1153,8 +1153,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 33036,
-      "sha256": "300464f6587e7c92eb26e4e240066edc3b69cba8f958e2c4108ad3eb842fe84a",
-      "url": "packs/maths.barycentre-1797884081524.zip"
+      "sha256": "35e19ee83b8656391b0b6c8ae1bdbcd18e93d2dc3c7b049bc80cda826ada99d8",
+      "url": "packs/maths.barycentre-1797962528945.zip"
     },
     {
       "id": "maths.barycentres",
@@ -1162,8 +1162,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 33024,
-      "sha256": "9bb145677937259f7c29fab2a1c7b63e84f0a00754b023205acfa411906191b3",
-      "url": "packs/maths.barycentres-1797884081543.zip"
+      "sha256": "df3e31cf3fd509ca5652a607dfc573cf4c545be3b1b6c5a5ea82b7d824bb75ed",
+      "url": "packs/maths.barycentres-1797962528965.zip"
     },
     {
       "id": "maths.calcul-integral",
@@ -1171,8 +1171,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 46115,
-      "sha256": "888af52205aa30a16dbdb5b6dccc1eb971037a57ed93c182b6dd08a0ff71a639",
-      "url": "packs/maths.calcul-integral-1797884081566.zip"
+      "sha256": "7e6bfbc129d00edb91b675d6903d29305d9fcaaa2805edccc29f964b787b2f04",
+      "url": "packs/maths.calcul-integral-1797962528990.zip"
     },
     {
       "id": "maths.calcul-litteral",
@@ -1180,8 +1180,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 34307,
-      "sha256": "bcbc1e4d3e3bf07103eb3189bc5b402bcda814bbcd5a4b3f17a13962942f1af1",
-      "url": "packs/maths.calcul-litteral-1797884081597.zip"
+      "sha256": "acbabfe49069390ef0acba7f81873f8bfc70fd8b8faa7394df768bc873190573",
+      "url": "packs/maths.calcul-litteral-1797962529015.zip"
     },
     {
       "id": "maths.calculs-dans-r",
@@ -1189,8 +1189,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 28967,
-      "sha256": "fe6cc61ee42128ced7f58969f9d67ebce9e5769069be6099eb7bc65af2efef5d",
-      "url": "packs/maths.calculs-dans-r-1797884081618.zip"
+      "sha256": "a2f110a4821d3fbb931ba1249f5671289693eae03dacb5b4215b6fd00de12afb",
+      "url": "packs/maths.calculs-dans-r-1797962529036.zip"
     },
     {
       "id": "maths.coniques",
@@ -1198,8 +1198,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 61932,
-      "sha256": "8242ff81bf81c9cb5c768931a9d718bb78e52f9446b16731a4137d256e07cc76",
-      "url": "packs/maths.coniques-1797884081650.zip"
+      "sha256": "bd4e740c2252441d4cd396db943750c86353387d29e17d94db37f81aa1b4b722",
+      "url": "packs/maths.coniques-1797962529068.zip"
     },
     {
       "id": "maths.continuite-limites",
@@ -1207,8 +1207,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 15839,
-      "sha256": "bbe623e00aa2348ee6dd7215ced6ec98cefdb96b5e89536ce6ff8ed38335014f",
-      "url": "packs/maths.continuite-limites-1797884081660.zip"
+      "sha256": "28b82966627475922fbc5852125464b97523bf8d5b5167599987552f78d9d313",
+      "url": "packs/maths.continuite-limites-1797962529078.zip"
     },
     {
       "id": "maths.coordonnees-d-un-vecteur",
@@ -1216,8 +1216,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 34802,
-      "sha256": "8f898e914197b36aec563d15d1610443640b8c772f6dce64f76e070fdb0516be",
-      "url": "packs/maths.coordonnees-d-un-vecteur-1797884081683.zip"
+      "sha256": "efd7bb7ed672b22b4dc016086c3203b1b30246cfd74a5b731675b80794a5c3f3",
+      "url": "packs/maths.coordonnees-d-un-vecteur-1797962529101.zip"
     },
     {
       "id": "maths.denombrement",
@@ -1225,8 +1225,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 45554,
-      "sha256": "15ba7fc840618654addbf843b7d9c3755ef4a76223c86abfa8a25f87ac7eb0d4",
-      "url": "packs/maths.denombrement-1797884081708.zip"
+      "sha256": "91a805041996ba00b6d277ddb7f825e1e2a4e625e231909436671151f51e408d",
+      "url": "packs/maths.denombrement-1797962529125.zip"
     },
     {
       "id": "maths.derivation",
@@ -1234,8 +1234,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 34145,
-      "sha256": "c579c21fbea288fd2b1a0d3dc2458a0d8775e3a096172bd89c12bb34b6ca8dd5",
-      "url": "packs/maths.derivation-1797884081728.zip"
+      "sha256": "9c02b46bbc50198b3a99a97eeedf6d9c9fe09b38af44b1189217e6a68edf403b",
+      "url": "packs/maths.derivation-1797962529147.zip"
     },
     {
       "id": "maths.droites-et-cercles",
@@ -1243,8 +1243,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 12463,
-      "sha256": "d6ee738ec54ee8eae00685f7b92dc65235ebbaf499a2b191720015b3554171fd",
-      "url": "packs/maths.droites-et-cercles-1797884081738.zip"
+      "sha256": "915880a79ccb41cb40ff7915be83080f3c2df6a0e0fa529ac76b39a04fc6956e",
+      "url": "packs/maths.droites-et-cercles-1797962529156.zip"
     },
     {
       "id": "maths.equations-dans-rxr",
@@ -1252,8 +1252,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 20563,
-      "sha256": "89a3be02a3e3442be3379acede128cafc3c470f8aa5233f7eda43885e79f4a67",
-      "url": "packs/maths.equations-dans-rxr-1797884081750.zip"
+      "sha256": "b0fffa2b88a960cd1dfb848ef8977db65818857bae639eb39aea85de26269f67",
+      "url": "packs/maths.equations-dans-rxr-1797962529168.zip"
     },
     {
       "id": "maths.equations-de-droites",
@@ -1261,8 +1261,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 30178,
-      "sha256": "1085d999badc6089641c91ddbbca30cb997eb2eff027516e20760367b94494ec",
-      "url": "packs/maths.equations-de-droites-1797884081769.zip"
+      "sha256": "749ce70b4a334ae6cdf99ad3c2bece1e15e0e3d93b5047043a1dc01ab75d292c",
+      "url": "packs/maths.equations-de-droites-1797962529187.zip"
     },
     {
       "id": "maths.equations-differentielles",
@@ -1270,8 +1270,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 38069,
-      "sha256": "121aa5e19485747019c5bd72cdfa2ec43e38bdf0fe5e0302afb58409d723f4ab",
-      "url": "packs/maths.equations-differentielles-1797884081791.zip"
+      "sha256": "7985b8313448b2828e96fd5273978ae36c50d32adda77a534ac51d1afbb73802",
+      "url": "packs/maths.equations-differentielles-1797962529209.zip"
     },
     {
       "id": "maths.equations-et-inequations",
@@ -1279,8 +1279,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 25022,
-      "sha256": "bd1a26db045c3082fa623c694b7ef13e26d3181fc57bf8394559f2175f21255f",
-      "url": "packs/maths.equations-et-inequations-1797884081806.zip"
+      "sha256": "bdf90b60c42daf209a6880ad2540a4d140b1845b14415f152a832be2e5b1fc49",
+      "url": "packs/maths.equations-et-inequations-1797962529225.zip"
     },
     {
       "id": "maths.equations-inequations-dans-r",
@@ -1288,8 +1288,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 24834,
-      "sha256": "3d861f8155762c992d1bf0cdb154ab03f98cb22e5bd97f54479eaec31ea4f5f6",
-      "url": "packs/maths.equations-inequations-dans-r-1797884081822.zip"
+      "sha256": "391711d70c3ed71a846fda81982974d005066c3620931d2caaf3bafeb7fd6a03",
+      "url": "packs/maths.equations-inequations-dans-r-1797962529241.zip"
     },
     {
       "id": "maths.equations-inequations-polynomiales-irrationnelles",
@@ -1297,8 +1297,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 45110,
-      "sha256": "32ec637a2f9df19eb929a85c980099ff8d5b649fe7ce5b298f3ce4633bb45427",
-      "url": "packs/maths.equations-inequations-polynomiales-irrationnelles-1797884081851.zip"
+      "sha256": "bcccb07aa8deb5b047093a55d3842456e41c732889db30cae2cccf46993997b7",
+      "url": "packs/maths.equations-inequations-polynomiales-irrationnelles-1797962529271.zip"
     },
     {
       "id": "maths.espaces-vectoriels-applications-lineaires",
@@ -1306,8 +1306,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 26548,
-      "sha256": "f9cde0250b19aebc272c2be97d892135a40dad8dad45e82ecf9b7bb47c8884b7",
-      "url": "packs/maths.espaces-vectoriels-applications-lineaires-1797884081869.zip"
+      "sha256": "bcad915dee347e0c2316ee8e081422b3c1c225c9efa95f97ef440efabc26c81e",
+      "url": "packs/maths.espaces-vectoriels-applications-lineaires-1797962529288.zip"
     },
     {
       "id": "maths.espaces-vectoriels-applications-lineaires-tle",
@@ -1315,8 +1315,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 18018,
-      "sha256": "35436af754075f4e3185b2067780e3a204ccf0d7b05aac43df40e164b032b33c",
-      "url": "packs/maths.espaces-vectoriels-applications-lineaires-tle-1797884081881.zip"
+      "sha256": "bc9766c6083d3906276695f6be17cf260d355263b50f0efcacd30a04d3a4caca",
+      "url": "packs/maths.espaces-vectoriels-applications-lineaires-tle-1797962529301.zip"
     },
     {
       "id": "maths.fonctions-exponentielles",
@@ -1324,8 +1324,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 75446,
-      "sha256": "a3712bce89b7527f2807299e2320889f6a6f54324028bf75b6ccebe8a24581a7",
-      "url": "packs/maths.fonctions-exponentielles-1797884081915.zip"
+      "sha256": "eb8eb2c5ac28376fbfe03083d8097f431a7b640963aa3687d5be22504757eb7c",
+      "url": "packs/maths.fonctions-exponentielles-1797962529332.zip"
     },
     {
       "id": "maths.fonctions-logarithmes",
@@ -1333,8 +1333,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 78773,
-      "sha256": "1d5fb3e2a4c3cf12766764485e1b0e265d89ad946b31c7d2f782eacfc2105e7c",
-      "url": "packs/maths.fonctions-logarithmes-1797884081952.zip"
+      "sha256": "fe2d4e64abdee224950042394dafa1fdf78ec2dbfeb2bd91dccdf9e737c27860",
+      "url": "packs/maths.fonctions-logarithmes-1797962529370.zip"
     },
     {
       "id": "maths.fonctions-numeriques",
@@ -1342,8 +1342,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 18370,
-      "sha256": "0a27629ea12e5bcd49728aba15f7ed223b8a58bfa7993fbb037d1da17aecb4f8",
-      "url": "packs/maths.fonctions-numeriques-1797884081969.zip"
+      "sha256": "2605f0cc98ad80b251885607ca0d4f259d0501bf85f0a384fbba02a3f9c13402",
+      "url": "packs/maths.fonctions-numeriques-1797962529383.zip"
     },
     {
       "id": "maths.fonctions-numeriques-variable-reelle",
@@ -1351,8 +1351,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 85184,
-      "sha256": "bc66e3709ba8b2bf85b5eeef5d521f02c8ef19df7544a88a68a0d5b8b3807a49",
-      "url": "packs/maths.fonctions-numeriques-variable-reelle-1797884082019.zip"
+      "sha256": "6b823c380071f267e5dbf004e9ab00c957b9dfa2d6a52501d85502cd62539691",
+      "url": "packs/maths.fonctions-numeriques-variable-reelle-1797962529429.zip"
     },
     {
       "id": "maths.generalites-fonctions-numeriques",
@@ -1360,8 +1360,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 39033,
-      "sha256": "0e1421f7a483e1462ca1c5f336c64441fe024c2020ef3dc81b1e69ede0b48eaf",
-      "url": "packs/maths.generalites-fonctions-numeriques-1797884082044.zip"
+      "sha256": "6fc9bd981604c3966a6c57d054efad42eb887b1337618249c43a48420ebcb17d",
+      "url": "packs/maths.generalites-fonctions-numeriques-1797962529454.zip"
     },
     {
       "id": "maths.geometrie-analytique-espace",
@@ -1369,8 +1369,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 46621,
-      "sha256": "4a497d204c6f8d17caf1856618551a4bcef0a413b454d8c4d8d3dabe34404800",
-      "url": "packs/maths.geometrie-analytique-espace-1797884082070.zip"
+      "sha256": "87d12eee2622e940b81bb08852072f252053bad7a33970dc42ab07c174adce9d",
+      "url": "packs/maths.geometrie-analytique-espace-1797962529479.zip"
     },
     {
       "id": "maths.geometrie-analytique-plan",
@@ -1378,8 +1378,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 24824,
-      "sha256": "fd9355d7872b55f78f9a941be3f0c7f8da54e901cdec871a98cf229b5261aaf3",
-      "url": "packs/maths.geometrie-analytique-plan-1797884082084.zip"
+      "sha256": "df8833cbb2c5f6fe7ed9f6475111be6b1a3c2346e70b1da31b3ee62a88bac739",
+      "url": "packs/maths.geometrie-analytique-plan-1797962529494.zip"
     },
     {
       "id": "maths.geometrie-dans-l-espace",
@@ -1387,8 +1387,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 18944,
-      "sha256": "356f645373355d4bdc336ae9899e9b13f8304b2a15ce5f14b1fde476316d99fc",
-      "url": "packs/maths.geometrie-dans-l-espace-1797884082100.zip"
+      "sha256": "3b0e0c4f821e1c74617229a33c95f5bfc40d1d417ba328e87f7a01ed74d8d3c2",
+      "url": "packs/maths.geometrie-dans-l-espace-1797962529508.zip"
     },
     {
       "id": "maths.homothetie",
@@ -1396,8 +1396,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 27074,
-      "sha256": "860fc3a32aeed9aefd20fe2eaa8a31340e990d389db8a2fe14399a1358fd732e",
-      "url": "packs/maths.homothetie-1797884082117.zip"
+      "sha256": "d2befd85a08400669adf110891c00b5afd3224b1c0e49b5f004864a08f2542ac",
+      "url": "packs/maths.homothetie-1797962529525.zip"
     },
     {
       "id": "maths.introduction-theorie-graphes",
@@ -1405,8 +1405,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 19773,
-      "sha256": "64a6d8081c277fd99e6511885db403b7163f302387b1f659ccbfcf6d88ee0e8f",
-      "url": "packs/maths.introduction-theorie-graphes-1797884082132.zip"
+      "sha256": "fae6e092dd3291979916dce7b2f942aad15282e0d18660fe5143fe34a6ad5817",
+      "url": "packs/maths.introduction-theorie-graphes-1797962529539.zip"
     },
     {
       "id": "maths.isometries-de-l-espace",
@@ -1414,8 +1414,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 28882,
-      "sha256": "034b1608f4c1b63d3cb5262758adf75818fb554128fbbeca2a60f81db7083c48",
-      "url": "packs/maths.isometries-de-l-espace-1797884082148.zip"
+      "sha256": "226d68a6e9fd7d46159b2b1cb3c2e2beacc84d61665115a4e4b4f58ebb47a0e8",
+      "url": "packs/maths.isometries-de-l-espace-1797962529562.zip"
     },
     {
       "id": "maths.multiplication-vecteur-reel",
@@ -1423,8 +1423,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 12529,
-      "sha256": "b752376654a6e75b640b1897db1805cdd2af21c837c3ce96b64ab9d61a03f5fa",
-      "url": "packs/maths.multiplication-vecteur-reel-1797884082160.zip"
+      "sha256": "a24b62f0951757fb6059ce029ef4f383054e222c885566ba3f315695137bf09a",
+      "url": "packs/maths.multiplication-vecteur-reel-1797962529572.zip"
     },
     {
       "id": "maths.nombres-complexes-approche-algebrique",
@@ -1432,8 +1432,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 33368,
-      "sha256": "113049ac774a34dac2744afe58faf8c860a72fe10fcc264352bf6515537950d1",
-      "url": "packs/maths.nombres-complexes-approche-algebrique-1797884082182.zip"
+      "sha256": "2bd11013da57b0dc3c264bd4c94bb0385498e4664c5fc3868adaf12b5b3ca8cf",
+      "url": "packs/maths.nombres-complexes-approche-algebrique-1797962529592.zip"
     },
     {
       "id": "maths.nombres-complexes-approche-geometrique",
@@ -1441,8 +1441,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 56195,
-      "sha256": "a99ad2fb98308b20a5f3abb5c5f8118531847e38b5b34945b53805f4122705f9",
-      "url": "packs/maths.nombres-complexes-approche-geometrique-1797884082218.zip"
+      "sha256": "3158ac0420443858220a14fe65fbbd38de817f765b89f8b00a43a3e034e0a7cb",
+      "url": "packs/maths.nombres-complexes-approche-geometrique-1797962529624.zip"
     },
     {
       "id": "maths.nombres-reels",
@@ -1450,8 +1450,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 49938,
-      "sha256": "44fa82a2db4266289c07fdefbd9f98d0e2a924616d11279aa23cfc183378bedf",
-      "url": "packs/maths.nombres-reels-1797884082250.zip"
+      "sha256": "599738d940a5904f6df922a40a231edcc1833bd2385971fa2c3565cd93ee3501",
+      "url": "packs/maths.nombres-reels-1797962529657.zip"
     },
     {
       "id": "maths.notion-de-graphes",
@@ -1459,8 +1459,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 21244,
-      "sha256": "80d8db9a07041ab030b41c02536330d8401b3e89eee5e886a3ba32e12ad61018",
-      "url": "packs/maths.notion-de-graphes-1797884082263.zip"
+      "sha256": "282b03a0fca289e36698746626340f58be3f68828741f7f91aba807d14c81b71",
+      "url": "packs/maths.notion-de-graphes-1797962529669.zip"
     },
     {
       "id": "maths.notion-de-groupes",
@@ -1468,8 +1468,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 16824,
-      "sha256": "9e9a28925e64b86925a86785254385e7d1a1769e060dbc2924c859f896b80870",
-      "url": "packs/maths.notion-de-groupes-1797884082273.zip"
+      "sha256": "4548cf079b3488f0decf6d3a3667984b751ef576d73698cf97717213592b59a3",
+      "url": "packs/maths.notion-de-groupes-1797962529680.zip"
     },
     {
       "id": "maths.orthogonalite-espace",
@@ -1477,8 +1477,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 43798,
-      "sha256": "075e6b94c924390c44777acfcdb40b25b36542da72a64f36ffa6b4416c43b768",
-      "url": "packs/maths.orthogonalite-espace-1797884082302.zip"
+      "sha256": "2555f2ac7335c5e18c2447428d259d21c8f1d32d8d004a71731a774cfebf2b57",
+      "url": "packs/maths.orthogonalite-espace-1797962529710.zip"
     },
     {
       "id": "maths.polygones-reguliers",
@@ -1486,8 +1486,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 12516,
-      "sha256": "8c7b304d31e53d706c9135c41a3b0edd4ea450630239c65a3edcb86bb9c02f65",
-      "url": "packs/maths.polygones-reguliers-1797884082311.zip"
+      "sha256": "97c7a79cd3ed0f9696f8728a26ed123a732fe34c47fb3923817e8466c8fb5cc4",
+      "url": "packs/maths.polygones-reguliers-1797962529719.zip"
     },
     {
       "id": "maths.primitives-d-une-fonction",
@@ -1495,8 +1495,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 15043,
-      "sha256": "396d1d141c063f850670256349e94c97cbd930c078e3f33566eb3629ad77f0c2",
-      "url": "packs/maths.primitives-d-une-fonction-1797884082322.zip"
+      "sha256": "90372f6cd0be646de8747d4facec5ee02ecc3b80e8b3dad32a59f1bb13e7d278",
+      "url": "packs/maths.primitives-d-une-fonction-1797962529731.zip"
     },
     {
       "id": "maths.probabilites",
@@ -1504,8 +1504,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 47092,
-      "sha256": "dfbfdff23f5e4515932fefff1b58332b2fed61b5bc43f2bc58354571f29cfe08",
-      "url": "packs/maths.probabilites-1797884082347.zip"
+      "sha256": "d574bd6eec0c9d8a91187c35f69abe30b5de93451d7a309737598456aeeab009",
+      "url": "packs/maths.probabilites-1797962529759.zip"
     },
     {
       "id": "maths.produit-scalaire",
@@ -1513,8 +1513,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 19918,
-      "sha256": "9107d9e48de996ccc1aaa8cda345f897a94c2a208955ceb26a8da826d94414ec",
-      "url": "packs/maths.produit-scalaire-1797884082360.zip"
+      "sha256": "7ccf32e5005ed3241ed35532a2196e5d46d5e3c4befa7e9486b4ebb9172f8036",
+      "url": "packs/maths.produit-scalaire-1797962529773.zip"
     },
     {
       "id": "maths.produit-vectoriel",
@@ -1522,8 +1522,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 19520,
-      "sha256": "1502261495fc67ecb2d74d9047a6562eedc422f5cf2f0505ddceaa23d5f96e0a",
-      "url": "packs/maths.produit-vectoriel-1797884082375.zip"
+      "sha256": "0a947433d49820a7f6a4cdeb2fe1c2c793d0efd09bd464ed786262d27c7d1cc8",
+      "url": "packs/maths.produit-vectoriel-1797962529787.zip"
     },
     {
       "id": "maths.representation-graphique-fonction",
@@ -1531,8 +1531,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 209439,
-      "sha256": "dc6b7d63a56807cd7ef5526c8d75ca48727406ca1ad82e3dc48002f8bb064aed",
-      "url": "packs/maths.representation-graphique-fonction-1797884082467.zip"
+      "sha256": "646b1f38d1e61fe387fdda8845395f3576b845e9b04a8f68a3c1a9cfc5118fca",
+      "url": "packs/maths.representation-graphique-fonction-1797962529879.zip"
     },
     {
       "id": "maths.section-pyramide-cone",
@@ -1540,8 +1540,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 19609,
-      "sha256": "b71dd9d3085fe5a1ea73cc532003321dd9507e7ec9a77ca5b0a127b6af1528c5",
-      "url": "packs/maths.section-pyramide-cone-1797884082483.zip"
+      "sha256": "cb2168791a0731ad400ce2c9c78a70251a3d1f56a0c6ad0237648bcd340c014c",
+      "url": "packs/maths.section-pyramide-cone-1797962529893.zip"
     },
     {
       "id": "maths.similitudes-directes-planes",
@@ -1549,8 +1549,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 32037,
-      "sha256": "02f7532c5dfca0ceaef30c10824746bc216bdaf13fe1049e2fd5436485a46320",
-      "url": "packs/maths.similitudes-directes-planes-1797884082501.zip"
+      "sha256": "746c1396fd6465cbb2b28394ecc8e9c3061078991a6536e948d2a9cb58be7ac8",
+      "url": "packs/maths.similitudes-directes-planes-1797962529910.zip"
     },
     {
       "id": "maths.spheres",
@@ -1558,8 +1558,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 33843,
-      "sha256": "1caf47edd888679d4c71bba4dafaa8cad2b6096f5866dc172e83eb86bcae3e3d",
-      "url": "packs/maths.spheres-1797884082519.zip"
+      "sha256": "681e19e864290be03f4ddab27b2d8c895fd2c021ada0e1e3703973135a2930b2",
+      "url": "packs/maths.spheres-1797962529927.zip"
     },
     {
       "id": "maths.statistiques",
@@ -1567,8 +1567,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 72421,
-      "sha256": "aaeda2acaead0d9c7109df687d87cf0fe1387891e2de5f0651983060d3970b79",
-      "url": "packs/maths.statistiques-1797884082560.zip"
+      "sha256": "bf3c512620d5ec5e80015039601c8ea763c13b8b6ba3e02bc5a346b68ea4cd1a",
+      "url": "packs/maths.statistiques-1797962529969.zip"
     },
     {
       "id": "maths.statistiques-2nd",
@@ -1576,8 +1576,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 27759,
-      "sha256": "ee5089325b60ff3d9972b71cc2cc8c34affef9e83c19760a5cec79cd0ca8a46d",
-      "url": "packs/maths.statistiques-2nd-1797884082575.zip"
+      "sha256": "48b4ee926140d6110a82ca888462e238ae4aa5b95a8a960028b8b0bbf6c1b1ad",
+      "url": "packs/maths.statistiques-2nd-1797962529984.zip"
     },
     {
       "id": "maths.statistiques-3e",
@@ -1585,8 +1585,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 52949,
-      "sha256": "f134ad3463b25bdeac9107af040d925544935867f98afcbcd61eae6038c4fb33",
-      "url": "packs/maths.statistiques-3e-1797884082603.zip"
+      "sha256": "7b8a8c12da918cd54b3f89b6673726251f36181d11315e5c15f348bb66ccf3de",
+      "url": "packs/maths.statistiques-3e-1797962530012.zip"
     },
     {
       "id": "maths.statistiques-a-deux-variables",
@@ -1594,8 +1594,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 43601,
-      "sha256": "0650ac908fa99ecf056bde4db56e09428561b0ebfb8bed710dca34fcb4b6503f",
-      "url": "packs/maths.statistiques-a-deux-variables-1797884082626.zip"
+      "sha256": "ebc27813fb9f9a0fdc531e6cf8953d065d0a6ac133546b80f9f090b680d32a61",
+      "url": "packs/maths.statistiques-a-deux-variables-1797962530036.zip"
     },
     {
       "id": "maths.suites-numeriques",
@@ -1603,8 +1603,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 31419,
-      "sha256": "25aa5c59243a5899f7435ebf6bc0a8d6c6df4e88a94bc5921bdd8932abbff722",
-      "url": "packs/maths.suites-numeriques-1797884082645.zip"
+      "sha256": "df5021af834c514f8c852caba821e9a4fb9a7971db64ce74f4ba8a70d7da9fc2",
+      "url": "packs/maths.suites-numeriques-1797962530058.zip"
     },
     {
       "id": "maths.suites-numeriques-tle",
@@ -1612,8 +1612,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 40589,
-      "sha256": "03f1ff9bd6682099945c8c944d572a846f6c376822bcc275ca4a377b9c49405f",
-      "url": "packs/maths.suites-numeriques-tle-1797884082669.zip"
+      "sha256": "9822cfabc0934d5cdbcd3051d3e1c92147234dd20063425ee3c309d6675b02b6",
+      "url": "packs/maths.suites-numeriques-tle-1797962530083.zip"
     },
     {
       "id": "maths.systemes-equations-lineaires",
@@ -1621,8 +1621,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 20875,
-      "sha256": "130bc4f26a77a96f7f99b8857830a460ed60b87067042e8da0fe747959468244",
-      "url": "packs/maths.systemes-equations-lineaires-1797884082681.zip"
+      "sha256": "c556d447827587be0076eea8f6253270ddac3997952fa69fe9d94e7520b3d1ff",
+      "url": "packs/maths.systemes-equations-lineaires-1797962530095.zip"
     },
     {
       "id": "maths.thales-dans-le-triangle",
@@ -1630,8 +1630,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 23264,
-      "sha256": "93a65d79438bace7d080f56b8ac09612a7f53c7ad9fd34e5003f37615f9af6d4",
-      "url": "packs/maths.thales-dans-le-triangle-1797884082696.zip"
+      "sha256": "0d8222243da97a9a88b1d5e961cb763683cd5f650284a75df62a0247582c5921",
+      "url": "packs/maths.thales-dans-le-triangle-1797962530111.zip"
     },
     {
       "id": "maths.theorie-graphes",
@@ -1639,8 +1639,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 15184,
-      "sha256": "8c062090c662578530e04d514aebcae7a1b4fbdb21c1444e5b5a20dcf7500e51",
-      "url": "packs/maths.theorie-graphes-1797884082706.zip"
+      "sha256": "41fb0d9a9f00e39122767720ef3a04dfbb46ebab37212670b5d2e534ec6591ed",
+      "url": "packs/maths.theorie-graphes-1797962530121.zip"
     },
     {
       "id": "maths.transformations-affines-plan",
@@ -1648,8 +1648,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 54588,
-      "sha256": "acff4a671c36c3e60cd1e891c0c31f7422cc891cf46e3707377b913de4f542bb",
-      "url": "packs/maths.transformations-affines-plan-1797884082734.zip"
+      "sha256": "6abdca01039f416d46639db36bdfee4d4e413807a51018fe0e2f8272cfb16668",
+      "url": "packs/maths.transformations-affines-plan-1797962530148.zip"
     },
     {
       "id": "maths.transformations-du-plan",
@@ -1657,8 +1657,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 20101,
-      "sha256": "0c883f7493f7bc5cfbecb06401e39aedd1913c4c5fc694a1287cfdf5251c635a",
-      "url": "packs/maths.transformations-du-plan-1797884082749.zip"
+      "sha256": "59869fbee6d56cde7d62bfc9631b5b9805adee29fffbf2ec73b2c934ea067aef",
+      "url": "packs/maths.transformations-du-plan-1797962530163.zip"
     },
     {
       "id": "maths.trigonometrie",
@@ -1666,8 +1666,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 13255,
-      "sha256": "df2d9ba69924e1a4833db601485891df08dce148bcec62c2936461e368bf6544",
-      "url": "packs/maths.trigonometrie-1797884082759.zip"
+      "sha256": "28680f1769a8bd59f2e2899c64b0d7b2b40ca9cb5fd0781a4979b1834d36856d",
+      "url": "packs/maths.trigonometrie-1797962530172.zip"
     },
     {
       "id": "maths.trigonometrie-angles-orientes",
@@ -1675,8 +1675,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 20669,
-      "sha256": "e40004c18d99d247bb6e8458dba99faeeee11759ee252d3f8a543619bfc53356",
-      "url": "packs/maths.trigonometrie-angles-orientes-1797884082772.zip"
+      "sha256": "44db147266b5831cab00a31769a2afc148e0c5e8b761fbc0a57b19583d69477d",
+      "url": "packs/maths.trigonometrie-angles-orientes-1797962530185.zip"
     },
     {
       "id": "maths.trigonometrie-dans-le-triangle-rectangle",
@@ -1684,8 +1684,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 29212,
-      "sha256": "440200e64f1425eb9975ac46c50a07eac4c0e772738ede6f5a551771f47b3ab6",
-      "url": "packs/maths.trigonometrie-dans-le-triangle-rectangle-1797884082792.zip"
+      "sha256": "177dc30ce069a0773001bdf75b2e63dbb2e00422b5a19163d2e6194a52e17e1c",
+      "url": "packs/maths.trigonometrie-dans-le-triangle-rectangle-1797962530201.zip"
     },
     {
       "id": "maths.vecteurs-du-plan",
@@ -1693,8 +1693,8 @@
       "matiere": "maths",
       "version": "1.0.0",
       "size": 19031,
-      "sha256": "4d095fa57c1268a7be85cc49895ab7dee26806c695a2db1b162f24af1a0fba29",
-      "url": "packs/maths.vecteurs-du-plan-1797884082810.zip"
+      "sha256": "3cb887eddacbb554dd5c7b0b323d67aa66d0a42af5a987658ea494bfae1ca2d7",
+      "url": "packs/maths.vecteurs-du-plan-1797962530213.zip"
     },
     {
       "id": "pct.circuits-electriques-domestiques",
@@ -1702,8 +1702,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 16895,
-      "sha256": "2cb77bdb895fbd87f630ec15acefee0bb23081b872c58fb8fac6684c99fb4a51",
-      "url": "packs/pct.circuits-electriques-domestiques-1797884082826.zip"
+      "sha256": "a42a3ce7f890b4b508067e60b7aaa07200221b9a026a5cf31b7c4a7362540e28",
+      "url": "packs/pct.circuits-electriques-domestiques-1797962530227.zip"
     },
     {
       "id": "pct.classification-des-elements",
@@ -1711,8 +1711,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 8127,
-      "sha256": "971f0ba61c7febf3b3287f963013cae68a236637de2d888df5b28098660aa727",
-      "url": "packs/pct.classification-des-elements-1797884082835.zip"
+      "sha256": "4c4509367466721631fc9e153d0825a504d7db7448d8f6e83c3c89a90547b12e",
+      "url": "packs/pct.classification-des-elements-1797962530234.zip"
     },
     {
       "id": "pct.constituants-de-la-matiere",
@@ -1720,8 +1720,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 14118,
-      "sha256": "036c86241c00e0a863183e78fe31c204e9be572218517689f630871e7248cb8b",
-      "url": "packs/pct.constituants-de-la-matiere-1797884082850.zip"
+      "sha256": "af23e4833bbd66363c23d3990943d7868584ca4037fc62edf0f59ec9fe0ae093",
+      "url": "packs/pct.constituants-de-la-matiere-1797962530245.zip"
     },
     {
       "id": "pct.coupe-simple",
@@ -1729,8 +1729,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 20320,
-      "sha256": "d79e446d2543ab051d939ee1e576a6bf50cc45d8d0bb11d8088f0ffb94252765",
-      "url": "packs/pct.coupe-simple-1797884082867.zip"
+      "sha256": "31129787bc5af23c878c0f97fdbf72ceac6c5c011cbbfcf644103a6eb81c9275",
+      "url": "packs/pct.coupe-simple-1797962530257.zip"
     },
     {
       "id": "pct.courant-alternatif",
@@ -1738,8 +1738,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 18437,
-      "sha256": "ae82815f88562682a3eb64e1c1e4e17a0361bb5aa7a31fb2f4a16a5c8b6a053c",
-      "url": "packs/pct.courant-alternatif-1797884082882.zip"
+      "sha256": "14e52081a87d86d6d018e4f5fce988bdfaf7db6b59f817d78ea187f1f819652d",
+      "url": "packs/pct.courant-alternatif-1797962530267.zip"
     },
     {
       "id": "pct.electrolyse-et-synthese-de-l-eau",
@@ -1747,8 +1747,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 9975,
-      "sha256": "a3f962d237cc836c2a494f9af365f6239683bf01768f92481452df9079d19b3d",
-      "url": "packs/pct.electrolyse-et-synthese-de-l-eau-1797884082894.zip"
+      "sha256": "168695a4b5896fb1b823ce4e4bd6c3b22c08b8aab71e7caed4668367779fa1bc",
+      "url": "packs/pct.electrolyse-et-synthese-de-l-eau-1797962530275.zip"
     },
     {
       "id": "pct.energie-puissance-et-adaptateur-secteur",
@@ -1756,8 +1756,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 26782,
-      "sha256": "63afc247d3ef476e7495fee06a7553dd773a92e7d1291b5414365a32a0c505d6",
-      "url": "packs/pct.energie-puissance-et-adaptateur-secteur-1797884082913.zip"
+      "sha256": "f69d038a237fe9f20b3e95eb8efc270468b82d478797064b9c5afbf17054a502",
+      "url": "packs/pct.energie-puissance-et-adaptateur-secteur-1797962530292.zip"
     },
     {
       "id": "pct.generalites-sur-la-transmission-du-mouvement-de-rotation",
@@ -1765,8 +1765,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 16492,
-      "sha256": "28c7a7f0bf988aa567e03566598c8bfbd3ddb7cd3d739529e0499108237f177a",
-      "url": "packs/pct.generalites-sur-la-transmission-du-mouvement-de-rotation-1797884082925.zip"
+      "sha256": "d9d34ac6563b4e3c38b2286a29f64a0456e6498a305c243901a18cb8a5210141",
+      "url": "packs/pct.generalites-sur-la-transmission-du-mouvement-de-rotation-1797962530304.zip"
     },
     {
       "id": "pct.installation-simple-allumage-va-et-vient-et-securite",
@@ -1774,8 +1774,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 38917,
-      "sha256": "07da3dee0e1bab68fbf482fdda0004bf008f74c94c0380b140da82337bb9d740",
-      "url": "packs/pct.installation-simple-allumage-va-et-vient-et-securite-1797884082945.zip"
+      "sha256": "b84dc7ce13749e443b063f58a40b840dfb194d37a8876701922dcdd3e4e0571f",
+      "url": "packs/pct.installation-simple-allumage-va-et-vient-et-securite-1797962530325.zip"
     },
     {
       "id": "pct.la-mole",
@@ -1783,8 +1783,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 11068,
-      "sha256": "a61ed5f4cb573bb83a2cb6c9af6aaac014fd1503bdde115fb82338451896a646",
-      "url": "packs/pct.la-mole-1797884082960.zip"
+      "sha256": "c50b213392f57304e4a3e947fbc80398169876518feed0e03c8a6866201c1c64",
+      "url": "packs/pct.la-mole-1797962530335.zip"
     },
     {
       "id": "pct.la-reaction-chimique",
@@ -1792,8 +1792,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 19643,
-      "sha256": "a31ed9ba6c1747fc98df3ee95219c77c97c48208706fb9caebd9ba937dbcd434",
-      "url": "packs/pct.la-reaction-chimique-1797884082975.zip"
+      "sha256": "289b9c104e2604e46b017606c2dcb006e7c7f3107b79f225e61cec1993e2f77f",
+      "url": "packs/pct.la-reaction-chimique-1797962530350.zip"
     },
     {
       "id": "pct.les-engrenages",
@@ -1801,8 +1801,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 19336,
-      "sha256": "9f8939b95644c2c52127d5006e631e4eb73c3d406911e4e2fae1911c6bf69150",
-      "url": "packs/pct.les-engrenages-1797884082986.zip"
+      "sha256": "10a4548a041e3cf898449e1d1fa5f6ecbe21ddebce6a06f7c4995c5d017fbf12",
+      "url": "packs/pct.les-engrenages-1797962530362.zip"
     },
     {
       "id": "pct.les-matieres-plastiques",
@@ -1810,8 +1810,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 14673,
-      "sha256": "d52786871f434e637c2701c5e19c19f33428ca749f11889ccc27b8093afcc642",
-      "url": "packs/pct.les-matieres-plastiques-1797884082994.zip"
+      "sha256": "7600ffd28525a72eded4572ef1d0bdadfb291ee4c7cc69f880d9b23b6c798568",
+      "url": "packs/pct.les-matieres-plastiques-1797962530372.zip"
     },
     {
       "id": "pct.les-petroles",
@@ -1819,8 +1819,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 20905,
-      "sha256": "a6532066f8e9eaa2d33ff600c9a15f33845399f3106168591677fcb37cb57504",
-      "url": "packs/pct.les-petroles-1797884083007.zip"
+      "sha256": "77bd0ed590a36edfa54dbf1a9745111bc1250841566abd87f52ce839e76b87d6",
+      "url": "packs/pct.les-petroles-1797962530385.zip"
     },
     {
       "id": "pct.moteur-electrique",
@@ -1828,8 +1828,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 12886,
-      "sha256": "4bd0d3ef6700743c9458a04f0517b9934b799b3ae06cb686fafa74513fdc66ed",
-      "url": "packs/pct.moteur-electrique-1797884083015.zip"
+      "sha256": "712b3141b3ebf80a466edae6398256d5dde7554007ca61e6cfad28682a91eea4",
+      "url": "packs/pct.moteur-electrique-1797962530394.zip"
     },
     {
       "id": "pct.moteurs-a-combustion-interne",
@@ -1837,8 +1837,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 29841,
-      "sha256": "53a92975e0da92add17a1e664ea141d84e9157b7f79c1570b7e910e587eeaab1",
-      "url": "packs/pct.moteurs-a-combustion-interne-1797884083033.zip"
+      "sha256": "775cd810649025695f728e2cae68a03a3d7411dddf56a63140d7dc44c8c262d5",
+      "url": "packs/pct.moteurs-a-combustion-interne-1797962530412.zip"
     },
     {
       "id": "pct.quelques-machines-simples",
@@ -1846,8 +1846,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 27192,
-      "sha256": "2cfa2ae6eeaeb830dc54674f7a7fa671ac797706b15fe95137db8bb9b25a3d1c",
-      "url": "packs/pct.quelques-machines-simples-1797884083051.zip"
+      "sha256": "57468353f8f46552b238d919bbfee3ccedd0fdf424abba0f282152236df0367e",
+      "url": "packs/pct.quelques-machines-simples-1797962530429.zip"
     },
     {
       "id": "pct.solutions-aqueuses",
@@ -1855,8 +1855,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 21575,
-      "sha256": "763f5ded9e1c05662fe78e0b55c59f837bf146644354d387dcad40d92dd3ad49",
-      "url": "packs/pct.solutions-aqueuses-1797884083070.zip"
+      "sha256": "b85c8781083c3b969c9d27863880e2ebe5d4c18041d2c8e3b72c52468844448d",
+      "url": "packs/pct.solutions-aqueuses-1797962530443.zip"
     },
     {
       "id": "pct.systeme-poulies-courroie",
@@ -1864,8 +1864,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 23895,
-      "sha256": "5fee91d7c4c0ed940766e511f6fecfb96567a67c9f888b77e3a1086e7f5c1c04",
-      "url": "packs/pct.systeme-poulies-courroie-1797884083086.zip"
+      "sha256": "a0b067158c9061954b4e5914df1c36b86f53958827103f07586bca9323853e21",
+      "url": "packs/pct.systeme-poulies-courroie-1797962530459.zip"
     },
     {
       "id": "pct.tensions-alternatives-sinusoidales",
@@ -1873,8 +1873,8 @@
       "matiere": "pct",
       "version": "1.0.0",
       "size": 30700,
-      "sha256": "bc58ea33fba1d6ecc848595f8013c782e4c681cc2c9f6626f1439cc01f6ee1d9",
-      "url": "packs/pct.tensions-alternatives-sinusoidales-1797884083102.zip"
+      "sha256": "ce2857b7eb455ed51f3e62047213f5630c614fb28ecccc26078949aa2ebd9180",
+      "url": "packs/pct.tensions-alternatives-sinusoidales-1797962530476.zip"
     },
     {
       "id": "physique.application-de-la-refraction",
@@ -1882,8 +1882,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 9384,
-      "sha256": "7b4e5fd780305773a9b693b66431009a073f3dc311cd08681a974d0fe8299461",
-      "url": "packs/physique.application-de-la-refraction-1797884083109.zip"
+      "sha256": "0c296c077570868fbe89da8d7d29b188efe0b50a549cf2d3822396416d434c54",
+      "url": "packs/physique.application-de-la-refraction-1797962530483.zip"
     },
     {
       "id": "physique.aspect-ondulatoire-de-la-lumiere",
@@ -1891,8 +1891,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 17786,
-      "sha256": "fb1a2b99b2499cb2bc4c110a59b0e51971c4e4117dee4549ea7abb99ef283873",
-      "url": "packs/physique.aspect-ondulatoire-de-la-lumiere-1797884083119.zip"
+      "sha256": "2a893a780c4ca0659a132551dea0342570297d163fd49e0c39a6aa43538c0582",
+      "url": "packs/physique.aspect-ondulatoire-de-la-lumiere-1797962530493.zip"
     },
     {
       "id": "physique.chaines-electroniques",
@@ -1900,8 +1900,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 11334,
-      "sha256": "f92a9b93a574644c3050f567dd98c38efb573edf4a78a77d384b5f935cee749b",
-      "url": "packs/physique.chaines-electroniques-1797884083127.zip"
+      "sha256": "991b3054928cca896d03687cb125a9f03dd17f9d63b81275a2e38f1cb5cbdcfc",
+      "url": "packs/physique.chaines-electroniques-1797962530501.zip"
     },
     {
       "id": "physique.circuit-rlc",
@@ -1909,8 +1909,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 46812,
-      "sha256": "f9eb8298e2b904d4ae11d286a0ef07b107633f71306a57dab422d3d6c11785f1",
-      "url": "packs/physique.circuit-rlc-1797884083148.zip"
+      "sha256": "b4a269e2ffe26753906d550b9d42883d8b423e6d362a1c277b2a52bf052450d0",
+      "url": "packs/physique.circuit-rlc-1797962530523.zip"
     },
     {
       "id": "physique.condensateur",
@@ -1918,8 +1918,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 22576,
-      "sha256": "d33723ba0eafd0ca77f0245c161b78fd2a0bc55039bc3429008b6db8420939c1",
-      "url": "packs/physique.condensateur-1797884083163.zip"
+      "sha256": "13fa91076c55f99b82a2afd89e1b5333495a74b3f62c3d6b4f2c4c4d05f94126",
+      "url": "packs/physique.condensateur-1797962530538.zip"
     },
     {
       "id": "physique.construction-des-circuits-logiques",
@@ -1927,8 +1927,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 7368,
-      "sha256": "413f398fab3c490ea53ca509e73a45da97e56d1b6c6491413ead6769dd2c132a",
-      "url": "packs/physique.construction-des-circuits-logiques-1797884083170.zip"
+      "sha256": "a9007d9db13953a57662b6801d90f8e52bb29ece0502a29dcca2aa2d7558e22e",
+      "url": "packs/physique.construction-des-circuits-logiques-1797962530544.zip"
     },
     {
       "id": "physique.determination-d-une-grandeur-a-partir-d-un-graphique",
@@ -1936,8 +1936,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 19228,
-      "sha256": "9ec6594b68afdd56b768bd52e4b1f67458c46a73b1c7a144642ef51867944dc0",
-      "url": "packs/physique.determination-d-une-grandeur-a-partir-d-un-graphique-1797884083182.zip"
+      "sha256": "2d5d26a99f3719816237cff18627531d45e7d9b73ce0a2fa97b2b8920c3e882d",
+      "url": "packs/physique.determination-d-une-grandeur-a-partir-d-un-graphique-1797962530556.zip"
     },
     {
       "id": "physique.dipoles-commandes-et-capteurs",
@@ -1945,8 +1945,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 10821,
-      "sha256": "8335b7e677b1609ecc4547cd3c4721ae19b96aff6476b033efe497f6d93198a3",
-      "url": "packs/physique.dipoles-commandes-et-capteurs-1797884083190.zip"
+      "sha256": "41e5e35d73c99b35f973d64f5c6b1407802722b65c5cbe3f162e96cd7abf2378",
+      "url": "packs/physique.dipoles-commandes-et-capteurs-1797962530564.zip"
     },
     {
       "id": "physique.dressage-du-tableau-de-mesure",
@@ -1954,8 +1954,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 15980,
-      "sha256": "6acabf6fd1be7584e5463cbe07ef83c4f9a5739737ecb0a258a24a4a9dffc90a",
-      "url": "packs/physique.dressage-du-tableau-de-mesure-1797884083200.zip"
+      "sha256": "782d72212315b0662893a71a41f01b610aea9706e9ca8871d0c7433a04b1e84e",
+      "url": "packs/physique.dressage-du-tableau-de-mesure-1797962530573.zip"
     },
     {
       "id": "physique.effet-compton",
@@ -1963,8 +1963,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 11019,
-      "sha256": "37ac452e2affa29a51928dc9e96c6f29cc16630bfd0a3348316658583ec08411",
-      "url": "packs/physique.effet-compton-1797884083208.zip"
+      "sha256": "b23e9edb1588c12c68c579cef27d1000d97843c5350f7635d6315a752dbfa3b9",
+      "url": "packs/physique.effet-compton-1797962530581.zip"
     },
     {
       "id": "physique.effet-doppler",
@@ -1972,8 +1972,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 12152,
-      "sha256": "3a8ddfd250b9fa8f5b042ae41429b0950fff48d6ac395f6f3d1261ffeedc4c7c",
-      "url": "packs/physique.effet-doppler-1797884083217.zip"
+      "sha256": "319375bd8dc3d59917cb0532d8d208c3240c697c082ca9d9bc507f71786d5b36",
+      "url": "packs/physique.effet-doppler-1797962530589.zip"
     },
     {
       "id": "physique.effet-photoelectrique",
@@ -1981,8 +1981,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 19277,
-      "sha256": "06730047dfeb55be295ddb0570f026cfd48468a4da46ed2b489d1d31bc2ce7e3",
-      "url": "packs/physique.effet-photoelectrique-1797884083228.zip"
+      "sha256": "cd174a9d683eac1414018222dc8de5c5ce14e9a15be21b3365765960a2f8629f",
+      "url": "packs/physique.effet-photoelectrique-1797962530600.zip"
     },
     {
       "id": "physique.energie-cinetique",
@@ -1990,8 +1990,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 20215,
-      "sha256": "eb817356acfed8f560069180a67ad8493832a758318f7979c27792924f06f3c9",
-      "url": "packs/physique.energie-cinetique-1797884083238.zip"
+      "sha256": "69b7242c0da4318614a3661908a8bd1bf52e3d95558bce3df565699ab58e2a3a",
+      "url": "packs/physique.energie-cinetique-1797962530610.zip"
     },
     {
       "id": "physique.energie-mecanique",
@@ -1999,8 +1999,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 39185,
-      "sha256": "5582cba7472a8bf1510fc7a91d1d3ebc1bbb2d1114a4d859384a83b361965a7f",
-      "url": "packs/physique.energie-mecanique-1797884083258.zip"
+      "sha256": "d8fb9af558b6e0db09be0b1fb22bc8704e22aa11f21652a5e4dc76930d22404e",
+      "url": "packs/physique.energie-mecanique-1797962530631.zip"
     },
     {
       "id": "physique.energie-potentielle",
@@ -2008,8 +2008,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 11656,
-      "sha256": "d66968079c7213931e855dc71320403ccfef07a0fccfc29380ada7041633ba39",
-      "url": "packs/physique.energie-potentielle-1797884083267.zip"
+      "sha256": "f6f8dc2237f499c53917d3105710c58fd03bcf3af824c86ad7b2cf0b07269a73",
+      "url": "packs/physique.energie-potentielle-1797962530639.zip"
     },
     {
       "id": "physique.energie-puissance-electrique",
@@ -2017,8 +2017,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 25680,
-      "sha256": "2efcc0a0643b2d63749261d1547a4e3071034b20c790b6db61c3c109020ff71e",
-      "url": "packs/physique.energie-puissance-electrique-1797884083280.zip"
+      "sha256": "38204a2eff8f254c96095315dff7b6743c6033d2f79e45221f67548b23279e1b",
+      "url": "packs/physique.energie-puissance-electrique-1797962530653.zip"
     },
     {
       "id": "physique.equations-aux-dimensions",
@@ -2026,8 +2026,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 10965,
-      "sha256": "a21162c146873114212c5973eefa0064481c19011d1b487dd7f0adb8fd41d72d",
-      "url": "packs/physique.equations-aux-dimensions-1797884083288.zip"
+      "sha256": "b19fe99e62391cee1d862a0913727053a668c725beec0638e0507d1445bf5e42",
+      "url": "packs/physique.equations-aux-dimensions-1797962530661.zip"
     },
     {
       "id": "physique.equilibre-autour-d-un-axe-fixe",
@@ -2035,8 +2035,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 38861,
-      "sha256": "97d5c55794b579c0d46964c8aa5cf6071a69824b9fbeeebe25c26f53b04f078e",
-      "url": "packs/physique.equilibre-autour-d-un-axe-fixe-1797884083307.zip"
+      "sha256": "d140be36d04f7b828219c70b2ca3f70a564495bb81d97bcf2cc0a6caa4dd3c6b",
+      "url": "packs/physique.equilibre-autour-d-un-axe-fixe-1797962530680.zip"
     },
     {
       "id": "physique.equilibre-sous-deux-forces",
@@ -2044,8 +2044,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 38159,
-      "sha256": "c24025e3c7e76027a0be9f53a96f77347280012138ea6cf6d116a61549fd29c3",
-      "url": "packs/physique.equilibre-sous-deux-forces-1797884083328.zip"
+      "sha256": "db9d6804c4577403fb1e025182d0e0492fdbc507da79d0a6b07506790c8f5197",
+      "url": "packs/physique.equilibre-sous-deux-forces-1797962530701.zip"
     },
     {
       "id": "physique.equilibre-sous-trois-forces",
@@ -2053,8 +2053,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 43481,
-      "sha256": "cf9802108676358d5843c4dab6a25b7b0812485631f13cbce75b9645611b390a",
-      "url": "packs/physique.equilibre-sous-trois-forces-1797884083350.zip"
+      "sha256": "c9d3af8e3d1f2940433e555ab8a6d6de3daa7d68f233631af1760e277da70274",
+      "url": "packs/physique.equilibre-sous-trois-forces-1797962530723.zip"
     },
     {
       "id": "physique.expression-du-resultat-de-la-mesure",
@@ -2062,8 +2062,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 11190,
-      "sha256": "359efa98e6d3352208e4a77df8402eca36db7e76f06cc153be8ab89ed3ecbc9a",
-      "url": "packs/physique.expression-du-resultat-de-la-mesure-1797884083361.zip"
+      "sha256": "a3c508e551a94818152aebf121fa7bfc16c19a0689aea276f65fd99388f0e061",
+      "url": "packs/physique.expression-du-resultat-de-la-mesure-1797962530732.zip"
     },
     {
       "id": "physique.flux-magnetique",
@@ -2071,8 +2071,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 42816,
-      "sha256": "1d4f93d6081ab13d4c86219fb19674c4fb6f0afe5cb508ff847a72bc26612d75",
-      "url": "packs/physique.flux-magnetique-1797884083384.zip"
+      "sha256": "098f39a07b170ebcc35e6167ee4665f2e975f99439854c48069e4a408c6d4865",
+      "url": "packs/physique.flux-magnetique-1797962530752.zip"
     },
     {
       "id": "physique.generateur-electrique",
@@ -2080,8 +2080,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 15534,
-      "sha256": "ae0961ad8b83f1499454c628ffce93f404575dde26e84bd08c4c44b74534087c",
-      "url": "packs/physique.generateur-electrique-1797884083395.zip"
+      "sha256": "be6932e7c333d576e77c207ab09846f402330b7849cc93aad6661132b96e49a8",
+      "url": "packs/physique.generateur-electrique-1797962530763.zip"
     },
     {
       "id": "physique.generateurs-electromagnetiques",
@@ -2089,8 +2089,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 9580,
-      "sha256": "ef01b7efe1d813db9c8c8293c3f79eacba1786ce6620e02fd3ac66d56ca286ba",
-      "url": "packs/physique.generateurs-electromagnetiques-1797884083402.zip"
+      "sha256": "dbab2fe144d5dc3b1d8903f2264bc8d90ba6245816f75ba3fc9559bb2bf59ad8",
+      "url": "packs/physique.generateurs-electromagnetiques-1797962530771.zip"
     },
     {
       "id": "physique.induction-electromagnetique",
@@ -2098,8 +2098,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 16833,
-      "sha256": "82a12dbbf5ff116366c5f551bcb4d376bdaee2fd4ed5149f4171da89fe43a24a",
-      "url": "packs/physique.induction-electromagnetique-1797884083412.zip"
+      "sha256": "2dfde476d37b0845f53a48b7e266f442b94d393b124805151aa0c3b3f5b1f1ba",
+      "url": "packs/physique.induction-electromagnetique-1797962530781.zip"
     },
     {
       "id": "physique.instruments-optiques-caracteristiques",
@@ -2107,8 +2107,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 9924,
-      "sha256": "88b11389dbb430065518385bd0ad01cbb94da6d97a2ab6e96b09ebee4d835f33",
-      "url": "packs/physique.instruments-optiques-caracteristiques-1797884083420.zip"
+      "sha256": "96c9eea2b3e630704112fe0ee1c836e7268cf6121982c938295a522f0131f1f9",
+      "url": "packs/physique.instruments-optiques-caracteristiques-1797962530789.zip"
     },
     {
       "id": "physique.interaction-electrique",
@@ -2116,8 +2116,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 30095,
-      "sha256": "c28e8694601a57a0c9aeea29acd13243789548904562e193cb545a3191dd2a99",
-      "url": "packs/physique.interaction-electrique-1797884083437.zip"
+      "sha256": "0c5e8ca9a49438b13a8bac41568888244badf55946c79747a071f90473624a03",
+      "url": "packs/physique.interaction-electrique-1797962530806.zip"
     },
     {
       "id": "physique.interaction-gravitationnelle",
@@ -2125,8 +2125,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 17718,
-      "sha256": "c35d5f3e8a5e32eb474bd206f981d8ed75504e50bb36c7a1c53b3e0be6ae6890",
-      "url": "packs/physique.interaction-gravitationnelle-1797884083448.zip"
+      "sha256": "c51a1540b4780d43f60841e91d48a6a4e3e33690acdc7db04f406dd2b723856c",
+      "url": "packs/physique.interaction-gravitationnelle-1797962530818.zip"
     },
     {
       "id": "physique.interaction-lumiere-matiere",
@@ -2134,8 +2134,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 16755,
-      "sha256": "fcf67f6aed17a5c21f137d78f02b2a4a91f930712184f62607b2dae010449a1a",
-      "url": "packs/physique.interaction-lumiere-matiere-1797884083459.zip"
+      "sha256": "251ce6e8eb02ece06c784da317c765df898e898d53d6c8971308ffce40e4ca9e",
+      "url": "packs/physique.interaction-lumiere-matiere-1797962530832.zip"
     },
     {
       "id": "physique.interaction-magnetique",
@@ -2143,8 +2143,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 48416,
-      "sha256": "72d394f352287f28ff65f513868544c1731893faebe8583211699e0bd5515f66",
-      "url": "packs/physique.interaction-magnetique-1797884083488.zip"
+      "sha256": "9e81c083a1363dec116ffd2920cf3c8204408daa145a38377f6b72840d56b3ac",
+      "url": "packs/physique.interaction-magnetique-1797962530870.zip"
     },
     {
       "id": "physique.lentilles-minces",
@@ -2152,8 +2152,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 25458,
-      "sha256": "1dcfb22268c4cb92623a1510d1b8951c43106c807477f08d32c60c60cf00d445",
-      "url": "packs/physique.lentilles-minces-1797884083502.zip"
+      "sha256": "fb9044d0800c68c57b40bf5dcbb47dea7175a3ef57d61d124b7062dcd77b4b48",
+      "url": "packs/physique.lentilles-minces-1797962530890.zip"
     },
     {
       "id": "physique.les-diodes",
@@ -2161,8 +2161,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 15053,
-      "sha256": "a1745e51dc767d2e4a04e3f749d122cdffbe793087447c1b75a9aac9b632f37a",
-      "url": "packs/physique.les-diodes-1797884083512.zip"
+      "sha256": "f6426eff64eb48a17e10759360e2665e511abd2aa5991eb7c7f8540af9b225e3",
+      "url": "packs/physique.les-diodes-1797962530900.zip"
     },
     {
       "id": "physique.les-portes-logiques",
@@ -2170,8 +2170,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 18538,
-      "sha256": "3a45173f2c2d87efdd47021a7b747739f65ed0619323a43e6dbc3182ff92a0e5",
-      "url": "packs/physique.les-portes-logiques-1797884083523.zip"
+      "sha256": "1deacea2dcf01b4aa698a10057f6ed74ba4f26d1c310703abc220c9f41281925",
+      "url": "packs/physique.les-portes-logiques-1797962530911.zip"
     },
     {
       "id": "physique.les-resistors",
@@ -2179,8 +2179,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 15733,
-      "sha256": "37dd31034be836eb7246b95dddf65556acc632021d243ab4654992aee9aa3dd9",
-      "url": "packs/physique.les-resistors-1797884083532.zip"
+      "sha256": "930b6bf49246b8db0975f493baeb6b9437ce6c805af6da03e8ac9d7a947f57eb",
+      "url": "packs/physique.les-resistors-1797962530921.zip"
     },
     {
       "id": "physique.les-transistors",
@@ -2188,8 +2188,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 7988,
-      "sha256": "5cf73bf0a3f99162abafd1cc6784497e4d4d57027dd7cc8bb609258cf48288f2",
-      "url": "packs/physique.les-transistors-1797884083542.zip"
+      "sha256": "659377bbb8f0ee91e03eb9178c8dcc3218d63d7348d33fa6ded04f95eed8fc92",
+      "url": "packs/physique.les-transistors-1797962530928.zip"
     },
     {
       "id": "physique.lois-de-newton",
@@ -2197,8 +2197,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 29112,
-      "sha256": "6ad62134fdd83cc1b116568a9dee78c72bd76f20537c866f896708557346a06a",
-      "url": "packs/physique.lois-de-newton-1797884083557.zip"
+      "sha256": "6d8fdeab077f0bbbb0da62fdd5e212118b4f9dfe82bbab097aefb97215be4822",
+      "url": "packs/physique.lois-de-newton-1797962530947.zip"
     },
     {
       "id": "physique.lunette-telescope",
@@ -2206,8 +2206,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 24803,
-      "sha256": "0a628286a5e73a030bf0bf1696b3d418991876ff5276add235d6669012535b2e",
-      "url": "packs/physique.lunette-telescope-1797884083572.zip"
+      "sha256": "c505beccab4b23d9e2916d018f7387c3446e06c5e4f6a04d577c7925ab575703",
+      "url": "packs/physique.lunette-telescope-1797962531157.zip"
     },
     {
       "id": "physique.mesure-d-une-grandeur",
@@ -2215,8 +2215,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 10594,
-      "sha256": "5b88acd50272fffac4825172c13c2059a48f19c4df34a087797e972e7b48914d",
-      "url": "packs/physique.mesure-d-une-grandeur-1797884083582.zip"
+      "sha256": "5292731f93aa9e76b9d8168fbe0e18bf5415f55b4be62933037223b63e023b9b",
+      "url": "packs/physique.mesure-d-une-grandeur-1797962531173.zip"
     },
     {
       "id": "physique.mesure-grandeurs-incertitudes",
@@ -2224,8 +2224,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 15686,
-      "sha256": "fc42b412cf48a72609a1704d283c8f8405554b6117381f72ee902e39c8d88a82",
-      "url": "packs/physique.mesure-grandeurs-incertitudes-1797884083593.zip"
+      "sha256": "a5dba4e2d23f412be1ac0837f94d5e413e57d84600aaf565942ab14beacec594",
+      "url": "packs/physique.mesure-grandeurs-incertitudes-1797962531184.zip"
     },
     {
       "id": "physique.mesures-et-incertitudes",
@@ -2233,8 +2233,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 8497,
-      "sha256": "d7420c584141665a0cb4fbe7490019222c5035a2d9b9d3de28a57611869b9886",
-      "url": "packs/physique.mesures-et-incertitudes-1797884083600.zip"
+      "sha256": "9533e8a7c357e76233f0958d6e2f5ff354b4c5fb338137cf627faf3b170126cb",
+      "url": "packs/physique.mesures-et-incertitudes-1797962531192.zip"
     },
     {
       "id": "physique.microscope-loupe",
@@ -2242,8 +2242,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 23276,
-      "sha256": "5b80e7f79fefad447385f4b74f5a82e28d27c2eff64e5e2568a2e086a829d5fe",
-      "url": "packs/physique.microscope-loupe-1797884083613.zip"
+      "sha256": "a8a6c0950daa79e8bb1a73115c982e15f6446df1b250e735cc5d90907f28cc1b",
+      "url": "packs/physique.microscope-loupe-1797962531208.zip"
     },
     {
       "id": "physique.mode-transfert-chaleur",
@@ -2251,8 +2251,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 9288,
-      "sha256": "95bc228dfcb561492fb1dff908aa528d4f5316147f3f23897392d8c58736f74e",
-      "url": "packs/physique.mode-transfert-chaleur-1797884083620.zip"
+      "sha256": "5b945f8d6503baadbea52ab200231a3b9fc46fffe9cc3031f038371a52f77ba9",
+      "url": "packs/physique.mode-transfert-chaleur-1797962531215.zip"
     },
     {
       "id": "physique.modelisation-phenomene",
@@ -2260,8 +2260,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 11834,
-      "sha256": "46069eb50990b99b30cb43a8a691386798a4bba255f840f73b0eba312d9bd213",
-      "url": "packs/physique.modelisation-phenomene-1797884083628.zip"
+      "sha256": "6f4eeecc4748ff269d38fa4ca7d07c37168f1174361b2a26429d8fae48b4a430",
+      "url": "packs/physique.modelisation-phenomene-1797962531223.zip"
     },
     {
       "id": "physique.montages-electroniques-simples",
@@ -2269,8 +2269,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 28900,
-      "sha256": "34930ef86abcc6545aa96d3a9af6795605537c13af771e6ff3c11a8e7b048e61",
-      "url": "packs/physique.montages-electroniques-simples-1797884083642.zip"
+      "sha256": "c5f6e2616ba551d8aff0fb22c0f281782ceced2619cb0221035adb3884d3fd68",
+      "url": "packs/physique.montages-electroniques-simples-1797962531238.zip"
     },
     {
       "id": "physique.mouvements-d-un-solide-dans-le-champ-de-pesanteur",
@@ -2278,8 +2278,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 52851,
-      "sha256": "a3c939563f20fdb4ecc37543767be46f5aa5efb3c861cf5d4ae67b86bce49f1b",
-      "url": "packs/physique.mouvements-d-un-solide-dans-le-champ-de-pesanteur-1797884083667.zip"
+      "sha256": "f4bbf28ff6cdaefba61640cf6fcf5fa9b47d80f9c648039972bec1102b0fa4d8",
+      "url": "packs/physique.mouvements-d-un-solide-dans-le-champ-de-pesanteur-1797962531270.zip"
     },
     {
       "id": "physique.mouvements-dans-le-champ-de-pesanteur",
@@ -2287,8 +2287,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 30754,
-      "sha256": "1e2a453d7ae6494d9bef5de26010a2b3b4d548781681daea83d72c8ac8e34dfe",
-      "url": "packs/physique.mouvements-dans-le-champ-de-pesanteur-1797884083683.zip"
+      "sha256": "7ff034257765d5e40869d8609bc98062d4f7c0193bf6ffcf54ef2fe7ea42ab69",
+      "url": "packs/physique.mouvements-dans-le-champ-de-pesanteur-1797962531289.zip"
     },
     {
       "id": "physique.mouvements-de-particules-chargees",
@@ -2296,8 +2296,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 63918,
-      "sha256": "4e3ca8d807a987a61e768c4d7385a04f6430d07f2799ebd99c033d9122f29069",
-      "url": "packs/physique.mouvements-de-particules-chargees-1797884083716.zip"
+      "sha256": "c8cd071c6471b299ee71029ad96eaf535e0d94186f0b86783d46ac2925c38dfc",
+      "url": "packs/physique.mouvements-de-particules-chargees-1797962531321.zip"
     },
     {
       "id": "physique.niveaux-d-energie-de-l-atome-d-hydrogene",
@@ -2305,8 +2305,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 15251,
-      "sha256": "22f551fa05edb1ed0b4c66e4ff16258b3a1d52deff5161efad02b1c2abb4d54b",
-      "url": "packs/physique.niveaux-d-energie-de-l-atome-d-hydrogene-1797884083727.zip"
+      "sha256": "86bda4b02202002bcda0b73d834f157ef61fdc2865e888ddce77431ee82c0ba1",
+      "url": "packs/physique.niveaux-d-energie-de-l-atome-d-hydrogene-1797962531333.zip"
     },
     {
       "id": "physique.noyau-atomique",
@@ -2314,8 +2314,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 7520,
-      "sha256": "8f1919d63eea87909c9654757a1b86078fdb4f191c78d4e2b145475f99b8fdd5",
-      "url": "packs/physique.noyau-atomique-1797884083733.zip"
+      "sha256": "38587cf7a8ff470ebfdbcab99440572529f1135bfc427f6bc2032b865ff780f6",
+      "url": "packs/physique.noyau-atomique-1797962531340.zip"
     },
     {
       "id": "physique.oeil-reduit",
@@ -2323,8 +2323,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 30019,
-      "sha256": "21228a4b575ceb4412147e133982ea5f54ea4b57e82b6f3b14219d9a03165e21",
-      "url": "packs/physique.oeil-reduit-1797884083749.zip"
+      "sha256": "db0b63263731b52703d978aa116d1be5b1b81dcb962c483c6688b13370dfd02b",
+      "url": "packs/physique.oeil-reduit-1797962531358.zip"
     },
     {
       "id": "physique.ondes-mecaniques",
@@ -2332,8 +2332,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 67937,
-      "sha256": "2b7a0b996139461e15e09b39430de65757eba6e70436e29f6e1158b5b26a6825",
-      "url": "packs/physique.ondes-mecaniques-1797884083783.zip"
+      "sha256": "f15f3e4443536bc008ece70e676d282ef84a1d1bec3dc3e4802720919c2cc049",
+      "url": "packs/physique.ondes-mecaniques-1797962531392.zip"
     },
     {
       "id": "physique.parametres-cinematiques",
@@ -2341,8 +2341,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 18364,
-      "sha256": "cb62a4bcebe2883af4abaed5374b40ab99b34507404074b07d4065789eb65d89",
-      "url": "packs/physique.parametres-cinematiques-1797884083793.zip"
+      "sha256": "da77f7bc5ed34d01a890ed561fda031ebb28dce2e7e2f9160bc6edffd8b46807",
+      "url": "packs/physique.parametres-cinematiques-1797962531403.zip"
     },
     {
       "id": "physique.pendules",
@@ -2350,8 +2350,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 50166,
-      "sha256": "39534b491e8a689b59e1f5436761832c9bef1afafadee7841ea3207839ba5409",
-      "url": "packs/physique.pendules-1797884083820.zip"
+      "sha256": "e6c989816081a9f0bb9af3b9db223d198c84b46273b76d04997c7442fdf2c2cb",
+      "url": "packs/physique.pendules-1797962531430.zip"
     },
     {
       "id": "physique.point-fonctionnement",
@@ -2359,8 +2359,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 14851,
-      "sha256": "ef2afee242339b2984b29cc276b062ba3b4328dfddb970bf1d613d6c718e86d3",
-      "url": "packs/physique.point-fonctionnement-1797884083830.zip"
+      "sha256": "7863ca7793e57687a0d51d1a4f88fd6f638396ed21ba23ee779e792e96b3b0d5",
+      "url": "packs/physique.point-fonctionnement-1797962531440.zip"
     },
     {
       "id": "physique.principe-de-l-inertie",
@@ -2368,8 +2368,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 18449,
-      "sha256": "4d8d377077f0633661502cb92e117fda3179132a17195441967842d69ad6eb08",
-      "url": "packs/physique.principe-de-l-inertie-1797884083841.zip"
+      "sha256": "013160053e3f8b71d83c75234fa49d7f6b3fbb7dbe24b9a751e8fda414dd374f",
+      "url": "packs/physique.principe-de-l-inertie-1797962531450.zip"
     },
     {
       "id": "physique.principe-echanges-chaleur",
@@ -2377,8 +2377,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 19243,
-      "sha256": "a215e606417814d9256dfb8d213976d7972092eef4fcf975a8abcd85ae2855a9",
-      "url": "packs/physique.principe-echanges-chaleur-1797884083852.zip"
+      "sha256": "5ac41da8efe8be2bae5307d1522d15182431b796a8d08594a645567d7fd3ea32",
+      "url": "packs/physique.principe-echanges-chaleur-1797962531461.zip"
     },
     {
       "id": "physique.propagation-de-la-lumiere",
@@ -2386,8 +2386,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 8688,
-      "sha256": "ff41773206630c9e2fca778a201bfc5d5d36bbbeb8b94a3cb84a66aa1c07a195",
-      "url": "packs/physique.propagation-de-la-lumiere-1797884083858.zip"
+      "sha256": "1f5d10adb7f196abe85bdcc3b4ca0bf4de7466182c8380af03e1aa8c84d94ac2",
+      "url": "packs/physique.propagation-de-la-lumiere-1797962531469.zip"
     },
     {
       "id": "physique.protection-contre-le-rayonnement",
@@ -2395,8 +2395,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 11550,
-      "sha256": "785f02d290610baeb84a2bdd7326271a1b59344c74f0c1278ca2905174b00f08",
-      "url": "packs/physique.protection-contre-le-rayonnement-1797884083867.zip"
+      "sha256": "38c2f0267c836b8a2e33e30a2f79a4f1702dfaafb08586eed2e65e6b3e664423",
+      "url": "packs/physique.protection-contre-le-rayonnement-1797962531477.zip"
     },
     {
       "id": "physique.puissance-force",
@@ -2404,8 +2404,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 16030,
-      "sha256": "c6516251fe0856b92e1af0ecdc241d1f107263ed5283b491cc630e071e829e7a",
-      "url": "packs/physique.puissance-force-1797884083877.zip"
+      "sha256": "48eecd1e44ffad01431ae336059408e26ef0aa3dd0afba3bbe59d0f378f3cbf5",
+      "url": "packs/physique.puissance-force-1797962531487.zip"
     },
     {
       "id": "physique.quantite-de-mouvement",
@@ -2413,8 +2413,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 15916,
-      "sha256": "5c3cb0fc377ad742dfb3d16718d70e9438f8edf2d1c1f83e48edb2c41415f617",
-      "url": "packs/physique.quantite-de-mouvement-1797884083887.zip"
+      "sha256": "5953823c570a6b56c21c8cd188a8b71c5827e5da5db42e96bae98d5db72e7e79",
+      "url": "packs/physique.quantite-de-mouvement-1797962531497.zip"
     },
     {
       "id": "physique.radioactivite",
@@ -2422,8 +2422,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 20086,
-      "sha256": "c8ffb4b00278964215d92e8780c71efde212897bca0ea7ff92e601ce9b5f7c86",
-      "url": "packs/physique.radioactivite-1797884083900.zip"
+      "sha256": "b194bb55026b2f786766d22017d0c56f004a6fa88ef9156299e9a958b4488e59",
+      "url": "packs/physique.radioactivite-1797962531512.zip"
     },
     {
       "id": "physique.reactions-nucleaires-provoquees",
@@ -2431,8 +2431,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 18187,
-      "sha256": "a799ce6e975948d95c5971fab3fb9d98b4530f82c6ab2520c1f5a62d8104dc3c",
-      "url": "packs/physique.reactions-nucleaires-provoquees-1797884083911.zip"
+      "sha256": "b7c134340258ff4eecc3717f03d63310d3671cad7d30f2c5784ff539d7feec6e",
+      "url": "packs/physique.reactions-nucleaires-provoquees-1797962531524.zip"
     },
     {
       "id": "physique.recepteur-electrique",
@@ -2440,8 +2440,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 12423,
-      "sha256": "8d6653ab88817a31e0845948f134fd5407b97c5b3b885db6d113c14b85a78b22",
-      "url": "packs/physique.recepteur-electrique-1797884083921.zip"
+      "sha256": "0e17d693cdc2563660ceb5489965f020e2a7faef29ab7eddc50f6bac56d23f62",
+      "url": "packs/physique.recepteur-electrique-1797962531533.zip"
     },
     {
       "id": "physique.reflexion-de-la-lumiere",
@@ -2449,8 +2449,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 18308,
-      "sha256": "a9a5cd2d154081f8ce20c544327ba534d808d13de4b65dd63c1c6ac5049b9bc5",
-      "url": "packs/physique.reflexion-de-la-lumiere-1797884083933.zip"
+      "sha256": "36d6e4b511390c2dc4fb84ca2c303bb05b97cb63e122b6d27b98bbb12aa2be59",
+      "url": "packs/physique.reflexion-de-la-lumiere-1797962531546.zip"
     },
     {
       "id": "physique.refraction-de-la-lumiere",
@@ -2458,8 +2458,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 19838,
-      "sha256": "add1563f6e1018b3f8f109e535209b5b0065411eacdb30f9811922f7652d55cc",
-      "url": "packs/physique.refraction-de-la-lumiere-1797884083944.zip"
+      "sha256": "ac5a857323c15c86e9f8a2e50d3c38f4b3b4af1265bfe94771a8e9ad01dd314a",
+      "url": "packs/physique.refraction-de-la-lumiere-1797962531558.zip"
     },
     {
       "id": "physique.relativite-du-mouvement",
@@ -2467,8 +2467,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 12787,
-      "sha256": "1d12d1214fa43fea91ac92bb8fea7b7c639f33dcecc2525760d0ad7d94b45691",
-      "url": "packs/physique.relativite-du-mouvement-1797884083958.zip"
+      "sha256": "920b8455bad7b1cdd53b4f1d9fb2ab2e5343b16e2e2377c9f59c5c96d2436b67",
+      "url": "packs/physique.relativite-du-mouvement-1797962531567.zip"
     },
     {
       "id": "physique.spectre-lumineux",
@@ -2476,8 +2476,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 16761,
-      "sha256": "145e07828fe3ab60753ecfaee7b152cd71988a757d2cb477e4a25ce432e9fd6b",
-      "url": "packs/physique.spectre-lumineux-1797884083968.zip"
+      "sha256": "ff8b34128fb2daa74bead6c76d9f8ddd0b6b74f01982d2048cca8990b4c7b41a",
+      "url": "packs/physique.spectre-lumineux-1797962531578.zip"
     },
     {
       "id": "physique.superposition-des-ondes-mecaniques",
@@ -2485,8 +2485,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 16307,
-      "sha256": "d458eb13533d6d83cf083dc5d086d8112702da1f6e9ea94246e74a715446dce2",
-      "url": "packs/physique.superposition-des-ondes-mecaniques-1797884083978.zip"
+      "sha256": "c3c5f59c864e42671ab66b78150f70bce7c94765dff1c481dff67aaba32f7fb1",
+      "url": "packs/physique.superposition-des-ondes-mecaniques-1797962531590.zip"
     },
     {
       "id": "physique.travail-force",
@@ -2494,8 +2494,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 21176,
-      "sha256": "b1a6ed4ea5950756546ef0d7ba1a8471b9483f13b9fbd86966619c1c08911143",
-      "url": "packs/physique.travail-force-1797884083991.zip"
+      "sha256": "cd54613d52ee5c67b082b7285b772561e6e1074247d0f854a80985c5d69f576a",
+      "url": "packs/physique.travail-force-1797962531604.zip"
     },
     {
       "id": "physique.types-de-mouvements",
@@ -2503,8 +2503,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 15546,
-      "sha256": "7ec1b34639df6da09ff12027f519ad9d7b38ca917a4a05b8e00d8855c263f91c",
-      "url": "packs/physique.types-de-mouvements-1797884084001.zip"
+      "sha256": "d8d5cb17d4231fad3230d153c7dca2f60bf93db02c82014c7c38d22954db3aef",
+      "url": "packs/physique.types-de-mouvements-1797962531614.zip"
     },
     {
       "id": "physique.utilisation-des-resistors",
@@ -2512,8 +2512,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 15925,
-      "sha256": "f4b1c6970f9895c5b8465ec39a8c81614c843e5c43b38da2f6d0622d5d52e621",
-      "url": "packs/physique.utilisation-des-resistors-1797884084014.zip"
+      "sha256": "91ac7902a77c8ea38ae2f7567aa9b051e6df7e318c426bed9d18ed662f5f5b68",
+      "url": "packs/physique.utilisation-des-resistors-1797962531627.zip"
     },
     {
       "id": "physique.visibilite-d-un-objet",
@@ -2521,8 +2521,8 @@
       "matiere": "physique",
       "version": "1.0.0",
       "size": 8687,
-      "sha256": "7315c2abf0ac89c6201c2cdf6f1d63946054b202bb2c5e12043ff13e8d311500",
-      "url": "packs/physique.visibilite-d-un-objet-1797884084022.zip"
+      "sha256": "ee07a0950d3e65e78ca145ba89ed6ba184cbd9f8791d817d8f6603ab5ec77d9f",
+      "url": "packs/physique.visibilite-d-un-objet-1797962531634.zip"
     },
     {
       "id": "svt.activites-cerebrales-et-motricite-volontaire",
@@ -2530,8 +2530,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 25259,
-      "sha256": "673538dbf01c5a480b486a84c064ff0e1ea69759b99d5a228d163c5879c4fb5e",
-      "url": "packs/svt.activites-cerebrales-et-motricite-volontaire-1797884084035.zip"
+      "sha256": "d8a8200fb3798b4f08754c09531c9682ff029bbb020c98e36f202b4d9ff9e585",
+      "url": "packs/svt.activites-cerebrales-et-motricite-volontaire-1797962531647.zip"
     },
     {
       "id": "svt.activites-reflexes",
@@ -2539,8 +2539,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 37376,
-      "sha256": "aea05c81b8370b92b385f6ec5d5f1b7949e2209f1a6494d2194cb8d1204aed8e",
-      "url": "packs/svt.activites-reflexes-1797884084057.zip"
+      "sha256": "e455165ed25f623744f1f94239d85bc63285309c5192da2e7545f0ebeca15a3d",
+      "url": "packs/svt.activites-reflexes-1797962531665.zip"
     },
     {
       "id": "svt.aide-au-systeme-immunitaire",
@@ -2548,8 +2548,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 20516,
-      "sha256": "ea1a7a6b6efae42ffc082f84538412ebc8c01c1793b44e09f08cbfdf2eaf5f47",
-      "url": "packs/svt.aide-au-systeme-immunitaire-1797884084069.zip"
+      "sha256": "ce5b7082beb513d247b320dc113dd8d2c6accb951da7cc8dfc51c6b350a8f7c6",
+      "url": "packs/svt.aide-au-systeme-immunitaire-1797962531678.zip"
     },
     {
       "id": "svt.alteration-des-roches",
@@ -2557,8 +2557,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 35036,
-      "sha256": "790e7ee8fc30e7baf51b2b2f8c0df7d122c8ef1b7af66b4f61cafb6d548abc69",
-      "url": "packs/svt.alteration-des-roches-1797884084088.zip"
+      "sha256": "4d1c5b35491fe2a2de9c796129b85eea9afa8cf19e1c2813d1255fbd992cde47",
+      "url": "packs/svt.alteration-des-roches-1797962531695.zip"
     },
     {
       "id": "svt.brassage-genetique-et-unicite-des-individus",
@@ -2566,8 +2566,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 62846,
-      "sha256": "a5eed3f48ac1dd5c13343bfaeeaf3c5ed1da9339d4c45f31da266e2bbedec404",
-      "url": "packs/svt.brassage-genetique-et-unicite-des-individus-1797884084123.zip"
+      "sha256": "ad7553f2cd5533a24ba5ebf32f17eaafde9610d3ca3e413ed6871d3a86004995",
+      "url": "packs/svt.brassage-genetique-et-unicite-des-individus-1797962531730.zip"
     },
     {
       "id": "svt.circulation-sanguine",
@@ -2575,8 +2575,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 51542,
-      "sha256": "619b79bdc47071b06c01d8781385eb32d81f0088c4aea576e39309e1aa19ba6d",
-      "url": "packs/svt.circulation-sanguine-1797884084153.zip"
+      "sha256": "5230c56588765a6176aee0238f33bd73c52811657b4a814c7ea0ae597547d2bc",
+      "url": "packs/svt.circulation-sanguine-1797962531774.zip"
     },
     {
       "id": "svt.conversion-de-l-energie-lumineuse-en-energie-chimique",
@@ -2584,8 +2584,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 38056,
-      "sha256": "62844a65da1ec663d216aaf136fdf81097819873d94d8fe66a0766a6f41346f6",
-      "url": "packs/svt.conversion-de-l-energie-lumineuse-en-energie-chimique-1797884084175.zip"
+      "sha256": "7749df1faf32ae72f869be0a358d0e7836e0a883af45873a3f206180b8b97b66",
+      "url": "packs/svt.conversion-de-l-energie-lumineuse-en-energie-chimique-1797962531796.zip"
     },
     {
       "id": "svt.deficience-du-systeme-immunitaire-le-vih-sida",
@@ -2593,8 +2593,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 27522,
-      "sha256": "a81dfc0af6722abaf03d6208d266ce0a04e45c2e8ac675de99cbba0acaca3cee",
-      "url": "packs/svt.deficience-du-systeme-immunitaire-le-vih-sida-1797884084191.zip"
+      "sha256": "c688dc9942848be263b5abb932957478281a55ef8375f596d943be60318c370d",
+      "url": "packs/svt.deficience-du-systeme-immunitaire-le-vih-sida-1797962531814.zip"
     },
     {
       "id": "svt.depense-energetique-des-organismes",
@@ -2602,8 +2602,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 18443,
-      "sha256": "017f01a411e75d44c06e852b68a7cd85bca4e49ecc1a8613b7499977a85ccffc",
-      "url": "packs/svt.depense-energetique-des-organismes-1797884084204.zip"
+      "sha256": "56d83129becab065364633e12beee6a6e11b2a4f1182264867915be53ea0b8ed",
+      "url": "packs/svt.depense-energetique-des-organismes-1797962531831.zip"
     },
     {
       "id": "svt.dysfonctionnement-du-systeme-immunitaire",
@@ -2611,8 +2611,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 21901,
-      "sha256": "8086b7189030722417d9058de9339814d5190003301edf9dc3b8e2874eba47cb",
-      "url": "packs/svt.dysfonctionnement-du-systeme-immunitaire-1797884084217.zip"
+      "sha256": "e5948ac839ba02ea6c8e3e0a25c23fab2b1d76a0af77dca5dbda0d746aab39ba",
+      "url": "packs/svt.dysfonctionnement-du-systeme-immunitaire-1797962531844.zip"
     },
     {
       "id": "svt.echanges-cellulaires",
@@ -2620,8 +2620,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 42423,
-      "sha256": "bff11972d4eda7dd919901ef3d285220a13e422cfbdeb7e61fa307bd369df0f9",
-      "url": "packs/svt.echanges-cellulaires-1797884084239.zip"
+      "sha256": "8ba6d52d9d4dcca616b0cf9c9d11d68539a6b4ae3878b4b797f905328f473f0d",
+      "url": "packs/svt.echanges-cellulaires-1797962531868.zip"
     },
     {
       "id": "svt.ecosystemes-foret-et-savane",
@@ -2629,8 +2629,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 40312,
-      "sha256": "4bb3c01cf8c37455b35e4968c6f42716253c835194385f03bc217e5a04cdf7bb",
-      "url": "packs/svt.ecosystemes-foret-et-savane-1797884084261.zip"
+      "sha256": "6aa484592f5eb8ed6a471dc3189bae88748d1e7b484ea9bf66a5a12e0066e533",
+      "url": "packs/svt.ecosystemes-foret-et-savane-1797962531896.zip"
     },
     {
       "id": "svt.education-environnementale",
@@ -2638,8 +2638,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 25435,
-      "sha256": "0df973ed4767a54e294a01c0ca1fb606fe9ae1b675e2c2505fdc891af884d32a",
-      "url": "packs/svt.education-environnementale-1797884084276.zip"
+      "sha256": "1fd789b118fc5fd043b36830c8057dfee8c7cd4990e40788572c1175a7be921c",
+      "url": "packs/svt.education-environnementale-1797962531911.zip"
     },
     {
       "id": "svt.education-nutritionnelle",
@@ -2647,8 +2647,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 26773,
-      "sha256": "dcdd40283d5559364fe42d4bf3afc158be4ad17cf2276c0b6366caf120378106",
-      "url": "packs/svt.education-nutritionnelle-1797884084293.zip"
+      "sha256": "c39574e50569602169ae91e88a353f4364985df69e2bb4dd808f51d802349025",
+      "url": "packs/svt.education-nutritionnelle-1797962531927.zip"
     },
     {
       "id": "svt.endemies-et-epidemies",
@@ -2656,8 +2656,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 29100,
-      "sha256": "5c6e5c8c67fe60c85d5e8f87ae4e4b704f8fa475a766a45f7d64a133c46f5739",
-      "url": "packs/svt.endemies-et-epidemies-1797884084315.zip"
+      "sha256": "e4532339b4d35d16e1c6b01047418d74fabaa1fa65ddeb5612a91d082fec28cb",
+      "url": "packs/svt.endemies-et-epidemies-1797962531944.zip"
     },
     {
       "id": "svt.entomophagie",
@@ -2665,8 +2665,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 15600,
-      "sha256": "d2ecba817faacf0997ebf8c777faea9af9e86756a07bb42d2335422928859133",
-      "url": "packs/svt.entomophagie-1797884084326.zip"
+      "sha256": "6e6f16e30fa5ecfc0d7f61abbc4c6cd3a20f2dc038f14d3f408412881e018384",
+      "url": "packs/svt.entomophagie-1797962531954.zip"
     },
     {
       "id": "svt.evolution-de-l-homme",
@@ -2674,8 +2674,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 35049,
-      "sha256": "adcd9550795171cc296f1ee8ffe0790559bd0603c870b4e0a10707070aa30351",
-      "url": "packs/svt.evolution-de-l-homme-1797884084345.zip"
+      "sha256": "8f94e7e157374a350d5e913530ae47d455a3df91ca80eb666a529ae63d2b065a",
+      "url": "packs/svt.evolution-de-l-homme-1797962531976.zip"
     },
     {
       "id": "svt.expression-de-l-information-genetique",
@@ -2683,8 +2683,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 67828,
-      "sha256": "7854004db285ad01217760ada19dbf516ccc8c9c04412b99551d0803b339a5bf",
-      "url": "packs/svt.expression-de-l-information-genetique-1797884084373.zip"
+      "sha256": "6867cdd7919954e317c6891b110f2d5006f24c668e935a87c2f534fab46ebcbd",
+      "url": "packs/svt.expression-de-l-information-genetique-1797962532006.zip"
     },
     {
       "id": "svt.flux-d-energie-et-cycle-du-carbone-dans-les-ecosystemes",
@@ -2692,8 +2692,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 17917,
-      "sha256": "fec7373491a674e110131cf8897e49930d6193acbb60ce8f256664f7ad87bd69",
-      "url": "packs/svt.flux-d-energie-et-cycle-du-carbone-dans-les-ecosystemes-1797884084385.zip"
+      "sha256": "1ba86e561d6cf4d0270eca6f4bfdc8a333cb84a8686137cc208c74ce20acb564",
+      "url": "packs/svt.flux-d-energie-et-cycle-du-carbone-dans-les-ecosystemes-1797962532020.zip"
     },
     {
       "id": "svt.flux-d-energie-et-cycles-du-carbone-et-de-l-azote-dans-les-ecosystemes",
@@ -2701,8 +2701,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 43907,
-      "sha256": "5826501d0fbcca6dbd6ff8a4b7fdcb02f036005b1d49e578abd8d0283515db1b",
-      "url": "packs/svt.flux-d-energie-et-cycles-du-carbone-et-de-l-azote-dans-les-ecosystemes-1797884084409.zip"
+      "sha256": "c8a3d8ea08ad1581bba387eafa160900de31e0b3aa6e09018eb3240551f5c6f5",
+      "url": "packs/svt.flux-d-energie-et-cycles-du-carbone-et-de-l-azote-dans-les-ecosystemes-1797962532044.zip"
     },
     {
       "id": "svt.fonctionnement-des-neurones",
@@ -2710,8 +2710,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 65330,
-      "sha256": "cc9f851ba18b7b6093cb55babdd53304cd9814e6402d5c308db0834fd2efcf39",
-      "url": "packs/svt.fonctionnement-des-neurones-1797884084443.zip"
+      "sha256": "ed4257518df833e4962d67169af95d7f7d823ce71531ee86816ea17fd5e4c362",
+      "url": "packs/svt.fonctionnement-des-neurones-1797962532081.zip"
     },
     {
       "id": "svt.genie-genetique-et-amelioration-des-caracteristiques-des-organismes",
@@ -2719,8 +2719,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 16701,
-      "sha256": "27850c2113eacd66ae96500944755b1471e9ee092944fa8711ff954540986e84",
-      "url": "packs/svt.genie-genetique-et-amelioration-des-caracteristiques-des-organismes-1797884084455.zip"
+      "sha256": "63b9d163002ba559fdfe33aec6f31573ec8b6b627f3d88e242e3c7994d6667d1",
+      "url": "packs/svt.genie-genetique-et-amelioration-des-caracteristiques-des-organismes-1797962532095.zip"
     },
     {
       "id": "svt.identite-biologique-des-organismes",
@@ -2728,8 +2728,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 50076,
-      "sha256": "c5e6dd20f3ecf72b4ebdb87577f8ba5088d50d31db12307a6b0cf2026c91a725",
-      "url": "packs/svt.identite-biologique-des-organismes-1797884084484.zip"
+      "sha256": "47fd74da6ac99ed6f026009315c62251accdfa314e17f26fb1d625aae679eaa0",
+      "url": "packs/svt.identite-biologique-des-organismes-1797962532125.zip"
     },
     {
       "id": "svt.immunologie",
@@ -2737,8 +2737,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 33760,
-      "sha256": "4f6169507b99ba410c16a0108641f7fa35a36f5514e3e55b98cab51d6a96739a",
-      "url": "packs/svt.immunologie-1797884084504.zip"
+      "sha256": "7e45dd314da40355625509945e65365e93ed33ca91fc024c82f54026f8e0bf3a",
+      "url": "packs/svt.immunologie-1797962532142.zip"
     },
     {
       "id": "svt.information-genetique",
@@ -2746,8 +2746,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 43072,
-      "sha256": "9467bbe261dc4d663523dea98051da82f93be76cf48f7176471ba6fdc225b01a",
-      "url": "packs/svt.information-genetique-1797884084524.zip"
+      "sha256": "04c64bac450d6b123e723bb50ea3dfd4704f33e2e0da78a6ebb96b3e8e37df67",
+      "url": "packs/svt.information-genetique-1797962532161.zip"
     },
     {
       "id": "svt.l-energetique-biologique",
@@ -2755,8 +2755,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 61878,
-      "sha256": "cd879c3461614488c45f36b4bbc8dd01052a90e7b21eab08a4153de7c84090b6",
-      "url": "packs/svt.l-energetique-biologique-1797884084558.zip"
+      "sha256": "358b8d730ca2982d2224c7a03f1cfd4b77dcad76c190b4591a735f6684b3d004",
+      "url": "packs/svt.l-energetique-biologique-1797962532196.zip"
     },
     {
       "id": "svt.la-biotechnologie",
@@ -2764,8 +2764,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 10380,
-      "sha256": "e09ac7c0687151f30c2867bce8657fefb6c73a9f18cf78c15997b96df13a2052",
-      "url": "packs/svt.la-biotechnologie-1797884084567.zip"
+      "sha256": "0bf3a1da0f9b5720719a660ee2d9390212e261472e57b316864f493e471236a5",
+      "url": "packs/svt.la-biotechnologie-1797962532204.zip"
     },
     {
       "id": "svt.la-catalyse-enzymatique",
@@ -2773,8 +2773,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 32428,
-      "sha256": "ef4817f46de2bc24d5a21f02d2068c0a05531b2877a95f1241880de1bc0ede1f",
-      "url": "packs/svt.la-catalyse-enzymatique-1797884084586.zip"
+      "sha256": "1146e3503a97241b7c42ae10939b00e490cf9372dd5dfdbf6178d679c2c27b59",
+      "url": "packs/svt.la-catalyse-enzymatique-1797962532223.zip"
     },
     {
       "id": "svt.le-soi-et-le-non-soi",
@@ -2782,8 +2782,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 30757,
-      "sha256": "f6c8731d70f42cc6913ba49ac5d89b80f060d0e818ebaddb0c5c4157dc468b6c",
-      "url": "packs/svt.le-soi-et-le-non-soi-1797884084604.zip"
+      "sha256": "380ed7d3274ac832aaa9016f76d5353a278f1af2650e98bdc85066c864c28ccc",
+      "url": "packs/svt.le-soi-et-le-non-soi-1797962532242.zip"
     },
     {
       "id": "svt.les-accidents-cardiovasculaires",
@@ -2791,8 +2791,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 14889,
-      "sha256": "090dbf79fb9ad668bab652f497d8307290ce8201e6a4b34fa559e9ce4458af76",
-      "url": "packs/svt.les-accidents-cardiovasculaires-1797884084614.zip"
+      "sha256": "0c0ca41b248a4afc0c2d2f9194785dfddb9aec7ad85b1626b1bcf1a606e364eb",
+      "url": "packs/svt.les-accidents-cardiovasculaires-1797962532251.zip"
     },
     {
       "id": "svt.les-mouvements-des-plaques-lithospheriques",
@@ -2800,8 +2800,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 20034,
-      "sha256": "f8a688a0f4418c3f6b66c6e4696e178fc32e3bbcdd203cf917cc226a9c65a05c",
-      "url": "packs/svt.les-mouvements-des-plaques-lithospheriques-1797884084626.zip"
+      "sha256": "01d423b3d953375b841a6a492385644b561fcf23c7f97144b686065f1e6bc4af",
+      "url": "packs/svt.les-mouvements-des-plaques-lithospheriques-1797962532264.zip"
     },
     {
       "id": "svt.mecanismes-de-l-immunite",
@@ -2809,8 +2809,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 46442,
-      "sha256": "99e6482d9a7711e38bb49423f9ed39e70a9e5f138a74e7088fbf6b16d38b6805",
-      "url": "packs/svt.mecanismes-de-l-immunite-1797884084653.zip"
+      "sha256": "bbd1f3985911040864b28bcdf662c69de7c5233c6d3fbd2aba1deb8836819967",
+      "url": "packs/svt.mecanismes-de-l-immunite-1797962532296.zip"
     },
     {
       "id": "svt.metabolisme-energetique-chez-l-homme",
@@ -2818,8 +2818,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 33305,
-      "sha256": "2122eb19ac4326ff20a61d04f073fb0d1fb1324e1a6e5810bfb6855e497f730c",
-      "url": "packs/svt.metabolisme-energetique-chez-l-homme-1797884084672.zip"
+      "sha256": "ad5a7de52c9700a81883421b990f1b23c25bb291983a76dfcf0bab97f76461b0",
+      "url": "packs/svt.metabolisme-energetique-chez-l-homme-1797962532761.zip"
     },
     {
       "id": "svt.microorganismes-dans-notre-environnement",
@@ -2827,8 +2827,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 38020,
-      "sha256": "a92062ed040a78969ba809208ec401797c127ec8c44a2163187d01ecd329b65f",
-      "url": "packs/svt.microorganismes-dans-notre-environnement-1797884084695.zip"
+      "sha256": "138534ea6c659297b0e7c8625ea5d672a7a14ca318f6f7b817a33b994a6c8b48",
+      "url": "packs/svt.microorganismes-dans-notre-environnement-1797962532788.zip"
     },
     {
       "id": "svt.mouvements-de-la-lithosphere",
@@ -2836,8 +2836,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 63492,
-      "sha256": "a8f2e40421c4eb7f7ac997788aa7166cdb20edb62c329a9aed5fa2afc83d38d5",
-      "url": "packs/svt.mouvements-de-la-lithosphere-1797884084732.zip"
+      "sha256": "b178ccf225cef5b8927993b593857f5af2b9cf9e24b79a4632c274b351a21a3e",
+      "url": "packs/svt.mouvements-de-la-lithosphere-1797962532828.zip"
     },
     {
       "id": "svt.mouvements-de-terrain",
@@ -2845,8 +2845,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 17726,
-      "sha256": "663575a4f22b60e2a4b79909e7541d3748187282d29668b4ea2902779485a69f",
-      "url": "packs/svt.mouvements-de-terrain-1797884084744.zip"
+      "sha256": "dfe354fb854741892d448dd9ef2785e3a3c694b90c168f676b9dd88dbd985091",
+      "url": "packs/svt.mouvements-de-terrain-1797962532841.zip"
     },
     {
       "id": "svt.oeil-et-vision",
@@ -2854,8 +2854,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 14507,
-      "sha256": "0736663d7b26c32c94521ad4904cf6c97b69ea3ce38ea5dddcbf224dd6e21a11",
-      "url": "packs/svt.oeil-et-vision-1797884084755.zip"
+      "sha256": "cf5416499486a27153d0c5548d3823f1ed8bd582df4c5dc18bbcab928077c424",
+      "url": "packs/svt.oeil-et-vision-1797962532850.zip"
     },
     {
       "id": "svt.prevention-de-la-contamination",
@@ -2863,8 +2863,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 19631,
-      "sha256": "98f2c27ca63652100410f8ea26b0a8a790ad47d7fe1a81815e17c4871575e41d",
-      "url": "packs/svt.prevention-de-la-contamination-1797884084767.zip"
+      "sha256": "c6996d3fe376393b2a688c8428cd40d8a92f3196fdf86d5a372a99dbfb4526d7",
+      "url": "packs/svt.prevention-de-la-contamination-1797962532862.zip"
     },
     {
       "id": "svt.prevision-en-genetique-humaine",
@@ -2872,8 +2872,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 57219,
-      "sha256": "b0364e77ecc1e2751171992b572cb56db16e9495837c804830e84c1d3c513259",
-      "url": "packs/svt.prevision-en-genetique-humaine-1797884084803.zip"
+      "sha256": "eb930b2610feb046354a8f068b16661f1a65a08dc871f677eb36a6c380889017",
+      "url": "packs/svt.prevision-en-genetique-humaine-1797962532893.zip"
     },
     {
       "id": "svt.problemes-lies-a-la-sante-reproductive-des-adolescents",
@@ -2881,8 +2881,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 30313,
-      "sha256": "49e0e2e1b618b653be249856b69274587f65bd6a58e0274224357e74baf85df6",
-      "url": "packs/svt.problemes-lies-a-la-sante-reproductive-des-adolescents-1797884084822.zip"
+      "sha256": "85ce7046b7f5f4f95bad12aec7ea4053e18d6d972c179cc92daa7995e80d7ef1",
+      "url": "packs/svt.problemes-lies-a-la-sante-reproductive-des-adolescents-1797962532912.zip"
     },
     {
       "id": "svt.production-de-biocarburants",
@@ -2890,8 +2890,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 9547,
-      "sha256": "9ff311fcc81aa5c419453ca2bd3e25a33eecded9eb712aa700698e1e0e307c83",
-      "url": "packs/svt.production-de-biocarburants-1797884084831.zip"
+      "sha256": "56f137b2e3a00aa32c0af2fff7b55db57f97babed542a23eb08085ac7f8d0287",
+      "url": "packs/svt.production-de-biocarburants-1797962532923.zip"
     },
     {
       "id": "svt.quelques-voies-de-regeneration-de-l-energie-par-les-organismes",
@@ -2899,8 +2899,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 51425,
-      "sha256": "ae227462d661d3eedcc91e5ba4d128d6cb9ac4cbbf76a3e660db7dec56bbc9ec",
-      "url": "packs/svt.quelques-voies-de-regeneration-de-l-energie-par-les-organismes-1797884084860.zip"
+      "sha256": "e1b191abc5af2dd0a9b6d744ceda9785212fc51e721c37454b7d1923d45c99f2",
+      "url": "packs/svt.quelques-voies-de-regeneration-de-l-energie-par-les-organismes-1797962532952.zip"
     },
     {
       "id": "svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre",
@@ -2908,8 +2908,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 62200,
-      "sha256": "e8950c3249e739096be0fff24984009642bcdd3cfea19d116ca9146cb45f75c7",
-      "url": "packs/svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre-1797884084894.zip"
+      "sha256": "f6c26351ec76459a73fe36bc133d305e04aaf81bedd88c9ef6abe6546f35542d",
+      "url": "packs/svt.rayonnement-solaire-et-ses-influences-a-la-surface-de-la-terre-1797962532986.zip"
     },
     {
       "id": "svt.renouvellement-moleculaire-et-code-genetique",
@@ -2917,8 +2917,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 38038,
-      "sha256": "e7eab69a6a220bb4cc9d34d0e4bfeead1782695f8b4e3c6fc433f289c41015ba",
-      "url": "packs/svt.renouvellement-moleculaire-et-code-genetique-1797884084919.zip"
+      "sha256": "efabb0646507267eb17aa2ec6d9f455b5414899f176d2f4d10425edc95c5fbf2",
+      "url": "packs/svt.renouvellement-moleculaire-et-code-genetique-1797962533006.zip"
     },
     {
       "id": "svt.reponse-immunitaire",
@@ -2926,8 +2926,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 34887,
-      "sha256": "59bb1b54fd3ab06561184d562cf29c43e7f49ebdc20795b592ca37f514adec09",
-      "url": "packs/svt.reponse-immunitaire-1797884084937.zip"
+      "sha256": "daab0ed7782caec586a6cfb937ab0f9dee51ab5979074ac0632da7c4cb0c6a52",
+      "url": "packs/svt.reponse-immunitaire-1797962533024.zip"
     },
     {
       "id": "svt.reproduction-sexuee",
@@ -2935,8 +2935,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 60970,
-      "sha256": "a1e96b7254b284e541c8351f8cd4b9f4658ff1b61460c63bbb912d1004463bc3",
-      "url": "packs/svt.reproduction-sexuee-1797884084970.zip"
+      "sha256": "c99c8e454ac637aadea6552d1f2960952e54dc99fe81ecf97578c3d7e04e2977",
+      "url": "packs/svt.reproduction-sexuee-1797962533054.zip"
     },
     {
       "id": "svt.ressemblances-et-differences",
@@ -2944,8 +2944,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 13064,
-      "sha256": "0e22bb50c6c7f5c9392efb4c803812fd7d76c1a45e92a6dd48dae064939713a5",
-      "url": "packs/svt.ressemblances-et-differences-1797884084982.zip"
+      "sha256": "baf1ade4f818eea13fbb15019fd5d6e1980e062c72162d5ac3b8214ca56ad91e",
+      "url": "packs/svt.ressemblances-et-differences-1797962533063.zip"
     },
     {
       "id": "svt.sante-nutritionnelle",
@@ -2953,8 +2953,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 44045,
-      "sha256": "63c996292c8aa828a820270962cbbf0ee52ee52a286de664da081cf28bccc64e",
-      "url": "packs/svt.sante-nutritionnelle-1797884085037.zip"
+      "sha256": "0505cad54902a1d16d5ff3882713236082546ff589f150fb2da35a01e9f98d18",
+      "url": "packs/svt.sante-nutritionnelle-1797962533088.zip"
     },
     {
       "id": "svt.sante-reproductive",
@@ -2962,8 +2962,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 56824,
-      "sha256": "5e6091473ca0e5128356b94aebcdd23aec6fa4cd5dc75cd7b6c2e6016bdbc984",
-      "url": "packs/svt.sante-reproductive-1797884085074.zip"
+      "sha256": "03aa15efd32b6c8164f0dba31f42bad16dbd7e9db8a8dd6f9a5091a1ad4105c4",
+      "url": "packs/svt.sante-reproductive-1797962533117.zip"
     },
     {
       "id": "svt.sante-reproductive-problemes-lies-a-la-sante-reproductive-des-jeunes",
@@ -2971,8 +2971,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 17512,
-      "sha256": "ef6eee5ad9075037f51692d167aa2c2370101f24fd220cbbe4b0911fab6ee025",
-      "url": "packs/svt.sante-reproductive-problemes-lies-a-la-sante-reproductive-des-jeunes-1797884085084.zip"
+      "sha256": "fcf8485ed293a10c70575349eb67a3320d047c7a8b6654b8c7918a9c3724656f",
+      "url": "packs/svt.sante-reproductive-problemes-lies-a-la-sante-reproductive-des-jeunes-1797962533126.zip"
     },
     {
       "id": "svt.secourisme",
@@ -2980,8 +2980,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 28271,
-      "sha256": "f969d1f57f232d0f11bf7946a3c32b2a663f929d9ee65e9bb9b86072694cd20c",
-      "url": "packs/svt.secourisme-1797884085098.zip"
+      "sha256": "3505ceb7a9d74fefda29d90de5b9bc557af5ce934d008f6051b263f88f4834d9",
+      "url": "packs/svt.secourisme-1797962533141.zip"
     },
     {
       "id": "svt.seismes",
@@ -2989,8 +2989,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 16444,
-      "sha256": "8468bd689ecc716ff4d183d23436c28eaa8122ca17e168f47eb6a031cdef68a1",
-      "url": "packs/svt.seismes-1797884085107.zip"
+      "sha256": "30aba460951fe12027132c4c95c1d55fefa503ebe98f9e3df5d425d1a35d9dab",
+      "url": "packs/svt.seismes-1797962533151.zip"
     },
     {
       "id": "svt.structure-et-energie-interne-de-la-terre",
@@ -2998,8 +2998,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 46129,
-      "sha256": "fc05222a18c4a2e4f0da0db35ec1cd45b279af691c1537430d5910e815cb6722",
-      "url": "packs/svt.structure-et-energie-interne-de-la-terre-1797884085135.zip"
+      "sha256": "85a847f6cf1eed47bcbc919105d7f5171faeec25ffa98f6a06d202693e97fd65",
+      "url": "packs/svt.structure-et-energie-interne-de-la-terre-1797962533178.zip"
     },
     {
       "id": "svt.transformation-et-conservation-des-fruits",
@@ -3007,8 +3007,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 14996,
-      "sha256": "65bfb0478f984f39f803e6f64462bfda8007ce7451a0cdc25af20e0314c945bb",
-      "url": "packs/svt.transformation-et-conservation-des-fruits-1797884085144.zip"
+      "sha256": "436c34d5bbc409563ae29f9b9109086785728d1f02c3b213b14ccc66ec2dcddb",
+      "url": "packs/svt.transformation-et-conservation-des-fruits-1797962533187.zip"
     },
     {
       "id": "svt.valorisation-des-dechets",
@@ -3016,8 +3016,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 24025,
-      "sha256": "7cf2831778477f903f72290672a8719307c22d6e4910f57613a7687ca7e077f2",
-      "url": "packs/svt.valorisation-des-dechets-1797884085156.zip"
+      "sha256": "f5428ecd4dae318d1ab0655822353e428c159f4c89e3b2a084514bdbcc688336",
+      "url": "packs/svt.valorisation-des-dechets-1797962533201.zip"
     },
     {
       "id": "svt.vih-sida",
@@ -3025,8 +3025,8 @@
       "matiere": "svt",
       "version": "1.0.0",
       "size": 22771,
-      "sha256": "3ae27163758ee4b25f905b414110d55fcfab314acfd15ba2483b3f1af99b9e6c",
-      "url": "packs/svt.vih-sida-1797884085168.zip"
+      "sha256": "018bb7bf5a1c0ea64f31c721a97d67d70144b5d37d0902195222ede80a7751ac",
+      "url": "packs/svt.vih-sida-1797962533214.zip"
     }
   ]
 }
