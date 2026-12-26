@@ -1,0 +1,25 @@
+{
+  "id": "projets-ia-afrique.ia-2a",
+  "matiere": "Projets intégrateurs pour l'Afrique et le Cameroun",
+  "classes": [
+    "ia-2a"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "projets-ia-afrique.cadrage",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "projets-ia-afrique.realisation",
+      "ordre": 2,
+      "trimestre": 2
+    },
+    {
+      "ref": "projets-ia-afrique.pilote-et-soutenance",
+      "ordre": 3,
+      "trimestre": 3
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "introduction-ia.ia-1a",
+  "matiere": "Introduction à l'IA et enjeux africains",
+  "classes": [
+    "ia-1a"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "introduction-ia.fondements-de-l-ia",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "introduction-ia.ia-en-afrique",
+      "ordre": 2,
+      "trimestre": 2
+    }
+  ]
+}

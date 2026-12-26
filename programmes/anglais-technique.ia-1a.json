@@ -1,0 +1,20 @@
+{
+  "id": "anglais-technique.ia-1a",
+  "matiere": "Anglais technique",
+  "classes": [
+    "ia-1a"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "anglais-technique.lire-et-comprendre-ia-1a",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "anglais-technique.communiquer-ia-1a",
+      "ordre": 2,
+      "trimestre": 3
+    }
+  ]
+}

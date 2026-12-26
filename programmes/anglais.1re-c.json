@@ -8,27 +8,27 @@
   "version": 1,
   "chapitres": [
     {
-      "ref": "anglais.family-and-social-life",
+      "ref": "anglais.family-and-social-life-1ere",
       "ordre": 1,
       "trimestre": 1
     },
     {
-      "ref": "anglais.economic-life-and-occupations",
+      "ref": "anglais.economic-life-and-occupations-1ere",
       "ordre": 2,
       "trimestre": 1
     },
     {
-      "ref": "anglais.environment-wellbeing-and-health",
+      "ref": "anglais.environment-wellbeing-and-health-1ere",
       "ordre": 3,
       "trimestre": 2
     },
     {
-      "ref": "anglais.citizenship-and-human-rights",
+      "ref": "anglais.citizenship-and-human-rights-1ere",
       "ordre": 4,
       "trimestre": 2
     },
     {
-      "ref": "anglais.media-and-communication",
+      "ref": "anglais.media-and-communication-1ere",
       "ordre": 5,
       "trimestre": 3
     }

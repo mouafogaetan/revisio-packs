@@ -1,0 +1,20 @@
+{
+  "id": "vision-par-ordinateur.ia-2a",
+  "matiere": "Vision par ordinateur",
+  "classes": [
+    "ia-2a"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "vision-par-ordinateur.traitement-d-images",
+      "ordre": 1,
+      "trimestre": 2
+    },
+    {
+      "ref": "vision-par-ordinateur.detection-et-ocr",
+      "ordre": 2,
+      "trimestre": 3
+    }
+  ]
+}

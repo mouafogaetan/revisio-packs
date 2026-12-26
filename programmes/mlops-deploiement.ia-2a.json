@@ -1,0 +1,20 @@
+{
+  "id": "mlops-deploiement.ia-2a",
+  "matiere": "Déploiement et MLOps",
+  "classes": [
+    "ia-2a"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "mlops-deploiement.mise-en-production",
+      "ordre": 1,
+      "trimestre": 2
+    },
+    {
+      "ref": "mlops-deploiement.edge-et-mobile",
+      "ordre": 2,
+      "trimestre": 3
+    }
+  ]
+}

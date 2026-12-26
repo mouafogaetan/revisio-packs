@@ -1,0 +1,20 @@
+{
+  "id": "entrepreneuriat.ia-2a",
+  "matiere": "Gestion de projet et entrepreneuriat",
+  "classes": [
+    "ia-2a"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "entrepreneuriat.gestion-de-projet-ia-2a",
+      "ordre": 1,
+      "trimestre": 2
+    },
+    {
+      "ref": "entrepreneuriat.creer-et-financer-ia-2a",
+      "ordre": 2,
+      "trimestre": 3
+    }
+  ]
+}

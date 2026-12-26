@@ -1,0 +1,20 @@
+{
+  "id": "ethique-et-droit.ia-2a",
+  "matiere": "Éthique, droit et gouvernance de l'IA",
+  "classes": [
+    "ia-2a"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "ethique-et-droit.protection-des-donnees-ia-2a",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "ethique-et-droit.ia-responsable-ia-2a",
+      "ordre": 2,
+      "trimestre": 3
+    }
+  ]
+}

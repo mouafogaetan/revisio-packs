@@ -1,0 +1,20 @@
+{
+  "id": "deep-learning.ia-2a",
+  "matiere": "Apprentissage profond (Deep Learning)",
+  "classes": [
+    "ia-2a"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "deep-learning.reseaux-de-neurones-ia-2a",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "deep-learning.architectures-ia-2a",
+      "ordre": 2,
+      "trimestre": 2
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "nlp-ia-generative.ia-2a",
+  "matiere": "Langage, langues africaines et IA générative",
+  "classes": [
+    "ia-2a"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "nlp-ia-generative.traitement-du-langage",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "nlp-ia-generative.modeles-de-langage",
+      "ordre": 2,
+      "trimestre": 2
+    }
+  ]
+}

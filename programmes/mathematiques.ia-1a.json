@@ -1,0 +1,25 @@
+{
+  "id": "mathematiques.ia-1a",
+  "matiere": "Mathématiques pour l'IA",
+  "classes": [
+    "ia-1a"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "mathematiques.fonctions-et-analyse",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "mathematiques.algebre-lineaire",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "mathematiques.calcul-differentiel-et-optimisation",
+      "ordre": 3,
+      "trimestre": 2
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "machine-learning.ia-2a",
+  "matiere": "Apprentissage automatique (Machine Learning)",
+  "classes": [
+    "ia-2a"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "machine-learning.methodologie",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "machine-learning.apprentissage-supervise",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "machine-learning.non-supervise-et-series",
+      "ordre": 3,
+      "trimestre": 2
+    }
+  ]
+}
