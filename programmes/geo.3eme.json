@@ -1,0 +1,30 @@
+{
+  "id": "geo.3eme",
+  "matiere": "Géographie",
+  "classes": [
+    "3eme"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "geo.preserver-un-environnement-sain-au-cameroun-3e",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "geo.maitriser-la-gestion-des-ressources-3e",
+      "ordre": 2,
+      "trimestre": 2
+    },
+    {
+      "ref": "geo.lutter-contre-la-pauvrete-3e",
+      "ordre": 3,
+      "trimestre": 3
+    },
+    {
+      "ref": "geo.participer-a-la-mondialisation-3e",
+      "ordre": 4,
+      "trimestre": 3
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ecm.3eme",
+  "matiere": "Éducation Civique et Morale",
+  "classes": [
+    "3eme"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "ecm.generalites-sur-la-democratie-3e",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "ecm.les-associations-a-caractere-politique-et-social-3e",
+      "ordre": 2,
+      "trimestre": 2
+    },
+    {
+      "ref": "ecm.les-associations-a-caractere-economique-3e",
+      "ordre": 3,
+      "trimestre": 2
+    },
+    {
+      "ref": "ecm.generalites-sur-l-economie-3e",
+      "ordre": 4,
+      "trimestre": 3
+    },
+    {
+      "ref": "ecm.l-entrepreneuriat-3e",
+      "ordre": 5,
+      "trimestre": 3
+    }
+  ]
+}

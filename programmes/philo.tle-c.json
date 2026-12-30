@@ -1,0 +1,75 @@
+{
+  "id": "philo.tle-c",
+  "matiere": "Philosophie",
+  "classes": [
+    "tle-c","tle-d"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "philo.la-philosophie-africaine-tle",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "philo.methodologie-de-la-dissertation-philosophique-tle",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "philo.methodologie-de-l-exercice-sur-texte-tle",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "philo.la-conscience-et-l-inconscient-tle",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "philo.autrui-et-la-morale-tle",
+      "ordre": 5,
+      "trimestre": 1
+    },
+    {
+      "ref": "philo.le-droit-et-la-justice-tle",
+      "ordre": 6,
+      "trimestre": 1
+    },
+    {
+      "ref": "philo.l-etat-et-le-pouvoir-tle",
+      "ordre": 7,
+      "trimestre": 2
+    },
+    {
+      "ref": "philo.la-liberte-et-la-responsabilite-tle",
+      "ordre": 8,
+      "trimestre": 2
+    },
+    {
+      "ref": "philo.panafricanisme-et-developpement-de-l-afrique-tle",
+      "ordre": 9,
+      "trimestre": 2
+    },
+    {
+      "ref": "philo.la-science-tle",
+      "ordre": 10,
+      "trimestre": 2
+    },
+    {
+      "ref": "philo.l-existence-et-la-mort-tle",
+      "ordre": 11,
+      "trimestre": 2
+    },
+    {
+      "ref": "philo.dieu-et-la-religion-tle",
+      "ordre": 12,
+      "trimestre": 3
+    },
+    {
+      "ref": "philo.logique-argumentation-et-demonstration-tle",
+      "ordre": 13,
+      "trimestre": 3
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "histoire.1ere-c",
+  "matiere": "Histoire",
+  "classes": [
+    "1re-c","1re-d"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "histoire.la-reconstruction-renaissance-de-l-europe-et-les-revolutions-industrielles-1ere",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "histoire.l-imperialisme-en-afrique-1ere",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "histoire.l-imperialisme-en-asie-1ere",
+      "ordre": 3,
+      "trimestre": 2
+    },
+    {
+      "ref": "histoire.la-premiere-guerre-mondiale-et-la-crise-economique-de-1929-1ere",
+      "ordre": 4,
+      "trimestre": 2
+    },
+    {
+      "ref": "histoire.le-cameroun-a-la-veille-de-la-colonisation-1ere",
+      "ordre": 5,
+      "trimestre": 2
+    },
+    {
+      "ref": "histoire.promouvoir-l-integration-nationale-1ere",
+      "ordre": 6,
+      "trimestre": 3
+    }
+  ]
+}

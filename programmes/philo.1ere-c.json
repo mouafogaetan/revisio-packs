@@ -1,0 +1,35 @@
+{
+  "id": "philo.1ere-c",
+  "matiere": "Philosophie",
+  "classes": [
+    "1re-c","1re-d"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "philo.qu-est-ce-que-la-philosophie-1ere",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "philo.la-philosophie-antique-1ere",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "philo.la-logique-classique-1ere",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "philo.la-dissertation-philosophique-1ere",
+      "ordre": 4,
+      "trimestre": 2
+    },
+    {
+      "ref": "philo.l-exercice-sur-texte-1ere",
+      "ordre": 5,
+      "trimestre": 3
+    }
+  ]
+}

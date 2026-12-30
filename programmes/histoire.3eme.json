@@ -1,0 +1,35 @@
+{
+  "id": "histoire.3eme",
+  "matiere": "Histoire",
+  "classes": [
+    "3eme"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "histoire.l-imperialisme-en-afrique-3e",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "histoire.les-grandes-crises-de-la-premiere-moitie-du-xxe-siecle-3e",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "histoire.la-decolonisation-3e",
+      "ordre": 3,
+      "trimestre": 2
+    },
+    {
+      "ref": "histoire.de-la-creation-du-kamerun-au-mandat-3e",
+      "ordre": 4,
+      "trimestre": 2
+    },
+    {
+      "ref": "histoire.la-naissance-de-l-etat-du-cameroun-3e",
+      "ordre": 5,
+      "trimestre": 3
+    }
+  ]
+}

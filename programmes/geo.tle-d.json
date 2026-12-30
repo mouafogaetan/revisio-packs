@@ -1,0 +1,20 @@
+{
+  "id": "geo.tle-d",
+  "matiere": "Géographie",
+  "classes": [
+    "tle-d","tle-c"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "geo.promouvoir-le-developpement-integre-tle",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "geo.participer-a-la-mondialisation-tle",
+      "ordre": 2,
+      "trimestre": 2
+    }
+  ]
+}

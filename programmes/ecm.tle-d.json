@@ -1,0 +1,20 @@
+{
+  "id": "ecm.tle-d",
+  "matiere": "Éducation Civique et Morale",
+  "classes": [
+    "tle-d","tle-c"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "ecm.les-principes-de-la-diplomatie-camerounaise-tle",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "ecm.le-cameroun-dans-la-cooperation-multilaterale-tle",
+      "ordre": 2,
+      "trimestre": 1
+    }
+  ]
+}

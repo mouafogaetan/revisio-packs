@@ -1,0 +1,40 @@
+{
+  "id": "francais.3eme",
+  "matiere": "Français",
+  "classes": [
+    "3eme"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "francais.la-vie-quotidienne-3e",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "francais.la-vie-socioculturelle-3e",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "francais.citoyennete-et-environnement-3e",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "francais.la-vie-economique-3e",
+      "ordre": 4,
+      "trimestre": 2
+    },
+    {
+      "ref": "francais.bien-etre-et-sante-3e",
+      "ordre": 5,
+      "trimestre": 3
+    },
+    {
+      "ref": "francais.medias-et-communication-3e",
+      "ordre": 6,
+      "trimestre": 3
+    }
+  ]
+}

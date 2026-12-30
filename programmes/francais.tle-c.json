@@ -1,0 +1,45 @@
+{
+  "id": "francais.tle-c",
+  "matiere": "Français",
+  "classes": [
+    "tle-c","tle-d"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "francais.trimestre-1-tle",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "francais.produire-le-plan-detaille-d-une-dissertation-tle",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "francais.rediger-une-dissertation-tle",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "francais.contraction-de-texte-produire-un-resume-tle",
+      "ordre": 4,
+      "trimestre": 1
+    },
+    {
+      "ref": "francais.contraction-de-texte-produire-une-analyse-tle",
+      "ordre": 5,
+      "trimestre": 2
+    },
+    {
+      "ref": "francais.discussion-produire-le-plan-detaille-tle",
+      "ordre": 6,
+      "trimestre": 2
+    },
+    {
+      "ref": "francais.discussion-rediger-une-discussion-tle",
+      "ordre": 7,
+      "trimestre": 3
+    }
+  ]
+}
