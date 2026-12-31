@@ -1,0 +1,35 @@
+{
+  "id": "ecm.1ere-c",
+  "matiere": "Éducation Civique et Morale",
+  "classes": [
+    "1re-c","1re-d"
+  ],
+  "version": 1,
+  "chapitres": [
+    {
+      "ref": "ecm.les-droits-humains-1ere",
+      "ordre": 1,
+      "trimestre": 1
+    },
+    {
+      "ref": "ecm.l-integrite-morale-1ere",
+      "ordre": 2,
+      "trimestre": 1
+    },
+    {
+      "ref": "ecm.les-medias-et-leur-impact-sur-l-opinion-publique-1ere",
+      "ordre": 3,
+      "trimestre": 1
+    },
+    {
+      "ref": "ecm.les-formes-de-violences-1ere",
+      "ordre": 4,
+      "trimestre": 2
+    },
+    {
+      "ref": "ecm.la-notion-de-paix-1ere",
+      "ordre": 5,
+      "trimestre": 2
+    }
+  ]
+}
